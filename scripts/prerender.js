@@ -27,6 +27,7 @@ if (!fs.existsSync(templatePath)) {
 const template = fs.readFileSync(templatePath, "utf-8");
 const posts = readJson("src/data/posts.json");
 const otpFaqs = readJson("src/data/otpFaqs.json");
+const glossary = readJson("src/data/glossary.json");
 
 // ---------------------------------------------------------------------------
 // Per-page JavaScript preloads. Pages are code-split (src/lazyPage.jsx); each
@@ -69,11 +70,34 @@ function preloadTags(routePath) {
     .join("");
 }
 
+// Glossary: a DefinedTermSet built from the same data the page renders.
+function glossarySchema(url) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: "Glossary", item: url },
+        ],
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": url + "#terms",
+        name: "Telecom, SMPP and SMS routing glossary",
+        url,
+        hasDefinedTerm: glossary.map((t) => ({ "@type": "DefinedTerm", name: t.term, description: t.definition, inDefinedTermSet: url + "#terms" })),
+      },
+    ],
+  };
+}
+
 // ---------------------------------------------------------------------------
 // Route list
 // ---------------------------------------------------------------------------
 const routes = [
-  ...pages.map((p) => ({ ...p, canonical: canonicalFor(p.path), schema: schemas[p.path] })),
+  ...pages.map((p) => ({ ...p, canonical: canonicalFor(p.path), schema: p.path === "/glossary" ? glossarySchema(canonicalFor(p.path)) : schemas[p.path] })),
   ...posts.map((post) => {
     const p = "/insights/" + post.slug;
     return {
@@ -249,7 +273,7 @@ const pageSources = {
   "/faq": ["src/pages/FaqPage.jsx", "src/components/FAQ.jsx"],
   "/contact": ["src/pages/ContactPage.jsx"],
   "/about": ["src/pages/AboutPage.jsx"],
-  "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx"],
+  "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx", "src/data/glossary.json"],
   "/insights": ["src/pages/BlogPage.jsx", "src/data/posts.json"],
   "/terms": ["src/pages/TermsPage.jsx"],
   "/privacy": ["src/pages/PrivacyPage.jsx"],

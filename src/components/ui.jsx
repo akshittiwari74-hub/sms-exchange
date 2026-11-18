@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight, Plus } from "lucide-react";
+import { ChevronRight, Plus, ArrowRight } from "lucide-react";
 import { pageByPath } from "../data/routes.js";
 
 /* --------------------------------------------------------------------------
@@ -122,6 +122,28 @@ export function FaqSection({ title = "Frequently asked questions", eyebrow = "FA
   return (
     <Section id="faq" eyebrow={eyebrow} title={title} intro={intro} narrow>
       <FaqAccordion items={items} badge={badge} />
+    </Section>
+  );
+}
+
+/**
+ * Related pages and guides (internal links). Use 3 or 6 links so the grid
+ * borders line up. links: [{ to, title, desc }]
+ */
+export function RelatedLinks({ title = "Related guides", eyebrow = "Keep reading", links }) {
+  return (
+    <Section id="related" eyebrow={eyebrow} title={title}>
+      <div className="destination-grid">
+        {links.map(({ to, title: t, desc }) => (
+          <Link key={to} to={to} className="destination">
+            <span className="destination-text">
+              <span className="destination-title">{t}</span>
+              <span className="destination-desc">{desc}</span>
+            </span>
+            <ArrowRight size={16} strokeWidth={2} aria-hidden="true" className="destination-arrow" />
+          </Link>
+        ))}
+      </div>
     </Section>
   );
 }

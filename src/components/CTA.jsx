@@ -1,9 +1,23 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import Button from "./Button";
 import "../styles/components/CTA.css";
 import EmojiIcon from "./EmojiIcon";
 
-export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Web Messaging Platform" }) => {
+// Wholesale enquiry types. Pages preset one via defaultProduct, and links can
+// preselect one with /contact?topic=<option>#contact.
+export const PRODUCT_OPTIONS = [
+  "Wholesale SMS Termination",
+  "Wholesale SMS Rates",
+  "Carrier SMPP Bind",
+  "OTP SMS / 2FA Verification",
+  "International Coverage Enquiry",
+  "Become a Partner / Supplier",
+  "Industry SMS Solutions",
+  "Enterprise Consultation",
+];
+
+export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Wholesale SMS Termination" }) => {
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -14,9 +28,19 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Web Messaging Plat
     isTelegram: false,
     country: "",
     product: defaultProduct,
-    volume: "100K-1M",
+    volume: "100K - 1M SMS / month",
     message: "",
   });
+
+  // Preselect the enquiry type from ?topic= (after hydration, so the
+  // prerendered HTML and first client render match).
+  const { search } = useLocation();
+  useEffect(() => {
+    const topic = new URLSearchParams(search).get("topic");
+    if (!topic || !PRODUCT_OPTIONS.includes(topic)) return;
+    setFormData((prev) => ({ ...prev, product: topic }));
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [search]);
 
   const [submittedData, setSubmittedData] = useState(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -231,8 +255,8 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Web Messaging Plat
       isWhatsapp: true,
       isTelegram: false,
       country: "",
-      product: "Web Messaging Platform",
-      volume: "100K-1M",
+      product: defaultProduct,
+      volume: "100K - 1M SMS / month",
       message: "",
     });
   };
@@ -505,6 +529,7 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Web Messaging Plat
                 <label htmlFor="form-product-select" className="full-width">
                   <span>Interested Solution</span>
                   <select id="form-product-select" name="product" value={formData.product} onChange={handleChange} aria-label="Interested Telecom Solution">
+                    {PRODUCT_OPTIONS.map((o) => <option key={o} value={o}>{o}</option>)}
                     <option value="Web Messaging Platform">Web Messaging Platform (Portal)</option>
                     <option value="WhatsApp Business API">WhatsApp Business Platform &amp; API</option>
                     <option value="RCS Business Messaging">RCS Business Messaging (Google RBM)</option>

@@ -4,7 +4,7 @@ import RouteRatesTable from "../components/RouteRatesTable";
 import CTA from "../components/CTA";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
-import { PageHeader, FaqSection } from "../components/ui";
+import { PageHeader, FaqSection, RelatedLinks } from "../components/ui";
 
 export const RatesPage = ({ onOpenInquiriesModal }) => {
 
@@ -33,7 +33,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-rates">
-      <PageHeader path="/rates" eyebrow={<>Wholesale Rate Transparency &amp; P2P Clearing</>} title={<>Global Wholesale Bulk SMS Rates &amp; International P2P Rate Cards</>} intro={<>Explore live wholesale rate cards for 195+ destination corridors. Inspect Least-Cost Routing (LCR) engine pricing, compare Direct MNO vs Wholesale Aggregator tiers, and calculate volume pricing with zero hidden commitments.</>} />
+      <PageHeader path="/rates" eyebrow={<>A2P &amp; OTP rate card · EUR</>} title={<>Wholesale SMS Rates by Country</>} intro={<>Per-country wholesale SMS rates for A2P and OTP traffic across 195+ destinations. Compare direct operator and wholesale route tiers, check volume pricing, and request the full rate card for the destinations you send to.</>} />
 
       {/* Informative Guidance Section */}
       <section className="subpage-info-section">
@@ -72,6 +72,15 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
 
       {/* Frequently Asked Questions */}
       <FaqSection eyebrow={<>Rate Transparency &amp; Billing</>} title={<>Wholesale SMS Rates &amp; Pricing FAQs</>} intro={<>Clear answers on corridor pricing, currencies, SMPP test credentials, and volume tiering.</>} items={rateFaqs} badge={<>Rates &amp; Billing</>} />
+
+      <RelatedLinks
+        title="Before you compare rates"
+        links={[
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "How to test a supplier with real handsets before sending volume" },
+          { to: "/coverage", title: "Global SMS coverage", desc: "Regions, operators and country guides" },
+          { to: "/insights/telecom-lcr-least-cost-routing-algorithms-explained", title: "Least-cost routing (LCR)", desc: "Why the cheapest route is rarely the best one" },
+        ]}
+      />
 
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct="Wholesale SMS Rates" />
     </div>

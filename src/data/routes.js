@@ -9,8 +9,8 @@ export const pages = [
   {
     "path": "/",
     "label": "Home",
-    "title": "NAMX Telecom | Wholesale Bulk SMS, OTP Routes & SMPP Gateway",
-    "description": "Direct SS7 MNO bulk SMS interconnects, dedicated SMPP v3.4/v5.0 transceiver binds up to 10,000 TPS, developer REST API across 195+ countries.",
+    "title": "Wholesale SMS Provider | A2P & OTP Routes, SMPP Gateway | NAMX Telecom",
+    "description": "Wholesale A2P and OTP SMS termination for aggregators, CPaaS platforms and operators: direct operator routes, SMPP v3.4/v5.0 binds and a REST API across 195+ countries. Request a test bind.",
     "keywords": "Wholesale Bulk SMS, SMPP v3.4 Gateway, Direct SS7 Interconnect, A2P SMS Routes, SMS Traffic Exchange"
   },
   {
@@ -23,8 +23,8 @@ export const pages = [
   {
     "path": "/services",
     "label": "SMS & SMPP",
-    "title": "Carrier Bulk SMS Gateway, SMPP v3.4 Binds & P2P Hubbing | NAMX Telecom",
-    "description": "Carrier-grade messaging suite: dedicated SMPP v3.4/v5.0 binds up to 10,000 TPS, international P2P traffic hubbing, dynamic LCR routing, and REST SMS APIs.",
+    "title": "Wholesale SMS Gateway, SMPP Binds & P2P SMS Hubbing | NAMX Telecom",
+    "description": "Wholesale messaging for aggregators and CPaaS platforms: SMPP v3.4/v5.0 binds, international P2P SMS hubbing, quality-weighted LCR routing, REST SMS API, WhatsApp and RCS.",
     "keywords": "Bulk SMS Gateway, SMPP Gateway Provider, SMPP v3.4 Binds, SMPP v5.0 Protocol, International P2P SMS Hubbing, Dynamic SMS Routing, Least Cost Routing LCR"
   },
   {
@@ -37,8 +37,8 @@ export const pages = [
   {
     "path": "/rcs-messaging",
     "label": "RCS Messaging",
-    "title": "RCS Business Messaging Gateway & Google RBM Interconnect | NAMX Telecom",
-    "description": "Upgrade Bulk SMS with verified sender branding, rich media carousels, action chips, and automated SMS fallback. Native rich messaging for Android and iOS 18.",
+    "title": "RCS Gateway & RCS Business Messaging API with SMS Fallback | NAMX Telecom",
+    "description": "RCS gateway for business messaging: verified sender branding, rich cards, carousels and suggested actions, with automatic SMS fallback for devices without RCS.",
     "keywords": "RCS Business Messaging, Google RBM, Rich Communication Services, RCS Gateway, Rich SMS, GSMA Universal Profile"
   },
   {
@@ -51,15 +51,15 @@ export const pages = [
   {
     "path": "/rates",
     "label": "Rates",
-    "title": "Wholesale Bulk SMS Rates by Country | EUR Rate Cards | NAMX Telecom",
-    "description": "Explore live wholesale Bulk SMS rates and international P2P hubbing pricing for 195+ corridors. Compare Tier-1 Direct SS7 and wholesale pricing in EUR, USDT, or USD.",
+    "title": "Wholesale SMS Rates by Country (EUR) | A2P & OTP Rate Card | NAMX Telecom",
+    "description": "Wholesale SMS rates per country in EUR for A2P and OTP traffic: direct and wholesale route tiers, volume pricing, and settlement in EUR, USD or USDT. Request the full rate card for your destinations.",
     "keywords": "Wholesale Bulk SMS Rates, International SMS Pricing, Euro SMS Rates, Spain SMS Rate, Mexico Wholesale SMS, Direct SS7 SMS Pricing, SMPP Gateway Rates"
   },
   {
     "path": "/coverage",
     "label": "Coverage",
-    "title": "Global Bulk SMS Coverage & Direct MNO Route Matrix (195+ Countries) | NAMX Telecom",
-    "description": "Global Bulk SMS and international P2P messaging coverage across 195+ countries. Direct SS7 signaling links, LCR SMS routing engine, and zero-hop carrier termination.",
+    "title": "Global SMS Coverage & International SMS Termination (195+ Countries) | NAMX Telecom",
+    "description": "International SMS termination across 195+ countries by region: operators reached, SMPP and API connectivity, and country guides for the USA, UK, UAE, India and Malaysia. Check coverage for your destinations.",
     "keywords": "Global Bulk SMS Coverage, International SMS Routes, Direct SS7 Interconnects, SMS Routing Engine, Zero-Hop Carrier Termination, Wholesale SMS Reach"
   },
   {
@@ -105,8 +105,8 @@ export const pages = [
   {
     "path": "/industries",
     "label": "Industries",
-    "title": "Enterprise SMS & 2FA Solutions by Industry | NAMX Telecom",
-    "description": "Specialized SMS routing for Banking 2FA OTPs, Telecom Aggregator P2P hubbing, E-Commerce, and Healthcare. Priority SS7 queues with sub-2s latency.",
+    "title": "SMS Solutions for Aggregators, CPaaS, Banking & E-commerce | NAMX Telecom",
+    "description": "SMS routing by customer type: P2P hubbing and SMPP binds for telecom aggregators and operators, OTP routes for banking and fintech, and transactional SMS for e-commerce, logistics and healthcare.",
     "keywords": "Banking Bulk SMS, 2FA OTP SMS Routing, Telecom Aggregator P2P, E-Commerce Bulk SMS, Healthcare SMS Gateway, Enterprise Bulk SMS"
   },
   {
@@ -126,22 +126,22 @@ export const pages = [
   {
     "path": "/glossary",
     "label": "Glossary",
-    "title": "Telecom Glossary: SS7, SMPP, PDU & SMS Routing Terminology | NAMX Telecom",
-    "description": "A comprehensive dictionary of telecommunications acronyms and terms. Understand SS7 signaling, SMPP v3.4 binds, LCR routing, and A2P messaging.",
+    "title": "SMPP & SMS Glossary: TLV, LCR, DLR, A2P & SS7 Explained | NAMX Telecom",
+    "description": "Plain definitions of telecom and messaging terms: SMPP, TLV parameters, LCR routing, DLR, A2P and P2P, SMS termination, aggregators, CPaaS, SS7 and more.",
     "keywords": "Telecom Glossary, SMS Dictionary, SS7, SMPP, PDU, A2P"
   },
   {
     "path": "/faq",
     "label": "FAQ",
-    "title": "Wholesale SMS & SMPP v3.4 Technical FAQ | Protocol Binds & Routing | NAMX Telecom",
-    "description": "Technical answers on SMPP v3.4/v5.0 binds, TPS windowing limits, dynamic LCR routing, SS7 anti-fraud firewalling, DLR status codes, and 99.99% SLA uptime.",
+    "title": "Wholesale SMS & SMPP FAQ: Routing, DLRs & Sender IDs | NAMX Telecom",
+    "description": "Answers on wholesale SMS, SMPP v3.4/v5.0 binds, A2P vs P2P traffic, LCR routing, DLR status codes, sender ID registration and onboarding with NAMX Telecom.",
     "keywords": "Bulk SMS FAQ, SMPP Bind Specs, SMPP Window Size, SS7 SMS Routing, LCR Routing Engine, Sender ID Whitelisting, DLR Delivery Status Codes"
   },
   {
     "path": "/contact",
     "label": "Contact",
-    "title": "Contact Wholesale SMS Desk | Request a Quote & SMPP Test Binds | NAMX Telecom",
-    "description": "Connect directly with our 24/7 Global NOC connectivity desk. Request a custom wholesale Bulk SMS quote, SMPP v3.4 test binds, or enterprise API credentials.",
+    "title": "Request Wholesale SMS Rates or an SMPP Test Bind | NAMX Telecom",
+    "description": "Contact the NAMX wholesale desk to request a rate card, an SMPP test bind or API credentials, check coverage for your destinations, or discuss becoming a supplier or partner.",
     "keywords": "Contact NAMX Telecom, Wholesale Bulk SMS Quote, SMPP Gateway Onboarding, International P2P Interconnect, Global Telecom NOC, Test SMPP Credentials"
   },
   {

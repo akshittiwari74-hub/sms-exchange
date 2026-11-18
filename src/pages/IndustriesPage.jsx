@@ -56,7 +56,7 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-industries">
-      <PageHeader path="/industries" eyebrow={<>Industry Specific Solutions</>} title={<>Industry Bulk SMS Solutions &amp; Telecom P2P SMS Routing</>} intro={<>Tailored delivery parameters, security protocols, and compliance configurations built for telecom aggregators, banking, e-commerce, and healthcare enterprise platforms.</>} />
+      <PageHeader path="/industries" eyebrow={<>Aggregators · CPaaS · Operators · Enterprises</>} title={<>SMS Solutions for Aggregators, CPaaS Platforms &amp; Enterprises</>} intro={<>Tailored delivery parameters, security protocols, and compliance configurations built for telecom aggregators, banking, e-commerce, and healthcare enterprise platforms.</>} />
 
       <section className="subpage-info-section">
         <div className="container">

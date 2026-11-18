@@ -358,11 +358,6 @@ export default {
       }
     ]
   },
-  "/glossary": {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": []
-  },
   "/insights": {
     "@context": "https://schema.org",
     "@type": "Blog",

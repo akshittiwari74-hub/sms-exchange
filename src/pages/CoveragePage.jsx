@@ -4,7 +4,7 @@ import NetworkStatusWidget from "../components/NetworkStatusWidget";
 import CTA from "../components/CTA";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
-import { PageHeader } from "../components/ui";
+import { PageHeader, RelatedLinks } from "../components/ui";
 
 export const CoveragePage = ({ onOpenInquiriesModal }) => {
   const regionBreakdown = [
@@ -54,7 +54,7 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-coverage">
-      <PageHeader path="/coverage" eyebrow={<>Direct SS7 MNO Interconnects &amp; P2P Roaming Hubs</>} title={<>Global Wholesale Bulk SMS &amp; International P2P SMS Routing Matrix</>} intro={<>Zero-hop SS7 signaling links, direct operator interconnects, and intelligent LCR SMS routing across 195+ countries and 800+ mobile networks worldwide.</>} />
+      <PageHeader path="/coverage" eyebrow={<>International SMS termination · 195+ countries</>} title={<>Global SMS Coverage &amp; International SMS Termination</>} intro={<>Zero-hop SS7 signaling links, direct operator interconnects, and intelligent LCR SMS routing across 195+ countries and 800+ mobile networks worldwide.</>} />
 
       {/* Regional Continent Deep Dive */}
       <section className="subpage-info-section">
@@ -102,8 +102,16 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
       </section>
 
       <Coverage />
+      <RelatedLinks
+        title="Planning a new destination?"
+        links={[
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "Direct vs partner vs grey routes, and how to tell them apart" },
+          { to: "/rates", title: "Wholesale SMS rates", desc: "Per-country rates for A2P and OTP traffic" },
+          { to: "/contact?topic=International%20Coverage%20Enquiry#contact", title: "Check your destinations", desc: "Ask about specific countries and operators" },
+        ]}
+      />
       <WhyChooseUs />
-      <CTA onOpenInquiriesModal={onOpenInquiriesModal} />
+      <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct="International Coverage Enquiry" />
     </div>
   );
 };

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.namxtelecom.site/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/otp-sms</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/services</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/whatsapp-business</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/rcs-messaging</loc>
@@ -26,35 +26,35 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/rates</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/coverage</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-usa</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-uk</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-uae</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-india</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-malaysia</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/industries</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/api</loc>
@@ -62,23 +62,23 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/insights</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/glossary</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/faq</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/contact</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/about</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/terms</loc>
@@ -123,5 +123,13 @@
   <url>
     <loc>https://www.namxtelecom.site/insights/otp-sms-not-received-delivery-troubleshooting-guide</loc>
     <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/smpp-tlv-optional-parameters-guide</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/international-sms-termination-wholesale-buyers-guide</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
 </urlset>

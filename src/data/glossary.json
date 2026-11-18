@@ -1,0 +1,137 @@
+[
+  {
+    "term": "SS7 (Signaling System No. 7)",
+    "category": "Core Signaling",
+    "definition": "The global telecommunication protocol used by PSTN and mobile networks to route calls and SMS messages directly between mobile network operators without IP encapsulation."
+  },
+  {
+    "term": "SIGTRAN (SS7 over IP)",
+    "category": "Core Signaling",
+    "definition": "A set of protocols that allows SS7 telephone signaling traffic to be transported over IP networks (SCTP/IP), bridging traditional telecommunication hardware with modern IP networks."
+  },
+  {
+    "term": "SMPP (Short Message Peer-to-Peer)",
+    "category": "Transport Protocol",
+    "definition": "An open, industry-standard telecommunications protocol designed to provide a high-throughput data communications interface for passing SMS messages between SMSCs and Enterprise ESME platforms."
+  },
+  {
+    "term": "SMSC (Short Message Service Center)",
+    "category": "Network Element",
+    "definition": "The mobile network hardware element responsible for storing, routing, queuing, and delivering text messages between mobile devices and enterprise gateways."
+  },
+  {
+    "term": "ESME (External Short Messaging Entity)",
+    "category": "Network Element",
+    "definition": "An external application or gateway server (such as NAMX Telecom) that connects to an SMSC via SMPP to transmit and receive high-volume SMS traffic."
+  },
+  {
+    "term": "LCR (Least Cost Routing)",
+    "category": "Routing Engine",
+    "definition": "An automated algorithmic routing system that selects the path of least financial cost for an SMS message while adhering to strict quality-of-service (QoS) delivery standards."
+  },
+  {
+    "term": "PDU (Protocol Data Unit)",
+    "category": "Data Structure",
+    "definition": "The binary payload block transmitted in SMPP protocol packets containing header commands, sequence numbers, destination address, and encoded message bytes."
+  },
+  {
+    "term": "UDH (User Data Header)",
+    "category": "Encoding Spec",
+    "definition": "Header bytes appended to the payload of an SMS message instructing the receiving handset how to concatenate multi-part text messages or display binary content."
+  },
+  {
+    "term": "GSM 03.38",
+    "category": "Character Encoding",
+    "definition": "The standard 7-bit character set used in GSM cellular networks, supporting up to 160 characters per single SMS message segment."
+  },
+  {
+    "term": "MNP (Mobile Number Portability)",
+    "category": "Routing Lookup",
+    "definition": "The regulatory feature allowing mobile subscribers to retain their phone number when switching carriers, requiring real-time HLR lookup queries to route SMS accurately."
+  },
+  {
+    "term": "AIT (Artificial Traffic Inflation)",
+    "category": "Fraud Prevention",
+    "definition": "Fraudulent generation of artificially inflated SMS traffic or OTP requests aimed at exploiting revenue-share agreements, blocked by SS7 signaling firewalls."
+  },
+  {
+    "term": "DLR (Delivery Report)",
+    "category": "Analytics & Status",
+    "definition": "A standardized status receipt sent back by the receiving Mobile Network Operator (MNO) confirming whether an SMS was delivered, rejected, or expired on the subscriber's handset."
+  },
+  {
+    "term": "A2P (Application-to-Person)",
+    "category": "Messaging Traffic",
+    "definition": "Automated business messaging sent from an application to a mobile subscriber, commonly used for 2FA OTP codes, order notifications, appointment reminders, and banking alerts."
+  },
+  {
+    "term": "P2P (Person-to-Person)",
+    "category": "Messaging Traffic",
+    "definition": "Standard mobile-to-mobile text conversations exchanged directly between two human subscribers over cellular networks."
+  },
+  {
+    "term": "MCC / MNC",
+    "category": "Network Identification",
+    "definition": "Mobile Country Code (3 digits) and Mobile Network Code (2 or 3 digits) used together to uniquely identify a wireless carrier operator globally (e.g. 234-10 for O2 UK or 310-410 for AT&T USA)."
+  },
+  {
+    "term": "TPS (Transactions Per Second)",
+    "category": "Performance Metric",
+    "definition": "The number of discrete SMS message PDU payloads an SMPP bind or REST API endpoint can transmit and process per second."
+  },
+  {
+    "term": "DLT (Distributed Ledger Technology)",
+    "category": "Regulatory Compliance",
+    "definition": "Mandatory blockchain-based registration system enforced by telecom regulators (such as TRAI India) requiring registration of Sender IDs, Headers, and Content Templates."
+  },
+  {
+    "term": "HLR Lookup (Home Location Register)",
+    "category": "Network Query",
+    "definition": "A real-time database lookup to verify a phone number's current status, active network carrier, roaming state, and portability before sending SMS to prevent wasteful routing."
+  },
+  {
+    "term": "TLV (Tag-Length-Value)",
+    "category": "Transport Protocol",
+    "definition": "The optional-parameter format used in SMPP v3.4 and v5.0. Each TLV carries a 2-byte tag, a 2-byte length and a value, letting a PDU carry extra fields such as message_payload, user_message_reference, sar_msg_ref_num or receipted_message_id without changing the mandatory body."
+  },
+  {
+    "term": "SMS Termination",
+    "category": "Wholesale Routing",
+    "definition": "The final leg of a message: handing it to the destination mobile operator so it reaches the handset. A terminating route is the path a wholesale carrier uses to deliver traffic into a given MCC-MNC."
+  },
+  {
+    "term": "SMS Aggregator",
+    "category": "Wholesale Routing",
+    "definition": "A company that connects to many operators and carriers and resells access to them over a single SMPP or HTTP connection, combining traffic from many senders and routing it per destination."
+  },
+  {
+    "term": "CPaaS (Communications Platform as a Service)",
+    "category": "Wholesale Routing",
+    "definition": "A cloud platform that exposes SMS, voice, WhatsApp, RCS and verification through APIs. CPaaS providers usually buy SMS termination wholesale from carriers and aggregators."
+  },
+  {
+    "term": "P2P SMS Hubbing",
+    "category": "Wholesale Routing",
+    "definition": "Exchanging person-to-person SMS traffic between operators through a hub instead of one bilateral agreement per operator pair, with the hub handling routing, settlement and CDR reconciliation."
+  },
+  {
+    "term": "MT / MO (Mobile Terminated / Mobile Originated)",
+    "category": "Network Element",
+    "definition": "MT messages are delivered to a handset (most A2P traffic, such as OTPs). MO messages are sent from a handset, for example replies to a long code or keywords sent to a short code."
+  },
+  {
+    "term": "Sender ID",
+    "category": "Regulatory Compliance",
+    "definition": "The originator shown on the handset: an alphanumeric name (up to 11 characters), a long number or a short code. Many countries require sender IDs to be registered before traffic is accepted."
+  },
+  {
+    "term": "Grey Route",
+    "category": "Wholesale Routing",
+    "definition": "A delivery path that terminates A2P traffic through channels not authorised for it, such as SIM boxes or P2P interconnects. Grey routes are cheap but get filtered, delay OTPs and can return false delivery reports."
+  },
+  {
+    "term": "Throttling / Window Size",
+    "category": "Transport Protocol",
+    "definition": "Limits on how fast a client may submit. Throttling caps messages per second; the SMPP window is how many submit_sm PDUs may be outstanding without a response at once. Exceeding them returns ESME_RTHROTTLED."
+  }
+]

@@ -1,15 +1,14 @@
 import FAQ from "../components/FAQ";
 import WhyChooseUs from "../components/WhyChooseUs";
-import TelecomDictionary from "../components/TelecomDictionary";
 import CTA from "../components/CTA";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
-import { PageHeader } from "../components/ui";
+import { PageHeader, RelatedLinks } from "../components/ui";
 
 export const FaqPage = ({ onOpenInquiriesModal }) => {
   return (
     <div className="page-faq">
-      <PageHeader path="/faq" eyebrow={<>Technical Knowledgebase</>} title={<>Telecom Compliance &amp; Support Knowledgebase</>} intro={<>Find detailed technical documentation regarding Sender ID regulations, SS7 anti-fraud firewalling, DLR error codes, SLA uptime guarantees, and onboarding procedures.</>} />
+      <PageHeader path="/faq" eyebrow={<>Wholesale SMS · SMPP · Routing</>} title={<>Wholesale SMS &amp; SMPP FAQ</>} intro={<>Answers for aggregators, CPaaS platforms and enterprises on wholesale SMS, SMPP binds, A2P and P2P traffic, routing, delivery reports, sender ID rules and onboarding.</>} />
 
       <FAQ />
 
@@ -40,9 +39,20 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
             </div>
           </div>
 
-          <TelecomDictionary />
         </div>
       </section>
+
+      <RelatedLinks
+        title="Go deeper"
+        links={[
+          { to: "/glossary", title: "Telecom glossary", desc: "SMPP, TLV, LCR, DLR, A2P and other terms defined" },
+          { to: "/insights/smpp-error-codes-dlr-troubleshooting-guide", title: "SMPP error and DLR codes", desc: "What each command status and DLR state means" },
+          { to: "/insights/smpp-tlv-optional-parameters-guide", title: "SMPP TLV parameters", desc: "Optional parameters, encoding and DLR fields" },
+          { to: "/insights/how-to-configure-smpp-v34-bind-guide", title: "Configuring an SMPP bind", desc: "Bind types, windowing and enquire_link" },
+          { to: "/insights/a2p-vs-p2p-sms-routing", title: "A2P vs P2P routing", desc: "How the two traffic types are routed and priced" },
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "A handset-based test plan for new suppliers" },
+        ]}
+      />
 
       <WhyChooseUs />
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} />
