@@ -26,7 +26,7 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       q: "Do you offer Cloud Architecture, DevOps, and 24/7 SRE NOC management?",
-      a: "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and round-the-clock NOC monitoring with 99.99% uptime SLAs."
+      a: "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and round-the-clock NOC monitoring."
     },
     {
       q: "Can NAMX build custom AI conversational agents for WhatsApp and RCS?",
@@ -34,7 +34,7 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       q: "What engagement models and SLAs are available for IT services?",
-      a: "We provide dedicated engineering squads, project-based fixed-deliverable contracts, and staff augmentation models. All production telecom and cloud services are backed by enterprise Service Level Agreements (SLAs) including 15-minute emergency response times and 99.99% infrastructure availability."
+      a: "We provide dedicated engineering squads, project-based fixed-deliverable contracts, and staff augmentation models. All production telecom and cloud services are backed by enterprise Service Level Agreements (SLAs) with response times and availability targets agreed per contract."
     }
   ];
 
@@ -165,7 +165,7 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
           <div className="section-heading">
             <p className="stats-eyebrow">Technology Arsenal</p>
             <h2>Modern, Battle-Tested Technology Stacks</h2>
-            <p>We choose high-performance frameworks and rock-solid tools designed for 99.99% uptime.</p>
+            <p>We choose high-performance frameworks and rock-solid tools designed for high availability.</p>
           </div>
 
           <div className="ui-tabs" role="tablist" aria-label="Technology stacks">

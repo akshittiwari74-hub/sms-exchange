@@ -28,6 +28,13 @@ export const pages = [
     "keywords": "Bulk SMS Gateway, SMPP Gateway Provider, SMPP v3.4 Binds, SMPP v5.0 Protocol, International P2P SMS Hubbing, Dynamic SMS Routing, Least Cost Routing LCR"
   },
   {
+    "path": "/wholesale-sms-for-aggregators",
+    "label": "For Aggregators & CPaaS",
+    "title": "Wholesale SMS for Aggregators & CPaaS Providers | SMPP Termination | NAMX Telecom",
+    "description": "Wholesale A2P and OTP SMS termination for aggregators, resellers, CPaaS platforms and carriers: SMPP v3.4/v5.0 or REST API, test binds on your destinations, and settlement in EUR, USD or USDT.",
+    "keywords": "wholesale SMS for aggregators, CPaaS SMS supplier, SMS termination provider, wholesale SMPP provider, A2P SMS wholesale, SMS reseller routes"
+  },
+  {
     "path": "/whatsapp-business",
     "label": "WhatsApp Business",
     "title": "WhatsApp Business API & Official Meta Platform | NAMX Telecom",

@@ -52,7 +52,7 @@ const destinations = [
   { Icon: Code2, title: "API & SMPP docs", desc: "REST endpoints, SMPP specs and code samples", path: "/api" },
   { Icon: Landmark, title: "Industries", desc: "Banking, fintech, e-commerce and healthcare", path: "/industries" },
   { Icon: Laptop, title: "IT services", desc: "Gateway development, cloud and NOC services", path: "/it-services" },
-  { Icon: Headset, title: "Talk to the NOC", desc: "Quotes, test binds and onboarding", path: "/contact" },
+  { Icon: Headset, title: "For aggregators & CPaaS", desc: "Wholesale termination, test binds and onboarding", path: "/wholesale-sms-for-aggregators" },
 ];
 
 export const HomePage = ({ navigate }) => {

@@ -20,6 +20,7 @@ import { pageByPath, canonicalFor } from "./data/routes.js";
 const HomePage = lazyPage(() => import("./pages/HomePage"));
 const OtpSmsPage = lazyPage(() => import("./pages/OtpSmsPage"));
 const ServicesPage = lazyPage(() => import("./pages/ServicesPage"));
+const AggregatorsPage = lazyPage(() => import("./pages/AggregatorsPage"));
 const WhatsAppPage = lazyPage(() => import("./pages/WhatsAppPage"));
 const RcsPage = lazyPage(() => import("./pages/RcsPage"));
 const ItServicesPage = lazyPage(() => import("./pages/ItServicesPage"));
@@ -42,6 +43,7 @@ const routeTable = [
   ["/", HomePage],
   ["/otp-sms", OtpSmsPage],
   ["/services", ServicesPage],
+  ["/wholesale-sms-for-aggregators", AggregatorsPage],
   ["/whatsapp-business", WhatsAppPage],
   ["/rcs-messaging", RcsPage],
   ["/it-services", ItServicesPage],

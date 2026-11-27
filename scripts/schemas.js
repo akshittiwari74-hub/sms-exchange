@@ -109,7 +109,7 @@ export default {
             "name": "What throughput (MPS) can the NAMX WhatsApp Cloud API handle?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our infrastructure supports enterprise-grade throughput scaling from 100 up to 1,000+ messages per second (MPS), backed by direct Meta Cloud server connections and Global NOC 99.99% uptime monitoring."
+              "text": "Our infrastructure supports enterprise-grade throughput scaling from 100 up to 1,000+ messages per second (MPS), backed by direct Meta Cloud server connections and 24/7 NOC monitoring."
             }
           }
         ]
@@ -335,7 +335,7 @@ export default {
             "name": "Do you offer Cloud Architecture, DevOps, and 24/7 SRE NOC management?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and round-the-clock NOC monitoring with 99.99% uptime SLAs."
+              "text": "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and round-the-clock NOC monitoring."
             }
           },
           {
@@ -351,7 +351,7 @@ export default {
             "name": "What engagement models and SLAs are available for IT services?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We provide dedicated engineering squads, project-based fixed-deliverable contracts, and staff augmentation models. All production telecom and cloud services are backed by enterprise Service Level Agreements (SLAs) including 15-minute emergency response times and 99.99% infrastructure availability."
+              "text": "We provide dedicated engineering squads, project-based fixed-deliverable contracts, and staff augmentation models. All production telecom and cloud services are backed by enterprise Service Level Agreements (SLAs) with response times and availability targets agreed per contract."
             }
           }
         ]
@@ -590,7 +590,7 @@ export default {
             "name": "What is the difference between Direct SS7 and Wholesale LCR routes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tier-1 Direct SS7 routes feature zero-hop MNO interconnects with 100% handset DLR receipts and sub-2-second latency for time-critical 2FA OTP codes. Wholesale LCR routes optimize cost efficiency for high-volume marketing campaigns."
+              "text": "Tier-1 Direct SS7 routes feature zero-hop MNO interconnects with handset-level DLR receipts and priority handling for time-critical 2FA OTP codes. Wholesale LCR routes optimize cost efficiency for high-volume marketing campaigns."
             }
           },
           {
@@ -717,7 +717,7 @@ export default {
             "name": "How does the Least Cost Routing (LCR) engine work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our routing engine recalculates route quality, DLR latency, and price dynamically every 15 milliseconds, guaranteeing optimal cost efficiency and 99.99% message delivery."
+              "text": "Our routing engine scores each route on delivery ratio, DLR latency and price, and moves traffic to the best-performing route for each destination as those measurements change."
             }
           }
         ]
@@ -757,10 +757,10 @@ export default {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How does NAMX Telecom guarantee banking 2FA OTP delivery?",
+            "name": "How does NAMX Telecom protect banking 2FA OTP delivery?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We utilize dedicated Tier-1 SS7 direct signaling links with priority queuing, sub-2-second global latency, and dynamic failover to secondary routes to guarantee zero OTP drop-offs."
+              "text": "We utilize dedicated Tier-1 SS7 direct signaling links with priority queuing and dynamic failover to secondary routes, so OTPs are re-routed when a primary route degrades."
             }
           },
           {
@@ -845,7 +845,7 @@ export default {
             "name": "What is SMPP (Short Message Peer-to-Peer) and why do carriers prefer it over REST API?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SMPP is an open, industry-standard telecommunications protocol designed for high-concurrency, low-latency SMS transmission directly between SMSCs (Short Message Service Centers) and ESME (External Short Messaging Entity) enterprise servers. Unlike HTTP REST APIs, SMPP maintains persistent TCP/IP socket connections, eliminating HTTP header handshake overhead and achieving throughput rates exceeding 10,000 TPS per bind."
+              "text": "SMPP is an open, industry-standard telecommunications protocol designed for high-concurrency, low-latency SMS transmission directly between SMSCs (Short Message Service Centers) and ESME (External Short Messaging Entity) enterprise servers. Unlike HTTP REST APIs, SMPP maintains persistent TCP/IP socket connections, eliminating per-request HTTP overhead and sustaining far higher throughput than request-based APIs."
             }
           },
           {
@@ -938,10 +938,10 @@ export default {
           },
           {
             "@type": "Question",
-            "name": "What SLAs and uptime guarantees does NAMX Telecom provide?",
+            "name": "What SLA does NAMX Telecom provide?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We guarantee a 99.99% network availability SLA across our dual-redundant core switching nodes in Frankfurt and London, backed by sub-2.5 second delivery latency for OTP transactions and 24/7 technical NOC assistance."
+              "text": "Availability and support terms are agreed per account and set out in your service agreement. Traffic runs on redundant switching with automatic failover to secondary carrier routes, monitored 24/7 by our NOC. Ask us for the SLA terms that apply to your routes."
             }
           }
         ]

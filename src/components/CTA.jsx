@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Button from "./Button";
+import { track } from "../analytics.js";
 import "../styles/components/CTA.css";
 import EmojiIcon from "./EmojiIcon";
 
@@ -79,6 +80,8 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Wholesale SMS Term
       ...formData,
       fullPhone: fullPhoneFormatted,
     };
+
+    track("generate_lead", { form: "contact", product: formData.product, volume: formData.volume });
 
     // 1. Save to localStorage
     try {

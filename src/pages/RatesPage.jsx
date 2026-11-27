@@ -23,7 +23,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
     },
     {
       q: "What is the difference between Direct SS7 and Wholesale LCR routes?",
-      a: "Tier-1 Direct SS7 routes feature zero-hop MNO interconnects with 100% handset DLR receipts and sub-2-second latency for time-critical 2FA OTP codes. Wholesale LCR routes optimize cost efficiency for high-volume marketing campaigns."
+      a: "Tier-1 Direct SS7 routes feature zero-hop MNO interconnects with handset-level DLR receipts and priority handling for time-critical 2FA OTP codes. Wholesale LCR routes optimize cost efficiency for high-volume marketing campaigns."
     },
     {
       q: "Are there any setup fees or hidden interconnect charges?",

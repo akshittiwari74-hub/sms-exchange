@@ -11,7 +11,7 @@ export const TOP_WHOLESALE_ROUTES = [
     type: "Tier-1 Direct SS7 MNO Interconnect",
     latency: "< 1.2s",
     tps: "5,000 TPS",
-    features: ["Instant 2FA OTP SLA", "100% Handset DLR Receipts", "Dynamic Sender ID"],
+    features: ["Instant 2FA OTP SLA", "Handset DLR Receipts", "Dynamic Sender ID"],
     badge: "High Demand 🔥",
   },
   {

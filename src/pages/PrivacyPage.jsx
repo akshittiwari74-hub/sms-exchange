@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { GA_ID } from "../analytics.js";
 import CTA from "../components/CTA";
 import "../styles/pages/Subpages.css";
 import "../styles/pages/LegalPage.css";
@@ -138,7 +139,7 @@ export const PrivacyPage = ({ onOpenInquiriesModal, navigate }) => {
               <ul>
                 <li><strong>Performance of Contract (Article 6(1)(b) GDPR):</strong> Routing, switching, delivering, and confirming SMS transactions, WhatsApp Business sessions, and RCS messaging as ordered by our clients.</li>
                 <li><strong>Compliance with Legal &amp; Regulatory Obligations (Article 6(1)(c) GDPR):</strong> Telecom licensing compliance, lawful interception mandates where strictly required by authorized judicial warrants, accounting standards, and anti-money laundering (AML) requirements.</li>
-                <li><strong>Legitimate Interests (Article 6(1)(f) GDPR):</strong> Network security, SS7 anti-fraud firewalling, preventing Distributed Denial of Service (DDoS) attacks, detecting SIM-box bypass operations, and maintaining 99.99% system availability.</li>
+                <li><strong>Legitimate Interests (Article 6(1)(f) GDPR):</strong> Network security, SS7 anti-fraud firewalling, preventing Distributed Denial of Service (DDoS) attacks, detecting SIM-box bypass operations, and maintaining system availability.</li>
               </ul>
             </section>
 
@@ -278,6 +279,11 @@ export const PrivacyPage = ({ onOpenInquiriesModal, navigate }) => {
               <p>
                 We do not sell, rent, or lease consumer or customer data to third-party ad networks or data brokers under any circumstances.
               </p>
+              {GA_ID && (
+                <p>
+                  We use Google Analytics 4 to understand, in aggregate, which pages visitors read and which pages lead to enquiries (form submissions and clicks on our WhatsApp, Telegram and email links). Advertising features are disabled. For visitors in the EEA, the UK and Switzerland, Google Analytics runs without analytics cookies. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out browser add-on</a>.
+                </p>
+              )}
             </section>
 
             {/* Section 10 */}

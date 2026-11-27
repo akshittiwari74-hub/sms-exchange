@@ -32,9 +32,9 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
             </div>
             <div className="info-card">
               <span className="info-icon"><EmojiIcon char="⏱️" /></span>
-              <h3>99.99% SLA Uptime</h3>
+              <h3>Redundant Infrastructure</h3>
               <p>
-                Backed by dual-redundant data centers in Frankfurt and London with automatic failover across secondary carrier interconnects.
+                Redundant switching with automatic failover across secondary carrier interconnects, monitored 24/7 by our NOC.
               </p>
             </div>
           </div>

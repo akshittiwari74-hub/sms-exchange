@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Do you sell wholesale SMS to aggregators, resellers and CPaaS platforms?",
+    "a": "Yes. Aggregators, resellers, CPaaS platforms and carriers are our main wholesale customers. You buy termination per destination and resell it on your own platform under your own brand."
+  },
+  {
+    "q": "Can we test routes before committing volume?",
+    "a": "Yes. We set up a test bind or API key with test credits for the destinations you plan to send to, so you can check delivery, latency and delivery reports on your own handsets before you send production traffic."
+  },
+  {
+    "q": "Which currencies and payment terms do you accept?",
+    "a": "Settlement is in EUR, USD or USDT. New accounts usually start prepaid; weekly or bi-weekly post-paid terms are available for approved carriers and volume aggregators."
+  },
+  {
+    "q": "How do you send delivery reports?",
+    "a": "Over SMPP, delivery reports arrive as deliver_sm PDUs with the standard text receipt and, where available, the receipted_message_id, message_state and network_error_code TLVs. Over the REST API they are pushed to your webhook."
+  },
+  {
+    "q": "Can we exchange P2P traffic or offer you routes as a supplier?",
+    "a": "Yes. We work with carriers and aggregators on bilateral P2P traffic exchange and on buying routes. Choose \"Become a partner or supplier\" on the contact page and tell us which destinations and traffic types you can offer."
+  },
+  {
+    "q": "What traffic do you not accept?",
+    "a": "We verify every business and its use case before opening routes. Traffic that doesn't match the declared use case, or that breaks a destination's sender ID and content rules, isn't accepted."
+  }
+]

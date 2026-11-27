@@ -37,7 +37,7 @@ export const FAQ = () => {
     {
       category: "SMPP v3.4 / v5.0",
       question: "What is SMPP (Short Message Peer-to-Peer) and why do carriers prefer it over REST API?",
-      answer: "SMPP is an open, industry-standard telecommunications protocol designed for high-concurrency, low-latency SMS transmission directly between SMSCs (Short Message Service Centers) and ESME (External Short Messaging Entity) enterprise servers. Unlike HTTP REST APIs, SMPP maintains persistent TCP/IP socket connections, eliminating HTTP header handshake overhead and achieving throughput rates exceeding 10,000 TPS per bind."
+      answer: "SMPP is an open, industry-standard telecommunications protocol designed for high-concurrency, low-latency SMS transmission directly between SMSCs (Short Message Service Centers) and ESME (External Short Messaging Entity) enterprise servers. Unlike HTTP REST APIs, SMPP maintains persistent TCP/IP socket connections, eliminating per-request HTTP overhead and sustaining far higher throughput than request-based APIs."
     },
     {
       category: "SMPP v3.4 / v5.0",
@@ -102,8 +102,8 @@ export const FAQ = () => {
     },
     {
       category: "Compliance & DLRs",
-      question: "What SLAs and uptime guarantees does NAMX Telecom provide?",
-      answer: "We guarantee a 99.99% network availability SLA across our dual-redundant core switching nodes in Frankfurt and London, backed by sub-2.5 second delivery latency for OTP transactions and 24/7 technical NOC assistance."
+      question: "What SLA does NAMX Telecom provide?",
+      answer: "Availability and support terms are agreed per account and set out in your service agreement. Traffic runs on redundant switching with automatic failover to secondary carrier routes, monitored 24/7 by our NOC. Ask us for the SLA terms that apply to your routes."
     },
   ];
 

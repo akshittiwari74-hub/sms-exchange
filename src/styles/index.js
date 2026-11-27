@@ -26,7 +26,6 @@ import "./components/CTA.css";
 import "./components/Coverage.css";
 import "./components/GlassCard.css";
 import "./components/WhyChooseUs.css";
-import "./components/NetworkStatusWidget.css";
 import "./components/Services.css";
 import "./components/Industries.css";
 import "./components/ApiSnippet.css";

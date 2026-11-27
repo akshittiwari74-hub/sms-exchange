@@ -14,7 +14,7 @@ export const Services = () => {
         throughput: "15,000+ TPS Global",
         latency: "< 2.0s Global Delivery",
         protocol: "HTTP REST / Web Portal",
-        sla: "99.99% Uptime Commitment"
+        sla: "SLA agreed per account"
       },
       features: ["Upload & Cleanse Contact Lists", "Personalization Merge Tags", "Timezone-Aware Campaign Scheduling", "A/B Campaign Performance Testing", "Real-Time DLR Status Webhooks", "Sub-Account Role Permissions"],
     },
@@ -66,7 +66,7 @@ export const Services = () => {
         throughput: "Auto-Scaling Endpoints",
         latency: "< 150ms API Response",
         protocol: "REST / JSON / OpenAPI",
-        sla: "99.99% API Availability"
+        sla: "Monitored 24/7"
       },
       features: ["Node.js, Python, PHP & Java SDKs", "Sandbox Testing Environment", "Idempotency Key Verification", "Detailed Request/Response Logs", "Instant Webhook Retries", "Comprehensive API Docs"],
     },
@@ -79,7 +79,7 @@ export const Services = () => {
         throughput: "Up to 5,000 TPS Dedicated",
         latency: "< 2.5s Global Avg",
         protocol: "HTTP REST / JSON / SMPP",
-        sla: "99.99% Guaranteed SLA"
+        sla: "SLA agreed per account"
       },
       features: ["Alpha/Numeric Sender ID", "Real-Time DLR Webhooks", "Concatenated SMS (GSM 03.38)", "Unicode & Multi-language", "Failover Traffic Rerouting", "Anti-Spam Content Filtering"],
     },

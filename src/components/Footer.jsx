@@ -22,6 +22,7 @@ export const Footer = ({ navigate }) => {
         <div className="footer-column">
           <h4>Messaging &amp; APIs</h4>
           <a href="/services" onClick={(e) => handleLinkClick(e, "/services")}>A2P SMS Gateway &amp; SMPP</a>
+          <a href="/wholesale-sms-for-aggregators" onClick={(e) => handleLinkClick(e, "/wholesale-sms-for-aggregators")}>Wholesale SMS for Aggregators</a>
           <a href="/otp-sms" onClick={(e) => handleLinkClick(e, "/otp-sms")}>OTP SMS &amp; 2FA Verification API</a>
           <a href="/whatsapp-business" onClick={(e) => handleLinkClick(e, "/whatsapp-business")}>WhatsApp Business API</a>
           <a href="/rcs-messaging" onClick={(e) => handleLinkClick(e, "/rcs-messaging")}>RCS Business Messaging</a>
@@ -38,7 +39,7 @@ export const Footer = ({ navigate }) => {
           <a href="/bulk-sms-india" onClick={(e) => handleLinkClick(e, "/bulk-sms-india")}>Bulk SMS India &amp; DLT Routes</a>
           <a href="/bulk-sms-malaysia" onClick={(e) => handleLinkClick(e, "/bulk-sms-malaysia")}>Bulk SMS Malaysia &amp; APAC</a>
           <a href="/coverage" onClick={(e) => handleLinkClick(e, "/coverage")}>195+ Countries Coverage</a>
-          <a href="/rates" onClick={(e) => handleLinkClick(e, "/rates")}>Live Wholesale Rate Cards</a>
+          <a href="/rates" onClick={(e) => handleLinkClick(e, "/rates")}>Wholesale SMS Rate Cards</a>
         </div>
 
         <div className="footer-column">

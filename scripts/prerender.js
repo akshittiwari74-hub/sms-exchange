@@ -28,6 +28,7 @@ const template = fs.readFileSync(templatePath, "utf-8");
 const posts = readJson("src/data/posts.json");
 const otpFaqs = readJson("src/data/otpFaqs.json");
 const glossary = readJson("src/data/glossary.json");
+const aggregatorFaqs = readJson("src/data/aggregatorFaqs.json");
 
 // ---------------------------------------------------------------------------
 // Per-page JavaScript preloads. Pages are code-split (src/lazyPage.jsx); each
@@ -125,6 +126,38 @@ for (const r of routes) if (r.schema) r.schema = linkOrganization(r.schema);
 
 const otp = routes.find((r) => r.path === "/otp-sms");
 if (otp) otp.schema = otpSchema(otp);
+const agg = routes.find((r) => r.path === "/wholesale-sms-for-aggregators");
+if (agg) agg.schema = aggregatorSchema(agg);
+
+// Wholesale landing page: Service + FAQ built from the data the page renders.
+function aggregatorSchema(route) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: "For Aggregators & CPaaS", item: route.canonical },
+        ],
+      },
+      {
+        "@type": "Service",
+        name: "Wholesale SMS termination for aggregators and CPaaS providers",
+        serviceType: "Wholesale A2P SMS termination",
+        description: route.description,
+        provider: { "@id": SITE + "/#organization" },
+        areaServed: "Worldwide",
+        audience: { "@type": "BusinessAudience", audienceType: "SMS aggregators, CPaaS platforms, resellers and carriers" },
+        url: route.canonical,
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: aggregatorFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+    ],
+  };
+}
 
 function articleSchema(post, url) {
   return {
@@ -273,6 +306,7 @@ const pageSources = {
   "/faq": ["src/pages/FaqPage.jsx", "src/components/FAQ.jsx"],
   "/contact": ["src/pages/ContactPage.jsx"],
   "/about": ["src/pages/AboutPage.jsx"],
+  "/wholesale-sms-for-aggregators": ["src/pages/AggregatorsPage.jsx", "src/data/aggregatorFaqs.json"],
   "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx", "src/data/glossary.json"],
   "/insights": ["src/pages/BlogPage.jsx", "src/data/posts.json"],
   "/terms": ["src/pages/TermsPage.jsx"],

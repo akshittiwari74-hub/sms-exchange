@@ -2,6 +2,9 @@ import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/index.js' // all CSS, in cascade order
 import App, { preloadPage } from './App.jsx'
+import { initAnalytics } from './analytics.js'
+
+initAnalytics();
 
 const container = document.getElementById('root');
 const app = (

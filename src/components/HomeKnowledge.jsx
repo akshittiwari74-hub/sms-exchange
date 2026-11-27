@@ -99,7 +99,7 @@ const homeFaqs = [
   },
   {
     q: "What is your Service Level Agreement (SLA) for OTP and transactional delivery?",
-    a: "We guarantee a 99.99% network uptime SLA for dedicated SMPP binds and direct API routes. Time-critical OTP messages achieve a global average delivery latency of under 2.5 seconds with sub-second DLR callbacks.",
+    a: "SLA terms, including availability and support response times, are agreed per account and written into your service agreement. OTP traffic goes on priority routes, and delivery reports are pushed to you as soon as the operator returns them.",
   },
   {
     q: "How quickly can a new carrier or enterprise partner be onboarded?",

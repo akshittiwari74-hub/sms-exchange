@@ -59,15 +59,15 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
   const serviceFaqs = [
     {
       q: "What throughput and TPS can the NAMX SMPP gateway handle?",
-      a: "Our carrier-grade SMPP v3.4 and v5.0 gateway supports up to 10,000 Transactions Per Second (TPS) across multi-session transceiver binds over TLS 1.3 and IPsec VPN tunnels, backed by distributed Redis queues and sliding-window flow control."
+      a: "Our SMPP v3.4 and v5.0 gateway supports multi-session transceiver binds over TLS 1.3 or IPsec VPN tunnels. Throughput (TPS) is set per account and destination, and managed with sliding-window flow control."
     },
     {
       q: "How does the Least Cost Routing (LCR) engine work?",
-      a: "Our routing engine recalculates route quality, DLR latency, and price dynamically every 15 milliseconds, guaranteeing optimal cost efficiency, zero-hop termination, and 99.99% message delivery."
+      a: "Our routing engine scores each route on delivery ratio, DLR latency and price, and moves traffic to the best-performing route for each destination as those measurements change."
     },
     {
       q: "Do you offer WhatsApp Business API and RCS messaging with automated SMS fallback?",
-      a: "Yes! NAMX provides unified omnichannel failover routing: Google RCS messages automatically fail over to WhatsApp Business Platform (Cloud API), which in turn falls back to direct Tier-1 SS7 SMS if the recipient is offline, achieving 0% message loss."
+      a: "Yes! NAMX provides unified omnichannel failover routing: Google RCS messages automatically fail over to WhatsApp Business Platform (Cloud API), which in turn falls back to direct Tier-1 SS7 SMS if the recipient is offline, so each message has another channel if the first one fails."
     },
     {
       q: "How fast is SMPP bind provisioning?",
@@ -123,7 +123,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
                 <p>Designed for tier-1 mobile operators and enterprise messaging aggregators needing high-throughput, low-latency persistent sockets.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Protocol Versions:</strong> SMPP v3.4 (industry standard) and SMPP v5.0 (advanced session control).</li>
-                  <li>✓ <strong>Throughput TPS:</strong> Up to 10,000 TPS sustained per transceiver bind with configurable sliding window buffers.</li>
+                  <li>✓ <strong>Throughput TPS:</strong> Set per account and destination, with configurable sliding window buffers.</li>
                   <li>✓ <strong>Connection Modes:</strong> Dedicated TRX (Transceiver), TX (Transmitter), and RX (Receiver) session configurations.</li>
                   <li>✓ <strong>Transport Security:</strong> Bank-grade TLS 1.3 socket encryption or point-to-point IPsec VPN tunnels.</li>
                   <li>✓ <strong>Keep-Alive Health Checks:</strong> Automated <code>enquire_link</code> polling every 30 seconds with automatic reconnection logic.</li>
@@ -147,8 +147,8 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
                 <h3>Wholesale A2P SMS Hubbing &amp; MNO Termination</h3>
                 <p>Direct zero-hop signaling links with 250+ Mobile Network Operators across Asia, Europe, Middle East, and the Americas.</p>
                 <ul className="spec-list">
-                  <li>✓ <strong>Express OTP Priority Route:</strong> Sub-1.8 second delivery latency with 99.98% delivery rate for 2FA verification codes.</li>
-                  <li>✓ <strong>Dynamic Least Cost Routing (LCR):</strong> Algorithm evaluates real-time latency, delivery rate, and cost every 15ms.</li>
+                  <li>✓ <strong>Express OTP Priority Route:</strong> Priority queuing and failover for 2FA verification codes.</li>
+                  <li>✓ <strong>Dynamic Least Cost Routing (LCR):</strong> Routes scored continuously on latency, delivery rate and cost.</li>
                   <li>✓ <strong>Sender ID Whitelist Engine:</strong> Dynamic alphanumeric (e.g., 'YOURBANK'), shortcode, and 10DLC registration support.</li>
                   <li>✓ <strong>HLR / MNP Lookup:</strong> Real-time Home Location Register queries guarantee ported numbers route to the active carrier.</li>
                 </ul>

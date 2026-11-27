@@ -9,8 +9,8 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
 
   const industryFaqs = [
     {
-      q: "How does NAMX Telecom guarantee banking 2FA OTP delivery?",
-      a: "We utilize dedicated Tier-1 SS7 direct signaling links with priority queuing, sub-2-second global latency, and dynamic failover to secondary routes to guarantee zero OTP drop-offs."
+      q: "How does NAMX Telecom protect banking 2FA OTP delivery?",
+      a: "We utilize dedicated Tier-1 SS7 direct signaling links with priority queuing and dynamic failover to secondary routes, so OTPs are re-routed when a primary route degrades."
     },
     {
       q: "Can telecom aggregators exchange bilateral P2P traffic?",
