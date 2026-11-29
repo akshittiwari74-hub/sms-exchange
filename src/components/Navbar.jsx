@@ -87,7 +87,7 @@ export const Navbar = ({ logo, currentPath = "/", navigate }) => {
     <nav className={`navbar${scrolled ? " is-scrolled" : ""}`} ref={navRef} aria-label="Main">
       <div className="navbar-container">
         <a className="navbar-brand" href="/" onClick={(e) => go(e, "/")} aria-label="NAMX Telecom home">
-          <img src={logo} alt="" width="32" height="32" decoding="async" fetchPriority="high" className="navbar-logo-img" />
+          <img src={logo} alt="" width="42" height="29" decoding="async" fetchPriority="high" className="navbar-logo-img" />
           <span className="navbar-title">NAMX Telecom</span>
         </a>
 

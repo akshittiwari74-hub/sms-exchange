@@ -34,10 +34,9 @@
 }
 
 .navbar-logo-img {
-  width: 32px;
-  height: 32px;
+  width: 42px;
+  height: 29px;
   object-fit: contain;
-  border-radius: 50%;
 }
 
 .navbar-title {

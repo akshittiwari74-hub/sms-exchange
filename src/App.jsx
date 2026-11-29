@@ -4,7 +4,7 @@ import { BrowserRouter as Router, Routes, Route, useNavigate, useLocation, match
 import "./styles/variables.css";
 import "./App.css";
 
-import logo from "./assets/namx-logo-64.webp";
+import logo from "./assets/namx-mark.webp";
 
 import Navbar from "./components/Navbar";
 import InquiryModal from "./components/InquiryModal";
