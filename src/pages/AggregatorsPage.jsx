@@ -5,7 +5,7 @@ import CTA from "../components/CTA";
 import "../styles/pages/Subpages.css";
 import { PageHeader, Section, FaqSection, RelatedLinks } from "../components/ui";
 
-// Landing page for wholesale buyers (and Sellbird outreach). Only states what
+// Landing page for wholesale buyers. Only states what
 // is already offered elsewhere on the site; no new performance figures.
 
 const offer = [
