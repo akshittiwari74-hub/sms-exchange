@@ -84,6 +84,7 @@ const complianceRows = [
   { country: "🇬🇧 United Kingdom", path: "/bulk-sms-uk", regulator: "Ofcom, ICO (PECR)", sender: "Alphanumeric up to 11 characters", rule: "Marketing SMS needs prior consent and an opt-out; sender ID must identify the brand." },
   { country: "🇦🇪 UAE", path: "/bulk-sms-uae", regulator: "TDRA", sender: "Pre-registered alphanumeric", rule: "Promotional SMS only 7:00–21:00 local time, with a registered sender ID." },
   { country: "🇲🇾 Malaysia", path: "/bulk-sms-malaysia", regulator: "MCMC", sender: "Registered header", rule: "Commercial broadcasts are prefixed with \"RM0.00\" to show the message is free to receive." },
+  { country: "🇳🇬 Nigeria", path: "/bulk-sms-nigeria", regulator: "NCC", sender: "Registered alphanumeric", rule: "Sender IDs must be registered with operators; promotional SMS is not delivered to numbers on the DND list." },
 ];
 
 // Must stay word-for-word identical to the FAQPage JSON-LD in index.html

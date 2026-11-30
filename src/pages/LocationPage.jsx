@@ -54,6 +54,7 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     { path: "/bulk-sms-uae", name: "🇦🇪 UAE & Middle East" },
     { path: "/bulk-sms-india", name: "🇮🇳 India & DLT" },
     { path: "/bulk-sms-malaysia", name: "🇲🇾 Malaysia & APAC" },
+    { path: "/bulk-sms-nigeria", name: "🇳🇬 Nigeria & West Africa" },
     { path: "/otp-sms", name: "OTP SMS & 2FA delivery" },
     { path: "/coverage", name: "Global coverage" },
   ].filter((l) => l.path !== `/bulk-sms-${rawKey}`);
@@ -62,7 +63,7 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     <div className="page-location">
       <PageHeader
         path={`/bulk-sms-${rawKey}`}
-        eyebrow={<>{data.flag} {data.country} · Direct operator routes &amp; SMPP</>}
+        eyebrow={<>{data.flag} {data.country} · {data.eyebrow || <>Direct operator routes &amp; SMPP</>}</>}
         title={data.title}
         intro={data.subtitle}
       >
@@ -137,7 +138,7 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
         id="operators"
         eyebrow="Operator routes"
         title={`${data.country} mobile network operator routes`}
-        intro="Direct mobile network operator routes with MCC-MNC mapping, throughput and latency benchmarks."
+        intro={data.operatorsIntro || "Direct mobile network operator routes with MCC-MNC mapping, throughput and latency benchmarks."}
       >
         <div className="dlr-table-wrapper">
           <table className="dlr-table">

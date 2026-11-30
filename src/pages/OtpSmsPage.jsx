@@ -62,6 +62,7 @@ const countryRules = [
   { country: "🇬🇧 United Kingdom", path: "/bulk-sms-uk", rule: "Alphanumeric sender IDs allowed. OTPs are service messages and don't need marketing consent." },
   { country: "🇦🇪 UAE", path: "/bulk-sms-uae", rule: "Use a pre-registered transactional sender ID. OTPs are not limited to the 7:00–21:00 promotional window." },
   { country: "🇲🇾 Malaysia", path: "/bulk-sms-malaysia", rule: "Send on transactional routes with a registered header and avoid links in OTP messages." },
+  { country: "🇳🇬 Nigeria", path: "/bulk-sms-nigeria", rule: "Use a registered sender ID on a transactional route so OTPs are not filtered as promotional traffic." },
 ];
 
 const curlExample = `curl -X POST "https://api.namxtelecom.com/v1/sms/send" \\

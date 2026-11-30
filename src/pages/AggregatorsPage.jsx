@@ -107,7 +107,7 @@ export const AggregatorsPage = ({ onOpenInquiriesModal }) => (
       title="Useful before you start"
       links={[
         { to: "/rates", title: "Wholesale SMS rates", desc: "Per-country rates for A2P and OTP traffic" },
-        { to: "/coverage", title: "Global SMS coverage", desc: "Regions, operators and country guides" },
+        { to: "/sms-interconnection", title: "Sell us your routes", desc: "Interconnection for operators and carriers" },
         { to: "/insights/fake-dlr-detection-sms-delivery-reports", title: "Detecting fake DLRs", desc: "How to tell real delivery reports from generated ones" },
       ]}
     />

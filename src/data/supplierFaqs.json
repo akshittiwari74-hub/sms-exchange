@@ -1,0 +1,22 @@
+[
+  {
+    "q": "Which destinations are you looking for?",
+    "a": "We review offers for any destination. Routes with strong OTP and transactional quality, where you hold the operator connection or are one hop from it, get the most attention. Send your full rate card and we will tell you which destinations we can use."
+  },
+  {
+    "q": "Do you test routes before sending live traffic?",
+    "a": "Yes. Every new route is tested on handsets on each network before it carries live traffic, and we compare the delivery reports with what actually arrives. Quality is monitored after go-live too."
+  },
+  {
+    "q": "How do you pay suppliers?",
+    "a": "Settlement is in EUR, USD or USDT on a billing cycle agreed in the contract. Prepaid or post-paid terms, invoice periods and dispute handling are agreed before go-live."
+  },
+  {
+    "q": "Can we exchange traffic both ways?",
+    "a": "Yes. Bilateral agreements are welcome: you terminate our traffic on your routes and we terminate yours on ours, reconciled with CDRs."
+  },
+  {
+    "q": "What do you need from us to start?",
+    "a": "Your company details, a rate card per MCC-MNC, the route type for each destination, SMPP or HTTP API connection details, and a technical and a billing contact."
+  }
+]

@@ -426,6 +426,15 @@ export default {
     },
     "areaServed": "Malaysia"
   },
+  "/bulk-sms-nigeria": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Wholesale A2P & OTP SMS Termination",
+    "provider": {
+      "@id": "https://www.namxtelecom.site/#organization"
+    },
+    "areaServed": "Nigeria"
+  },
   "/about": {
     "@context": "https://schema.org",
     "@graph": [

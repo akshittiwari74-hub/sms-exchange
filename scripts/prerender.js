@@ -29,6 +29,7 @@ const posts = readJson("src/data/posts.json");
 const otpFaqs = readJson("src/data/otpFaqs.json");
 const glossary = readJson("src/data/glossary.json");
 const aggregatorFaqs = readJson("src/data/aggregatorFaqs.json");
+const supplierFaqs = readJson("src/data/supplierFaqs.json");
 
 // ---------------------------------------------------------------------------
 // Per-page JavaScript preloads. Pages are code-split (src/lazyPage.jsx); each
@@ -128,6 +129,28 @@ const otp = routes.find((r) => r.path === "/otp-sms");
 if (otp) otp.schema = otpSchema(otp);
 const agg = routes.find((r) => r.path === "/wholesale-sms-for-aggregators");
 if (agg) agg.schema = aggregatorSchema(agg);
+const ic = routes.find((r) => r.path === "/sms-interconnection");
+if (ic) ic.schema = interconnectSchema(ic);
+
+// Supplier landing page: BreadcrumbList + FAQPage from the data the page renders.
+function interconnectSchema(route) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: "SMS Interconnection", item: route.canonical },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: supplierFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+    ],
+  };
+}
 
 // Wholesale landing page: Service + FAQ built from the data the page renders.
 function aggregatorSchema(route) {
@@ -307,6 +330,7 @@ const pageSources = {
   "/contact": ["src/pages/ContactPage.jsx"],
   "/about": ["src/pages/AboutPage.jsx"],
   "/wholesale-sms-for-aggregators": ["src/pages/AggregatorsPage.jsx", "src/data/aggregatorFaqs.json"],
+  "/sms-interconnection": ["src/pages/InterconnectPage.jsx", "src/data/supplierFaqs.json"],
   "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx", "src/data/glossary.json"],
   "/insights": ["src/pages/BlogPage.jsx", "src/data/posts.json"],
   "/terms": ["src/pages/TermsPage.jsx"],

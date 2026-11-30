@@ -80,6 +80,7 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
             <a href="/bulk-sms-usa" className="btn btn--secondary">🇺🇸 USA Gateway</a>
             <a href="/bulk-sms-india" className="btn btn--secondary">🇮🇳 India Gateway</a>
             <a href="/bulk-sms-malaysia" className="btn btn--secondary">🇲🇾 Malaysia Gateway</a>
+            <a href="/bulk-sms-nigeria" className="btn btn--secondary">🇳🇬 Nigeria Gateway</a>
           </div>
         </div>
       </section>

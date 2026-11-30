@@ -21,6 +21,7 @@ const HomePage = lazyPage(() => import("./pages/HomePage"));
 const OtpSmsPage = lazyPage(() => import("./pages/OtpSmsPage"));
 const ServicesPage = lazyPage(() => import("./pages/ServicesPage"));
 const AggregatorsPage = lazyPage(() => import("./pages/AggregatorsPage"));
+const InterconnectPage = lazyPage(() => import("./pages/InterconnectPage"));
 const WhatsAppPage = lazyPage(() => import("./pages/WhatsAppPage"));
 const RcsPage = lazyPage(() => import("./pages/RcsPage"));
 const ItServicesPage = lazyPage(() => import("./pages/ItServicesPage"));
@@ -44,6 +45,7 @@ const routeTable = [
   ["/otp-sms", OtpSmsPage],
   ["/services", ServicesPage],
   ["/wholesale-sms-for-aggregators", AggregatorsPage],
+  ["/sms-interconnection", InterconnectPage],
   ["/whatsapp-business", WhatsAppPage],
   ["/rcs-messaging", RcsPage],
   ["/it-services", ItServicesPage],
@@ -54,6 +56,7 @@ const routeTable = [
   ["/bulk-sms-uae", LocationPage, { forcedLocation: "uae" }],
   ["/bulk-sms-india", LocationPage, { forcedLocation: "india" }],
   ["/bulk-sms-malaysia", LocationPage, { forcedLocation: "malaysia" }],
+  ["/bulk-sms-nigeria", LocationPage, { forcedLocation: "nigeria" }],
   ["/industries", IndustriesPage],
   ["/api", ApiPage],
   ["/insights", BlogPage],

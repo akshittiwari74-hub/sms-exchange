@@ -512,5 +512,118 @@
       "a2p-vs-p2p-sms-routing",
       "telecom-lcr-least-cost-routing-algorithms-explained"
     ]
+  },
+  "nigeria": {
+    "country": "Nigeria",
+    "flag": "🇳🇬",
+    "iso": "NG",
+    "dialCode": "+234",
+    "eyebrow": "A2P & OTP routes · SMPP & API",
+    "title": "Wholesale SMS & SMPP Routes to Nigeria",
+    "subtitle": "A2P and OTP SMS termination to MTN, Airtel, Glo and T2 (formerly 9mobile) over SMPP or REST API. Test the routes on your own Nigerian handsets before you commit volume.",
+    "regulatoryBody": "NCC (Nigerian Communications Commission)",
+    "senderIdType": "Registered alphanumeric sender ID (up to 11 characters)",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
+    "supportedProtocols": "SMPP v3.4 / v5.0, REST JSON API",
+    "defaultEncoding": "GSM 7-bit & UCS-2 Unicode",
+    "complianceNotes": "Operators expect A2P sender IDs to be registered. Unregistered sender IDs may be replaced or blocked, and promotional messages are not delivered to numbers on the NCC Do-Not-Disturb (DND) list.",
+    "networks": [
+      {
+        "name": "MTN Nigeria",
+        "mcc": "621",
+        "mnc": "30",
+        "marketShare": "Largest",
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
+      },
+      {
+        "name": "Airtel Nigeria",
+        "mcc": "621",
+        "mnc": "20",
+        "marketShare": "Second largest",
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
+      },
+      {
+        "name": "Globacom (Glo)",
+        "mcc": "621",
+        "mnc": "50",
+        "marketShare": "Third largest",
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
+      },
+      {
+        "name": "T2 (formerly 9mobile)",
+        "mcc": "621",
+        "mnc": "60",
+        "marketShare": "Smaller",
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need to register a sender ID to send SMS to Nigeria?",
+        "a": "Yes, in practice. Nigerian operators expect A2P sender IDs to be registered before traffic is sent. Unregistered sender IDs may be replaced with a generic sender or blocked. Send us the sender IDs you plan to use and we will tell you what registration each one needs."
+      },
+      {
+        "q": "What is the DND list and does it affect OTP messages?",
+        "a": "The NCC Do-Not-Disturb (DND) service lets subscribers opt out of promotional messages. Promotional SMS to numbers on the list is not delivered. OTPs and transactional alerts should be sent on transactional routes with a registered sender ID, so they are not treated as promotional traffic."
+      },
+      {
+        "q": "Which networks does a Nigeria SMS route need to reach?",
+        "a": "MTN, Airtel, Glo and T2 (formerly 9mobile). MTN and Airtel carry most subscribers, but a route needs all four for full reach. Numbers can be ported between operators, so lookup-based routing sends each message to the right network."
+      },
+      {
+        "q": "Can I test Nigeria routes before buying volume?",
+        "a": "Yes. We open a test bind or API key with test credits so you can send to your own Nigerian handsets on each network and compare what arrives with the delivery reports, before you commit production traffic."
+      },
+      {
+        "q": "Do you buy Nigeria routes as well as sell them?",
+        "a": "Yes. If you are an operator, aggregator or wholesaler with good Nigeria termination, see our interconnection page and send us your rate card."
+      }
+    ],
+    "guideIntro": [
+      "Nigeria is one of Africa's largest mobile markets and an important destination for OTP and transactional SMS from banks, fintech apps and international platforms. The sector is regulated by the Nigerian Communications Commission (NCC). Four networks carry almost all subscribers: MTN, Airtel, Globacom (Glo) and T2, formerly 9mobile.",
+      "Two local rules matter most for A2P senders. First, operators expect sender IDs to be registered; traffic with unregistered sender IDs can be blocked or have its sender replaced. Second, subscribers can join the NCC Do-Not-Disturb (DND) list to stop promotional messages, so promotional traffic and transactional traffic such as OTPs must go on the right route. Personal data in your contact lists is covered by the Nigeria Data Protection Act 2023."
+    ],
+    "checklist": [
+      "Register every sender ID you plan to use before sending production traffic.",
+      "Send OTPs and account alerts on transactional routes, never on promotional routes.",
+      "Expect promotional messages to DND-registered numbers not to be delivered.",
+      "Collect consent for marketing and honour opt-out requests under the Nigeria Data Protection Act 2023.",
+      "Test each network (MTN, Airtel, Glo, T2) on real handsets and compare results with the DLRs."
+    ],
+    "numberTypes": [
+      {
+        "type": "Registered alphanumeric (transactional)",
+        "throughput": "High",
+        "setup": "Days",
+        "bestFor": "OTP, banking and account alerts"
+      },
+      {
+        "type": "Registered alphanumeric (promotional)",
+        "throughput": "High",
+        "setup": "Days",
+        "bestFor": "Marketing to non-DND subscribers"
+      },
+      {
+        "type": "Short code",
+        "throughput": "High",
+        "setup": "Weeks",
+        "bestFor": "Two-way and keyword services"
+      }
+    ],
+    "relatedGuides": [
+      "international-sms-termination-wholesale-buyers-guide",
+      "fake-dlr-detection-sms-delivery-reports",
+      "preventing-artificial-traffic-inflation-ait-sms"
+    ],
+    "operatorsIntro": "Networks covered, with their MCC-MNC codes. Throughput is agreed per bind, and delivery speed and DLR accuracy are measured on your own test traffic."
   }
 }

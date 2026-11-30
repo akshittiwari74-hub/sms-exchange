@@ -35,6 +35,13 @@ export const pages = [
     "keywords": "wholesale SMS for aggregators, CPaaS SMS supplier, SMS termination provider, wholesale SMPP provider, A2P SMS wholesale, SMS reseller routes"
   },
   {
+    "path": "/sms-interconnection",
+    "label": "SMS Interconnection",
+    "title": "SMS Interconnection for Operators & Route Suppliers | Sell SMS Routes | NAMX Telecom",
+    "description": "Operators, aggregators and wholesale carriers: sell your A2P and OTP SMS routes to NAMX Telecom. Send your rate card, pass a handset test and get live traffic, with settlement in EUR, USD or USDT.",
+    "keywords": "SMS interconnection, sell SMS routes, SMS route supplier, SMS termination supplier, bilateral SMS exchange, A2P SMS vendor, SMS carrier partnership"
+  },
+  {
     "path": "/whatsapp-business",
     "label": "WhatsApp Business",
     "title": "WhatsApp Business API & Official Meta Platform | NAMX Telecom",
@@ -66,7 +73,7 @@ export const pages = [
     "path": "/coverage",
     "label": "Coverage",
     "title": "Global SMS Coverage & International SMS Termination (195+ Countries) | NAMX Telecom",
-    "description": "International SMS termination across 195+ countries by region: operators reached, SMPP and API connectivity, and country guides for the USA, UK, UAE, India and Malaysia. Check coverage for your destinations.",
+    "description": "International SMS termination across 195+ countries by region: operators reached, SMPP and API connectivity, and country guides for the USA, UK, UAE, India, Malaysia and Nigeria. Check coverage for your destinations.",
     "keywords": "Global Bulk SMS Coverage, International SMS Routes, Direct SS7 Interconnects, SMS Routing Engine, Zero-Hop Carrier Termination, Wholesale SMS Reach"
   },
   {
@@ -107,6 +114,14 @@ export const pages = [
     "title": "Wholesale Bulk SMS Provider Malaysia | Direct MCMC Routes & SMPP Gateway | NAMX Telecom",
     "description": "Wholesale Bulk SMS provider in Malaysia. Direct CelcomDigi, Maxis, U Mobile SMS gateway, MCMC anti-scam compliance, fast OTP delivery & custom quotes.",
     "keywords": "Wholesale Bulk SMS Malaysia, CelcomDigi SMS Route, Maxis Wholesale SMS, MCMC Compliant SMS, Malaysia SMPP Gateway",
+    "parent": "/coverage"
+  },
+  {
+    "path": "/bulk-sms-nigeria",
+    "label": "Nigeria",
+    "title": "Wholesale SMS Nigeria | A2P & OTP Routes to MTN, Airtel, Glo | NAMX Telecom",
+    "description": "Wholesale A2P and OTP SMS termination to Nigeria: MTN, Airtel, Glo and T2 over SMPP or REST API. Sender ID registration, NCC DND rules and handset-tested routes. Request a Nigeria quote.",
+    "keywords": "wholesale SMS Nigeria, bulk SMS Nigeria, Nigeria SMS route, MTN Nigeria SMS, Nigeria OTP SMS, Nigeria SMPP gateway, A2P SMS Nigeria",
     "parent": "/coverage"
   },
   {

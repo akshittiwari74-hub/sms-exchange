@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import {
   ChevronDown, KeyRound, Cable, MessageCircle, Smartphone, Laptop, Globe, BarChart3,
-  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, Menu, X,
+  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, ArrowLeftRight, Menu, X,
 } from "lucide-react";
 import "../styles/components/Navbar.css";
 
@@ -15,6 +15,7 @@ const menus = [
       { Icon: KeyRound, label: "OTP SMS", desc: "2FA codes on direct routes", path: "/otp-sms" },
       { Icon: Cable, label: "SMS & SMPP gateway", desc: "Wholesale A2P, binds and LCR", path: "/services" },
       { Icon: Network, label: "For aggregators & CPaaS", desc: "Wholesale termination and test binds", path: "/wholesale-sms-for-aggregators" },
+      { Icon: ArrowLeftRight, label: "Sell us your routes", desc: "Interconnection for operators and carriers", path: "/sms-interconnection" },
       { Icon: MessageCircle, label: "WhatsApp Business", desc: "Meta Cloud API messaging", path: "/whatsapp-business" },
       { Icon: Smartphone, label: "RCS Messaging", desc: "Branded rich messages", path: "/rcs-messaging" },
       { Icon: Laptop, label: "IT Services", desc: "Gateway, cloud and NOC engineering", path: "/it-services" },
@@ -30,6 +31,7 @@ const menus = [
       { flag: "🇦🇪", label: "UAE", desc: "TDRA-registered senders", path: "/bulk-sms-uae" },
       { flag: "🇮🇳", label: "India", desc: "DLT-compliant routes", path: "/bulk-sms-india" },
       { flag: "🇲🇾", label: "Malaysia", desc: "MCMC rules and RM0.00", path: "/bulk-sms-malaysia" },
+      { flag: "🇳🇬", label: "Nigeria", desc: "MTN, Airtel, Glo and T2", path: "/bulk-sms-nigeria" },
     ],
   },
   {
