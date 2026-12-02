@@ -206,6 +206,12 @@ function articleSchema(post, url) {
         author: { "@id": SITE + "/#organization" },
         publisher: { "@id": SITE + "/#organization" },
       },
+      ...(post.faqs?.length
+        ? [{
+            "@type": "FAQPage",
+            mainEntity: post.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }]
+        : []),
     ],
   };
 }

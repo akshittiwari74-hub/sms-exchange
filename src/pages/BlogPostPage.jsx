@@ -27,12 +27,20 @@ function withAnchors(html) {
 
 const readingTime = (html) => Math.max(1, Math.round(html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length / 220));
 
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+// Optional per-guide FAQ (posts.json "faqs"); the same data feeds the FAQPage schema in prerender.
+const faqHtml = (faqs) =>
+  faqs?.length
+    ? "<h2>Frequently asked questions</h2>" + faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")
+    : "";
+
 export const BlogPostPage = ({ onOpenInquiriesModal }) => {
   const { slug } = useParams();
   const post = posts.find((p) => p.slug === slug);
   if (!post) return <NotFoundPage />;
 
-  const { html, toc } = withAnchors(post.content);
+  const { html, toc } = withAnchors(post.content + faqHtml(post.faqs));
   const related = posts
     .filter((p) => p.slug !== post.slug)
     .sort((a, b) => {
