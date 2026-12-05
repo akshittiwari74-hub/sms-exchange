@@ -87,7 +87,7 @@ export function preloadPage(pathname) {
   return hit ? hit[1].load() : Promise.resolve();
 }
 
-/** Load every page (prerendering, and idle prefetch in the browser). */
+/** Load every page (used by the prerender script). */
 export function preloadAllPages() {
   return Promise.all([...new Set(routeTable.map(([, Page]) => Page))].map((Page) => Page.load()));
 }
@@ -135,9 +135,12 @@ export function AppContent() {
     if (typeof IntersectionObserver === "undefined" || typeof MutationObserver === "undefined") return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     // Sections already on screen stay as painted; only ones below the fold fade in.
-    document
-      .querySelectorAll(".ui-section, .kb-section, .home-products")
-      .forEach((el) => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add("is-visible"); });
+    // Measure every section first, then change classes, so layout is only calculated once.
+    const sections = [...document.querySelectorAll(".ui-section, .kb-section, .home-products")];
+    const viewport = window.innerHeight;
+    sections
+      .filter((el) => el.getBoundingClientRect().top < viewport)
+      .forEach((el) => el.classList.add("is-visible"));
     document.documentElement.classList.add("js-reveal");
     const io = new IntersectionObserver(
       (entries) => entries.forEach((e) => {
@@ -158,14 +161,17 @@ export function AppContent() {
     return () => { io.disconnect(); mo.disconnect(); };
   }, []);
 
-  // After the page has loaded, fetch the other pages' code in the background
-  // so in-site navigation is instant (skipped when the user saves data).
+  // Fetch a page's code when the visitor shows intent to open it (mouse over,
+  // touch or keyboard focus on an internal link), so navigation stays instant
+  // without downloading every page up front.
   useEffect(() => {
-    if (navigator.connection?.saveData) return;
-    const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 2000));
-    const start = () => idle(() => preloadAllPages());
-    if (document.readyState === "complete") start();
-    else window.addEventListener("load", start, { once: true });
+    const onIntent = (e) => {
+      const a = e.target.closest?.("a[href^='/']");
+      if (a) preloadPage(new URL(a.href).pathname);
+    };
+    const opts = { passive: true, capture: true };
+    ["pointerover", "touchstart", "focusin"].forEach((t) => document.addEventListener(t, onIntent, opts));
+    return () => ["pointerover", "touchstart", "focusin"].forEach((t) => document.removeEventListener(t, onIntent, opts));
   }, []);
 
   const commonProps = {

@@ -9,6 +9,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { execFileSync } from "child_process";
+import Beasties from "beasties";
 import { pages, SITE, canonicalFor } from "../src/data/routes.js";
 import schemas from "./schemas.js";
 import { render, ready } from "../dist/server/entry-server.js";
@@ -414,6 +415,35 @@ if (missing.length) {
   html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\s*/g, "");
   fs.writeFileSync(path.join(distDir, "404.html"), html, "utf-8");
   console.log("Prerendered 404.html");
+}
+
+// ---------------------------------------------------------------------------
+// Critical CSS: inline the rules each page's HTML uses, so the first paint
+// doesn't wait for the stylesheet; the full stylesheet still loads (without
+// blocking) for everything rendered later by JavaScript.
+// ---------------------------------------------------------------------------
+{
+  const beasties = new Beasties({
+    path: distDir,
+    publicPath: "/",
+    preload: "media",
+    pruneSource: false,
+    reduceInlineStyles: false,
+    inlineFonts: false,
+    preloadFonts: false,
+    keyframes: "critical",
+    logLevel: "warn",
+  });
+  const htmlFiles = [path.join(distDir, "404.html")];
+  for (const route of routes) htmlFiles.push(path.join(distDir, route.path.slice(1), "index.html"));
+  let before = 0, after = 0;
+  for (const file of htmlFiles) {
+    const html = fs.readFileSync(file, "utf-8");
+    const out = await beasties.process(html);
+    before += html.length; after += out.length;
+    fs.writeFileSync(file, out, "utf-8");
+  }
+  console.log(`Critical CSS inlined in ${htmlFiles.length} pages (+${Math.round((after - before) / htmlFiles.length / 1024)} KB per page, uncompressed)`);
 }
 
 // ---------------------------------------------------------------------------
