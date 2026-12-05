@@ -297,6 +297,33 @@ function setMeta(html, attr, key, value) {
   return html.replace(re, `<meta ${attr}="${key}" content="${escAttr(value)}" />`);
 }
 
+// FAQ schema must match the FAQ visible on the page: rebuild it from the
+// rendered accordion (FaqSection / FAQ component). Pages without a visible FAQ
+// lose any FAQPage node. Guides render their FAQ as article content and keep
+// the schema generated from posts.json.
+const decode = (t) => t.replace(/<!-- -->/g, "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, "\"").replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
+function renderedFaqs(appHtml) {
+  const items = [];
+  for (const seg of appHtml.split(/class="faq-item(?=[ "])/).slice(1)) {
+    const cut = seg.indexOf("class=\"faq-answer\"");
+    if (cut < 0) continue;
+    const qs = [...seg.slice(0, cut).matchAll(/<span>([\s\S]*?)<\/span>/g)];
+    const am = seg.slice(cut).match(/^class="faq-answer"[^>]*><p>([\s\S]*?)<\/p>/);
+    if (qs.length && am) items.push({ q: decode(qs[qs.length - 1][1]), a: decode(am[1]) });
+  }
+  return items;
+}
+function syncFaqSchema(route, appHtml) {
+  if (route.path.startsWith("/insights/")) return route.schema;
+  const faqs = renderedFaqs(appHtml);
+  const schema = route.schema ? JSON.parse(JSON.stringify(route.schema)) : null;
+  const graph = schema ? (schema["@graph"] || [schema]) : [];
+  const rest = graph.filter((n) => n["@type"] !== "FAQPage");
+  if (faqs.length) rest.push({ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
+  if (!rest.length) return null;
+  return { "@context": "https://schema.org", "@graph": rest.map((n) => { const c = { ...n }; delete c["@context"]; return c; }) };
+}
+
 function buildHtml(route, appHtml) {
   let html = template.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
 
@@ -315,6 +342,7 @@ function buildHtml(route, appHtml) {
     html = setMeta(html, "name", "twitter:url", route.canonical);
   }
 
+  route.schema = syncFaqSchema(route, appHtml);
   if (route.schema) {
     html = html.replace("</head>", `  <script type="application/ld+json">\n${JSON.stringify(route.schema, null, 2)}\n  </script>\n</head>`);
   }

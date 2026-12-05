@@ -59,7 +59,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
   const serviceFaqs = [
     {
       q: "What throughput and TPS can the NAMX SMPP gateway handle?",
-      a: "Our SMPP v3.4 and v5.0 gateway supports multi-session transceiver binds over TLS 1.3 or IPsec VPN tunnels. Throughput (TPS) is set per account and destination, and managed with sliding-window flow control."
+      a: "Our SMPP v3.4 and v5.0 gateway supports multi-session transceiver binds over TLS or IPsec VPN tunnels. Throughput (TPS) is set per account and destination, and managed with sliding-window flow control."
     },
     {
       q: "How does the Least Cost Routing (LCR) engine work?",

@@ -177,7 +177,7 @@ export default {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Sub-200ms Zero-Drop SS7 SMS Fallback"
+                "name": "Automatic SMS Fallback"
               }
             }
           ]
@@ -254,7 +254,7 @@ export default {
         "@type": "Service",
         "name": "Enterprise IT Services & Custom Telecom Software Engineering",
         "serviceType": "Enterprise IT Software & Telecom Engineering Services",
-        "description": "Full-suite enterprise IT software engineering, telecom SMPP gateway development, cloud DevOps, AI automation, and 24/7 managed Global NOC services.",
+        "description": "Full-suite enterprise IT software engineering, telecom SMPP gateway development, cloud DevOps, AI automation, and managed NOC services.",
         "category": "Enterprise IT & Telecom Software Engineering",
         "provider": {
           "@type": "Organization",
@@ -305,7 +305,7 @@ export default {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "24/7 Managed NOC & Telecom Operations"
+                "name": "Managed NOC & Telecom Operations"
               }
             }
           ]
