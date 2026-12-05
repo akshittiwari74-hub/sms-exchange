@@ -5,6 +5,7 @@ import Hero from "../components/Hero";
 import TrustBar from "../components/TrustBar";
 import Button from "../components/Button";
 import HomeKnowledge from "../components/HomeKnowledge";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/HomePage.css";
 
 const products = [
@@ -109,6 +110,8 @@ export const HomePage = ({ navigate }) => {
           </div>
         </div>
       </section>
+
+      <TestCreditsBanner source="home" />
 
       <HomeKnowledge navigate={navigate} />
 

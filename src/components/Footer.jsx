@@ -51,6 +51,9 @@ export const Footer = ({ navigate }) => {
           <a href="/insights/what-is-smpp-v34-guide" onClick={(e) => handleLinkClick(e, "/insights/what-is-smpp-v34-guide")}>What is SMPP v3.4? Complete Guide</a>
           <a href="/insights/a2p-vs-p2p-sms-routing" onClick={(e) => handleLinkClick(e, "/insights/a2p-vs-p2p-sms-routing")}>A2P vs P2P Routing Explained</a>
           <a href="/insights/what-is-an-sms-aggregator" onClick={(e) => handleLinkClick(e, "/insights/what-is-an-sms-aggregator")}>What Is an SMS Aggregator?</a>
+          <a href="/tools" onClick={(e) => handleLinkClick(e, "/tools")}>Free SMS &amp; SMPP Tools</a>
+          <a href="/tools/sms-character-counter" onClick={(e) => handleLinkClick(e, "/tools/sms-character-counter")}>SMS Character Counter</a>
+          <a href="/tools/smpp-pdu-decoder" onClick={(e) => handleLinkClick(e, "/tools/smpp-pdu-decoder")}>SMPP PDU Decoder</a>
           <a href="/insights/what-is-sms-hubbing-p2p-sms-hub" onClick={(e) => handleLinkClick(e, "/insights/what-is-sms-hubbing-p2p-sms-hub")}>SMS Hubbing Explained</a>
           <a href="/insights/sms-grey-routes-sim-farms" onClick={(e) => handleLinkClick(e, "/insights/sms-grey-routes-sim-farms")}>SMS Grey Routes &amp; SIM Farms</a>
           <a href="/insights/wholesale-sms-pricing-termination-rates" onClick={(e) => handleLinkClick(e, "/insights/wholesale-sms-pricing-termination-rates")}>How Wholesale SMS Pricing Works</a>

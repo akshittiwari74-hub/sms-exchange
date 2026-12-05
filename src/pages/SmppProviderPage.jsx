@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Cable, ShieldCheck, FileCheck2, Gauge, Globe, Wrench } from "lucide-react";
 import smppFaqs from "../data/smppFaqs.json";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import { PageHeader, Section, FaqSection, RelatedLinks } from "../components/ui";
 
@@ -125,6 +126,8 @@ export const SmppProviderPage = ({ onOpenInquiriesModal }) => (
         </ul>
       </div>
     </Section>
+
+    <TestCreditsBanner source="smpp-provider" />
 
     <FaqSection eyebrow="SMPP FAQ" title="SMPP account questions" items={smppFaqs} badge="SMPP" />
 

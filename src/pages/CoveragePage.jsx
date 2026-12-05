@@ -1,6 +1,7 @@
 import Coverage from "../components/Coverage";
 import WhyChooseUs from "../components/WhyChooseUs";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, RelatedLinks } from "../components/ui";
@@ -95,6 +96,8 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
         ]}
       />
       <WhyChooseUs />
+      <TestCreditsBanner source="coverage" />
+
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct="International Coverage Enquiry" />
     </div>
   );

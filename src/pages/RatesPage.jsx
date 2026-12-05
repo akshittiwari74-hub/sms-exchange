@@ -2,6 +2,7 @@ import TopRoutesSpotlight from "../components/TopRoutesSpotlight";
 import RouteInspector from "../components/RouteInspector";
 import RouteRatesTable from "../components/RouteRatesTable";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, FaqSection, RelatedLinks } from "../components/ui";
@@ -81,6 +82,8 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
           { to: "/insights/telecom-lcr-least-cost-routing-algorithms-explained", title: "Least-cost routing (LCR)", desc: "Why the cheapest route is rarely the best one" },
         ]}
       />
+
+      <TestCreditsBanner source="rates" />
 
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct="Wholesale SMS Rates" />
     </div>

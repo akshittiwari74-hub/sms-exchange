@@ -9,6 +9,7 @@ import EmojiIcon from "./EmojiIcon";
 // preselect one with /contact?topic=<option>#contact.
 export const PRODUCT_OPTIONS = [
   "Wholesale SMS Termination",
+  "Free Test Credits",
   "Wholesale SMS Rates",
   "Carrier SMPP Bind",
   "OTP SMS / 2FA Verification",
@@ -38,7 +39,7 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Wholesale SMS Term
   const { search } = useLocation();
   useEffect(() => {
     const topic = new URLSearchParams(search).get("topic");
-    if (!topic || !PRODUCT_OPTIONS.includes(topic)) return;
+    if (!topic || !(PRODUCT_OPTIONS.includes(topic) || document.querySelector(`#form-product-select option[value="${CSS.escape(topic)}"]`))) return;
     setFormData((prev) => ({ ...prev, product: topic }));
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [search]);

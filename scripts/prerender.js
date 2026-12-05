@@ -138,11 +138,40 @@ if (smppRoute) smppRoute.schema = landingSchema(smppRoute, {
   crumb: "SMPP Provider", name: "SMPP accounts for A2P SMS", serviceType: "SMPP SMS connectivity",
   audience: "SMS aggregators, CPaaS platforms, enterprises and operators", faqs: smppFaqs,
 });
+for (const t of routes.filter((r) => r.path.startsWith("/tools/"))) t.schema = toolSchema(t);
 const a2pRoute = routes.find((r) => r.path === "/a2p-sms");
 if (a2pRoute) a2pRoute.schema = landingSchema(a2pRoute, {
   crumb: "A2P SMS", name: "A2P SMS for enterprises", serviceType: "A2P SMS messaging",
   audience: "Enterprises sending OTPs, alerts and notifications", faqs: a2pFaqs,
 });
+
+// Free browser tools: BreadcrumbList + WebApplication (FAQ added from the rendered page).
+function toolSchema(route) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: "Free Tools", item: SITE + "/tools" },
+          { "@type": "ListItem", position: 3, name: route.label, item: route.canonical },
+        ],
+      },
+      {
+        "@type": "WebApplication",
+        name: route.label,
+        description: route.description,
+        url: route.canonical,
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Any (runs in the browser)",
+        isAccessibleForFree: true,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+        provider: { "@id": SITE + "/#organization" },
+      },
+    ],
+  };
+}
 
 // Generic commercial landing page: BreadcrumbList + Service + FAQPage.
 function landingSchema(route, o) {
@@ -409,6 +438,10 @@ const pageSources = {
   "/sms-interconnection": ["src/pages/InterconnectPage.jsx", "src/data/supplierFaqs.json"],
   "/smpp-provider": ["src/pages/SmppProviderPage.jsx", "src/data/smppFaqs.json"],
   "/a2p-sms": ["src/pages/A2pSmsPage.jsx", "src/data/a2pFaqs.json"],
+  "/tools": ["src/pages/ToolsPage.jsx"],
+  "/tools/sms-character-counter": ["src/pages/SmsCounterPage.jsx", "src/lib/smsEncoding.js"],
+  "/tools/sms-cost-calculator": ["src/pages/SmsCostPage.jsx"],
+  "/tools/smpp-pdu-decoder": ["src/pages/SmppDecoderPage.jsx", "src/lib/smppPdu.js"],
   "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx", "src/data/glossary.json"],
   "/insights": ["src/pages/BlogPage.jsx", "src/data/posts.json"],
   "/terms": ["src/pages/TermsPage.jsx"],

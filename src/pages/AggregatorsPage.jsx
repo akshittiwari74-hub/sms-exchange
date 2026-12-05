@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Globe, Cable, FileCheck2, BadgeCheck, ArrowLeftRight, Wallet } from "lucide-react";
 import aggregatorFaqs from "../data/aggregatorFaqs.json";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import { PageHeader, Section, FaqSection, RelatedLinks } from "../components/ui";
 
@@ -100,6 +101,8 @@ export const AggregatorsPage = ({ onOpenInquiriesModal }) => (
         </p>
       </div>
     </Section>
+
+    <TestCreditsBanner source="aggregators" />
 
     <FaqSection eyebrow="Wholesale FAQ" title="Questions from aggregators and CPaaS providers" items={aggregatorFaqs} badge="Wholesale" />
 

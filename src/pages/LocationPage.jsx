@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom";
 import corridors from "../data/corridors.json";
 import posts from "virtual:posts-meta";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, Section, FaqSection } from "../components/ui";
@@ -193,6 +194,8 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
         items={data.faqs}
         badge={data.country}
       />
+
+      <TestCreditsBanner source="location" />
 
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct={`Wholesale SMS Route - ${data.country}`} />
     </div>

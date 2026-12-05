@@ -1,6 +1,7 @@
 import otpFaqs from "../data/otpFaqs.json";
 import posts from "virtual:posts-meta";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, Section, FaqSection } from "../components/ui";
@@ -264,6 +265,8 @@ export const OtpSmsPage = ({ onOpenInquiriesModal, navigate }) => {
       )}
 
       <FaqSection eyebrow="OTP SMS FAQ" title="Frequently asked questions about OTP SMS" items={otpFaqs} badge="OTP" />
+
+      <TestCreditsBanner source="otp-sms" />
 
       <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct="OTP SMS / 2FA Verification" />
     </div>

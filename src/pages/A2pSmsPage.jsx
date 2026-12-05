@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { KeyRound, BellRing, Truck, Megaphone, Code2, Cable, BadgeCheck, FileCheck2 } from "lucide-react";
 import a2pFaqs from "../data/a2pFaqs.json";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import { PageHeader, Section, FaqSection, RelatedLinks } from "../components/ui";
 
@@ -105,6 +106,8 @@ export const A2pSmsPage = ({ onOpenInquiriesModal }) => (
         </p>
       </div>
     </Section>
+
+    <TestCreditsBanner source="a2p-sms" />
 
     <FaqSection eyebrow="A2P SMS FAQ" title="Questions from enterprise senders" items={a2pFaqs} badge="A2P SMS" />
 

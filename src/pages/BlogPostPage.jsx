@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import { ArrowRight, Clock } from "lucide-react";
 import posts from "../data/posts.json";
 import CTA from "../components/CTA";
+import TestCreditsBanner from "../components/TestCreditsBanner";
 import NotFoundPage from "./NotFoundPage";
 import { Breadcrumbs } from "../components/ui";
 import "../styles/pages/Subpages.css";
@@ -88,6 +89,8 @@ export const BlogPostPage = ({ onOpenInquiriesModal }) => {
         )}
         <article className="blog-content" dangerouslySetInnerHTML={{ __html: html }} />
       </div>
+
+      <TestCreditsBanner source="guide" />
 
       {related.length > 0 && (
         <section className="ui-section ui-section--alt" aria-labelledby="related-posts">

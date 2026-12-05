@@ -160,6 +160,37 @@ export const pages = [
     "keywords": "Telecom Blog, SMPP Guide, SMS Routing Insights"
   },
   {
+    "path": "/tools",
+    "label": "Free Tools",
+    "title": "Free SMS & SMPP Tools: Counter, Cost Calculator, PDU Decoder | NAMX",
+    "description": "Free SMS and SMPP tools: count SMS characters and parts, compare routes on cost per delivered message, and decode SMPP PDUs in hex. Runs in your browser.",
+    "keywords": "SMS tools, SMPP tools, SMS character counter, SMS cost calculator, SMPP PDU decoder"
+  },
+  {
+    "path": "/tools/sms-character-counter",
+    "label": "SMS Character Counter",
+    "title": "SMS Character Counter: GSM-7 vs Unicode & SMS Parts | NAMX",
+    "description": "Free SMS character counter: see if your message is GSM-7 or Unicode (UCS-2), how many characters and SMS parts it uses, and which characters force Unicode.",
+    "keywords": "SMS character counter, SMS length calculator, SMS segment calculator, GSM-7 character counter, UCS-2 SMS length, SMS parts calculator",
+    "parent": "/tools"
+  },
+  {
+    "path": "/tools/sms-cost-calculator",
+    "label": "SMS Cost Calculator",
+    "title": "SMS Cost Calculator: Cost per Delivered Message | NAMX Telecom",
+    "description": "Free SMS cost calculator: compare two SMS routes on monthly cost and cost per delivered message, using your volume, SMS parts, rates and measured delivery.",
+    "keywords": "SMS cost calculator, bulk SMS cost calculator, SMS pricing calculator, cost per delivered SMS, SMS route comparison",
+    "parent": "/tools"
+  },
+  {
+    "path": "/tools/smpp-pdu-decoder",
+    "label": "SMPP PDU Decoder",
+    "title": "SMPP PDU Decoder: Decode submit_sm, deliver_sm & TLVs | NAMX",
+    "description": "Free online SMPP PDU decoder: paste hex to decode the header, command_status, submit_sm and deliver_sm fields, delivery receipts and TLV parameters.",
+    "keywords": "SMPP PDU decoder, SMPP decoder online, SMPP hex decoder, decode submit_sm, deliver_sm decoder, SMPP TLV decoder",
+    "parent": "/tools"
+  },
+  {
     "path": "/glossary",
     "label": "Glossary",
     "title": "SMPP & SMS Glossary: TLV, LCR, DLR, A2P & SS7 Explained | NAMX Telecom",

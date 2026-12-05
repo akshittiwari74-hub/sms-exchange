@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import {
   ChevronDown, KeyRound, Cable, MessageCircle, Smartphone, Laptop, Globe, BarChart3,
-  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, ArrowLeftRight, Server, MessageSquareText, Menu, X,
+  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, ArrowLeftRight, Server, MessageSquareText, Wrench, Menu, X,
 } from "lucide-react";
 import "../styles/components/Navbar.css";
 
@@ -42,6 +42,7 @@ const menus = [
     items: [
       { Icon: Code2, label: "API & SMPP docs", desc: "Endpoints, PDUs and code samples", path: "/api" },
       { Icon: BookOpen, label: "Guides", desc: "Engineering & compliance articles", path: "/insights" },
+      { Icon: Wrench, label: "Free SMS tools", desc: "Character counter, cost calculator, PDU decoder", path: "/tools" },
       { Icon: Landmark, label: "Industries", desc: "Banking, e-commerce, healthcare", path: "/industries" },
       { Icon: Library, label: "Glossary", desc: "Telecom & SMPP terminology", path: "/glossary" },
       { Icon: HelpCircle, label: "FAQ", desc: "Routing, billing and onboarding", path: "/faq" },
