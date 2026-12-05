@@ -39,6 +39,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
       {/* Informative Guidance Section */}
       <section className="subpage-info-section">
         <div className="container">
+          <h2 className="sr-only">Route types and pricing</h2>
           <div className="info-grid-3">
             <div className="info-card">
               <span className="info-icon"><EmojiIcon char="💎" /></span>

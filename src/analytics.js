@@ -40,16 +40,24 @@ export function initAnalytics() {
   window.gtag("js", new Date());
   window.gtag("config", GA_ID);
 
-  // Load the tag after the page has finished loading so it never competes
-  // with the page's own resources.
+  // Load the tag on the visitor's first interaction, or 3.5s after the page
+  // has loaded, so it never competes with the page while it starts up.
+  // Calls made before then wait in dataLayer and are sent once it loads.
+  const triggers = ["pointerdown", "keydown", "touchstart", "scroll"];
+  let loaded = false;
   const load = () => {
+    if (loaded) return;
+    loaded = true;
+    triggers.forEach((t) => window.removeEventListener(t, load, true));
     const s = document.createElement("script");
     s.async = true;
     s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
     document.head.appendChild(s);
   };
-  if (document.readyState === "complete") load();
-  else window.addEventListener("load", load, { once: true });
+  triggers.forEach((t) => window.addEventListener(t, load, { once: true, passive: true, capture: true }));
+  const later = () => setTimeout(load, 3500);
+  if (document.readyState === "complete") later();
+  else window.addEventListener("load", later, { once: true });
 
   document.addEventListener("click", (e) => {
     const a = e.target.closest?.("a[href]");
