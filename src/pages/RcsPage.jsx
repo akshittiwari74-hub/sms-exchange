@@ -62,9 +62,7 @@ export const RcsPage = ({ onOpenInquiriesModal, navigate }) => {
       tag: "Carrier-Grade Gateway",
       details: [
         "Connectivity to Google Rich Business Messaging (RBM) for verified brand messaging",
-        "Direct routing across global Tier-1 Mobile Network Operators (MNOs)",
-        "Sustained 5,000+ MPS processing throughput with sub-second delivery latency",
-        "High-performance REST API and carrier-grade SMPP v3.4 TLV protocol support"
+                        "High-performance REST API and carrier-grade SMPP v3.4 TLV protocol support"
       ]
     },
     {
@@ -88,13 +86,12 @@ export const RcsPage = ({ onOpenInquiriesModal, navigate }) => {
       ]
     },
     {
-      title: "Automatic Zero-Drop SMS Fallback",
-      tag: "100% Reach Guarantee",
+      title: "Automatic SMS Fallback",
+      tag: "Reach Non-RCS Phones",
       details: [
         "Real-time capability check detects whether recipient's phone supports RCS",
-        "If RCS is inactive (or device offline), message instantly falls back to our SS7 SMS route",
-        "Sub-200ms failover trigger ensures zero lost messages or stranded notifications",
-        "Single unified API endpoint automatically manages delivery logic and billing"
+        "If RCS is inactive (or device offline), the message is sent as a standard SMS instead",
+                "Single unified API endpoint automatically manages delivery logic and billing"
       ]
     }
   ];
@@ -109,8 +106,8 @@ export const RcsPage = ({ onOpenInquiriesModal, navigate }) => {
       a: "Yes. Starting with iOS 18, Apple officially supports GSMA Universal Profile RCS messaging. Your rich branded messages reach both modern Android smartphones and updated Apple iPhones seamlessly."
     },
     {
-      q: "How does the automatic zero-drop SMS fallback work?",
-      a: "Before message transmission, our gateway performs a real-time capability check. If the recipient device is offline or does not support RCS, the message cascades to our Tier-1 SS7 SMS gateway within 200ms, ensuring 100% message delivery."
+      q: "How does the automatic SMS fallback work?",
+      a: "Before message transmission, our gateway performs a real-time capability check. If the recipient device is offline or does not support RCS, the message is sent as a standard SMS instead, so phones without RCS still receive it."
     },
     {
       q: "What interactive action chips can be included in RCS messages?",
@@ -322,7 +319,7 @@ export const RcsPage = ({ onOpenInquiriesModal, navigate }) => {
                 <tr>
                   <td>Delivery Assurance</td>
                   <td>Dependent on carrier routing</td>
-                  <td><span className="badge-tag-pos">Auto-Fallback to SS7 SMS in &lt; 200ms</span></td>
+                  <td><span className="badge-tag-pos">Automatic fallback to SMS</span></td>
                 </tr>
                 <tr>
                   <td>Analytics &amp; ROI</td>

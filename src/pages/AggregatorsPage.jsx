@@ -108,7 +108,8 @@ export const AggregatorsPage = ({ onOpenInquiriesModal }) => (
       links={[
         { to: "/rates", title: "Wholesale SMS rates", desc: "Per-country rates for A2P and OTP traffic" },
         { to: "/sms-interconnection", title: "Sell us your routes", desc: "Interconnection for operators and carriers" },
-        { to: "/insights/fake-dlr-detection-sms-delivery-reports", title: "Detecting fake DLRs", desc: "How to tell real delivery reports from generated ones" },
+        { to: "/smpp-provider", title: "SMPP accounts", desc: "Bind settings, security and onboarding" },
+        { to: "/insights/what-is-an-sms-aggregator", title: "Choosing an SMS aggregator", desc: "Route types, red flags and a checklist" },
       ]}
     />
 

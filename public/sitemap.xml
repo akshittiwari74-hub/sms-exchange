@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.namxtelecom.site/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/otp-sms</loc>
@@ -10,11 +10,19 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/services</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/wholesale-sms-for-aggregators</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/smpp-provider</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/a2p-sms</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/sms-interconnection</loc>
@@ -22,59 +30,59 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/whatsapp-business</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/rcs-messaging</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/it-services</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/rates</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/coverage</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-usa</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-uk</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-uae</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-india</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-malaysia</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/bulk-sms-nigeria</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/industries</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/api</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/insights</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/glossary</loc>
@@ -82,7 +90,7 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/faq</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/contact</loc>
@@ -94,11 +102,11 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/terms</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/privacy</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/insights/what-is-smpp-v34-guide</loc>
@@ -138,7 +146,7 @@
   </url>
   <url>
     <loc>https://www.namxtelecom.site/insights/smpp-tlv-optional-parameters-guide</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.namxtelecom.site/insights/international-sms-termination-wholesale-buyers-guide</loc>
@@ -151,5 +159,21 @@
   <url>
     <loc>https://www.namxtelecom.site/insights/smpp-vs-http-api-wholesale-sms</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/what-is-an-sms-aggregator</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/what-is-sms-hubbing-p2p-sms-hub</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/sms-grey-routes-sim-farms</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.namxtelecom.site/insights/wholesale-sms-pricing-termination-rates</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

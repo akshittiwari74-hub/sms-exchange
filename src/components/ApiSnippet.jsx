@@ -108,7 +108,7 @@ Body:
               <div className="api-feat-item">
                 <span className="api-feat-icon"><EmojiIcon char="⚡" /></span>
                 <div>
-                  <h3>Sub-150ms Response</h3>
+                  <h3>Fast Responses</h3>
                   <p>Ultra-low overhead API endpoints with automated load balancing.</p>
                 </div>
               </div>

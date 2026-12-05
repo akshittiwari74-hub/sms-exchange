@@ -213,10 +213,10 @@ export const PrivacyPage = ({ onOpenInquiriesModal, navigate }) => {
                 We implement multi-layered physical, technical, and administrative security measures based on recognised information-security practices to prevent unauthorized access, alteration, disclosure, or destruction of communications:
               </p>
               <ul>
-                <li><strong>Transport Layer Security:</strong> All SMPP binds support TLS 1.3 protocol encapsulation. All REST APIs enforce mandatory HTTPS with modern cipher suites and HSTS preloading.</li>
-                <li><strong>IPsec VPN Binds:</strong> For sovereign mobile operators and tier-1 banking institutions, dedicated IPsec VPN tunnels with static IP mutual authentication are provisioned on demand.</li>
+                <li><strong>Transport Layer Security:</strong> SMPP binds can run over TLS or an IPsec VPN. All REST APIs enforce mandatory HTTPS with modern cipher suites and HSTS preloading.</li>
+                <li><strong>IPsec VPN Binds:</strong> For operators and other partners that require them, dedicated IPsec VPN tunnels with static IP mutual authentication are provisioned on demand.</li>
                 <li><strong>Access Control:</strong> Zero-trust network architecture with mandatory Multi-Factor Authentication (MFA), role-based access control (RBAC), and continuous auditing of all administrative console actions.</li>
-                <li><strong>Data Center Tiering:</strong> Hosted in Tier-3+ and Tier-4 carrier-neutral data centers featuring biometric access barriers, 24/7 armed physical security, redundant UPS power, and automated fire suppression systems.</li>
+                <li><strong>Hosting:</strong> Systems run in professionally managed data centers with physical access controls and redundant power.</li>
               </ul>
             </section>
 

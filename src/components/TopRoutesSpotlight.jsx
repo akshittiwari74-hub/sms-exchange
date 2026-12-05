@@ -8,10 +8,7 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.029,
     per1kEUR: "€29.00",
     network: "Movistar / Vodafone / Orange",
-    type: "Tier-1 Direct SS7 MNO Interconnect",
-    latency: "< 1.2s",
-    tps: "5,000 TPS",
-    features: ["Instant 2FA OTP SLA", "Handset DLR Receipts", "Dynamic Sender ID"],
+    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
     badge: "High Demand 🔥",
   },
   {
@@ -21,11 +18,8 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.033,
     per1kEUR: "€33.00",
     network: "TIM / Vodafone / WindTre / Iliad",
-    type: "Direct Operator Link",
-    latency: "< 1.3s",
-    tps: "4,000 TPS",
-    features: ["AGCOM Compliant Delivery", "Sub-2s OTP Latency SLA", "Handset DLR Return"],
-    badge: "Direct Route",
+    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
+    badge: "Europe",
   },
   {
     country: "Austria",
@@ -34,11 +28,8 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.022,
     per1kEUR: "€22.00",
     network: "A1 Telekom / Magenta / Drei",
-    type: "Direct MNO Network",
-    latency: "< 1.1s",
-    tps: "3,500 TPS",
-    features: ["Zero-Hop Termination", "Bank & 2FA Priority Queue", "Real-Time Webhook DLR"],
-    badge: "Direct MNO",
+    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
+    badge: "Europe",
   },
   {
     country: "China",
@@ -47,11 +38,8 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.092,
     per1kEUR: "€92.00",
     network: "China Mobile / Unicom / Telecom",
-    type: "Premium Direct Gateway",
-    latency: "< 1.8s",
-    tps: "8,000 TPS",
-    features: ["MIIT Registered Routes", "Enterprise OTP & Notifications", "High Deliverability SLA"],
-    badge: "Enterprise Gateway",
+    features: ["Signature & template registration required", "OTP & notification traffic", "Delivery report per message"],
+    badge: "Asia",
   },
   {
     country: "Denmark",
@@ -60,11 +48,8 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.042,
     per1kEUR: "€42.00",
     network: "TDC Net / Telenor / Telia / 3",
-    type: "Direct Nordic Interconnect",
-    latency: "< 1.2s",
-    tps: "3,000 TPS",
-    features: ["Nordic Direct Peer", "Strict Handset DLR Return", "Ultra-Low Latency"],
-    badge: "Direct Nordic",
+    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
+    badge: "Nordics",
   },
   {
     country: "Mexico",
@@ -73,10 +58,7 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.0025,
     per1kEUR: "€2.50",
     network: "Telcel / Movistar / AT&T Mexico",
-    type: "Ultra-High Volume Route",
-    latency: "< 1.5s",
-    tps: "10,000 TPS",
-    features: ["Ultra-Competitive Wholesale Rate", "Bulk Marketing & 2FA OTP", "Massive Throughput Capacity"],
+    features: ["Low wholesale rate", "Marketing & OTP traffic", "High volumes welcome"],
     badge: "Best Wholesale Rate ⚡",
   },
   {
@@ -86,11 +68,8 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.025,
     per1kEUR: "€25.00",
     network: "Orange / Slovak Telekom / O2",
-    type: "Direct MNO Interconnect",
-    latency: "< 1.3s",
-    tps: "3,000 TPS",
-    features: ["Direct Carrier Gateway", "Verified Sender ID Support", "100% Delivery DLR"],
-    badge: "Direct MNO",
+    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
+    badge: "Europe",
   },
   {
     country: "Brazil",
@@ -99,10 +78,7 @@ export const TOP_WHOLESALE_ROUTES = [
     rateEUR: 0.0085,
     per1kEUR: "€8.50",
     network: "Vivo / Claro / TIM Brasil",
-    type: "Anatel Certified Direct Carrier",
-    latency: "< 1.7s",
-    tps: "8,000 TPS",
-    features: ["Anatel Regulated Route", "High-Scale Volume Tiering", "Shortcode & Longcode Support"],
+    features: ["Short code & long code", "Marketing & OTP traffic", "High volumes welcome"],
     badge: "LATAM Top Volume 🔥",
   },
 ];
@@ -115,11 +91,11 @@ export const TopRoutesSpotlight = () => {
         <div className="top-routes-header">
           <div className="top-routes-eyebrow">
             <span className="live-pulse-dot" />
-            <span>VERIFIED DIRECT WHOLESALE CORRIDORS</span>
+            <span>MOST REQUESTED DESTINATIONS</span>
           </div>
           <h2>Top Wholesale Routes &amp; Euro Pricing</h2>
           <p className="top-routes-subtext">
-            Our highest-demand direct interconnect corridors with guaranteed handset DLR receipts, sub-2.0s latency SLAs, and carrier-grade throughput.
+            Our most requested destinations. Test any route on your own handsets before you send live traffic.
           </p>
 
           {/* Negotiable Volume Banner */}
@@ -130,7 +106,7 @@ export const TopRoutesSpotlight = () => {
             <div className="negotiation-text">
               <strong>All Rates Are Fully Negotiable Over Volume Commitments!</strong>
               <p>
-                Processing 250,000+ or 1,000,000+ SMS/month? Speak directly with our 24/7 Global routing desk to lock in custom bilateral clearing discounts.
+                Processing 250,000+ or 1,000,000+ SMS/month? Talk to our routing desk about volume pricing.
               </p>
             </div>
             <div className="negotiation-cta">
@@ -181,20 +157,8 @@ export const TopRoutesSpotlight = () => {
               {/* Route Specs */}
               <div className="top-route-specs">
                 <div className="spec-row">
-                  <span className="spec-label">Routing Tier:</span>
-                  <span className="spec-val highlight">{route.type}</span>
-                </div>
-                <div className="spec-row">
-                  <span className="spec-label">Direct Carriers:</span>
+                  <span className="spec-label">Networks:</span>
                   <span className="spec-val">{route.network}</span>
-                </div>
-                <div className="spec-row">
-                  <span className="spec-label">Latency SLA:</span>
-                  <span className="spec-val">{route.latency}</span>
-                </div>
-                <div className="spec-row">
-                  <span className="spec-label">TPS Capacity:</span>
-                  <span className="spec-val">{route.tps}</span>
                 </div>
               </div>
 
@@ -267,7 +231,7 @@ export const TopRoutesSpotlight = () => {
         <div className="volume-tiers-card">
           <div className="volume-tiers-header">
             <h3>Volume Commitment Discount Matrix</h3>
-            <p>Higher volume commits unlock automated Least-Cost Routing (LCR) upgrades and dedicated SS7 carrier sessions.</p>
+            <p>Higher volume commitments unlock lower rates and dedicated binds.</p>
           </div>
           <div className="volume-tiers-grid">
             <div className="tier-box">
@@ -289,7 +253,7 @@ export const TopRoutesSpotlight = () => {
               <span className="tier-range">Growth Tier</span>
               <h4>250k – 1M SMS/mo</h4>
               <p className="tier-desc">Negotiable 5% – 10% Discount</p>
-              <span className="tier-highlight">Priority SS7 Queue &amp; Dedicated Bind</span>
+              <span className="tier-highlight">Dedicated bind</span>
               <a
                 href="https://wa.me/919306529891?text=Hello%20NAMX%20Telecom%2C%20I%20have%20Growth%20Tier%20traffic%20(250k%20-%201M%20SMS%2Fmo)%20and%20want%20to%20lock%20in%20negotiated%20rates."
                 target="_blank"
@@ -303,7 +267,7 @@ export const TopRoutesSpotlight = () => {
               <span className="tier-range">Carrier Tier</span>
               <h4>1M+ SMS/mo</h4>
               <p className="tier-desc">Custom Bilateral Clearing</p>
-              <span className="tier-highlight">Direct Operator Swap + Custom SLA</span>
+              <span className="tier-highlight">Bilateral exchange &amp; custom terms</span>
               <a
                 href="https://wa.me/919306529891?text=Hello%20NAMX%20Telecom%2C%20I%20represent%20a%20carrier%20with%201M%2B%20monthly%20traffic.%20I%20want%20to%20negotiate%20bilateral%20clearing%20rates."
                 target="_blank"

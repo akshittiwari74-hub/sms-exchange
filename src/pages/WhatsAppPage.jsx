@@ -82,11 +82,11 @@ export const WhatsAppPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       title: "Automatic Fallback to Bulk SMS",
-      tag: "Zero Message Drop",
+      tag: "Reach Non-WhatsApp Users",
       details: [
         "Real-time delivery receipt monitoring detects offline or unregistered users",
-        "Instant automatic cascade to our Tier-1 MNO SMS routes in under 300ms",
-        "Ensures critical 2FA OTP codes and urgent flight alerts are never missed",
+        "Automatic resend as SMS when WhatsApp delivery fails",
+        "Gives critical 2FA codes and urgent alerts a second channel",
         "Unified billing and itemized delivery logging across both channels"
       ]
     },
@@ -109,11 +109,11 @@ export const WhatsAppPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       q: "What is the message delivery speed for 2FA OTP codes via WhatsApp?",
-      a: "Our WhatsApp Cloud API routes deliver time-sensitive 2-Factor Authentication (OTP) codes in under 2.5 seconds globally with sub-second delivery receipts and read timestamps (blue ticks), ensuring minimal friction during customer logins and financial transactions."
+      a: "Our WhatsApp Cloud API routes deliver 2-Factor Authentication (OTP) codes using Meta's authentication templates, with delivery and read receipts (blue ticks) reported back to your platform."
     },
     {
       q: "How does automatic failover to Bulk SMS protect message delivery?",
-      a: "If a recipient does not have an active WhatsApp account or their mobile device is offline, our intelligent cascade engine automatically re-routes the message via our Tier-1 SS7 Bulk SMS gateway within 300ms, guaranteeing 100% notification reach."
+      a: "If a recipient does not have an active WhatsApp account or their mobile device is offline, the message can be resent automatically as an SMS, so the notification still has a route to the user."
     },
     {
       q: "Can we connect our existing CRM or AI customer support bot to WhatsApp?",
@@ -121,7 +121,7 @@ export const WhatsAppPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       q: "What throughput (MPS) can the NAMX WhatsApp Cloud API handle?",
-      a: "Our infrastructure supports enterprise-grade throughput scaling from 100 up to 1,000+ messages per second (MPS), backed by direct Meta Cloud server connections and 24/7 NOC monitoring."
+      a: "Throughput is set by Meta: the Cloud API supports up to 80 messages per second per phone number by default, and Meta can raise this for eligible accounts. We help you plan sending rates around those limits."
     }
   ];
 
@@ -351,7 +351,7 @@ export const WhatsAppPage = ({ onOpenInquiriesModal, navigate }) => {
                 <tr>
                   <td>Fallback Protection</td>
                   <td>Subject to carrier routing filters</td>
-                  <td><span className="badge-tag-pos">Automatic Zero-Delay Failover to SS7 SMS</span></td>
+                  <td><span className="badge-tag-pos">Automatic fallback to SMS</span></td>
                 </tr>
               </tbody>
             </table>

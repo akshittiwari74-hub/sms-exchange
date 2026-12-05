@@ -20,7 +20,7 @@ export const FAQ = () => {
     {
       category: "Bulk SMS & A2P",
       question: "What is Wholesale Bulk SMS and how does carrier termination work?",
-      answer: "Wholesale Bulk SMS is the enterprise-scale transmission of high-volume text messages directly into mobile network operator (MNO) infrastructure. Messages are transmitted via direct SS7 signaling links or SMPP protocol binds, enabling sub-second delivery for 2FA OTP codes, transactional notifications, and global marketing broadcasts without relying on consumer aggregators."
+      answer: "Wholesale Bulk SMS is the enterprise-scale transmission of high-volume text messages directly into mobile network operator (MNO) infrastructure. Senders connect over SMPP binds or an HTTP API, and the provider delivers each message to the destination operator through a direct or partner route, for 2FA OTP codes, transactional notifications and marketing."
     },
     {
       category: "Bulk SMS & A2P",
@@ -47,7 +47,7 @@ export const FAQ = () => {
     {
       category: "SMPP v3.4 / v5.0",
       question: "How do SMPP windowing size and TPS (Transactions Per Second) limits operate?",
-      answer: "SMPP windowing allows an ESME client to transmit multiple submit_sm PDUs asynchronously before waiting for an acknowledgement (submit_sm_resp). A larger window size (e.g. window size 50 or 100) maximizes throughput on high-latency WAN links, enabling continuous full-duplex message streaming up to 10,000+ TPS per session."
+      answer: "SMPP windowing allows an ESME client to transmit multiple submit_sm PDUs asynchronously before waiting for an acknowledgement (submit_sm_resp). A larger window size (e.g. window size 50 or 100) maximizes throughput on high-latency WAN links, enabling continuous full-duplex message streaming at the throughput agreed for the bind."
     },
     {
       category: "SMPP v3.4 / v5.0",
@@ -59,24 +59,24 @@ export const FAQ = () => {
     {
       category: "International P2P",
       question: "What is International P2P Traffic Hubbing and Bilateral Clearing?",
-      answer: "International P2P Traffic Hubbing is the exchange and settlement of international mobile messaging traffic between mobile network operators (MNOs), MVNOs, and global aggregators. NAMX Telecom manages bilateral clearing agreements, roaming hub interconnects, and itemized CDR (Call Detail Record) financial reconciliation compliant with GSMA AA.19 billing standards."
+      answer: "International P2P Traffic Hubbing is the exchange and settlement of international mobile messaging traffic between mobile network operators (MNOs), MVNOs, and global aggregators. Partners agree rates in each direction and reconcile traffic with CDRs (Call Detail Records) before settling the balance."
     },
     {
       category: "International P2P",
-      question: "How does Zero-Hop Roaming Interconnect work for international messaging?",
-      answer: "Zero-hop interconnect means your SMS traffic bypasses intermediary third-party wholesale brokers and is delivered directly to the destination operator's Home Location Register (HLR) / Short Message Service Center (SMSC) via direct SS7 signaling links. This eliminates delivery hops, minimizes latency, and prevents unauthorized message interception."
+      question: "What is a direct SMS route?",
+      answer: "A direct route means the provider hands traffic straight to the destination operator's SMSC under an A2P agreement, instead of passing it through other wholesale carriers. Fewer hops usually means more consistent delivery and genuine delivery reports. Ask any provider which of its routes are direct and test them yourself."
     },
     {
       category: "International P2P",
       question: "How are bilateral swap rates negotiated and cleared between mobile operators?",
-      answer: "Bilateral swap agreements allow two telecom network partners to exchange equal volumes of SMS traffic at offset rates, paying only net balance clearing fees. NAMX Telecom acts as a central clearinghouse platform with automated monthly CDR matching, multi-currency invoicing, and real-time rate card updates."
+      answer: "Bilateral swap agreements allow two telecom network partners to exchange equal volumes of SMS traffic at offset rates, paying only net balance clearing fees. Traffic is reconciled with CDRs each billing period and settled in EUR, USD or USDT."
     },
 
     // Category: SMS Routing & SS7
     {
       category: "SMS Routing & SS7",
       question: "What is Dynamic Least-Cost Routing (LCR) and how does algorithmic route switching work?",
-      answer: "Dynamic Least-Cost Routing (LCR) is an automated routing engine that continuously evaluates carrier wholesale rates, live delivery rates (ASR/DLR success), and network latency benchmarks in under 15ms per message. If a primary carrier route experiences congestion or failure, the LCR engine instantly reroutes traffic to a secondary direct MNO link."
+      answer: "Dynamic Least-Cost Routing (LCR) is an automated routing engine that continuously evaluates carrier wholesale rates, live delivery rates (ASR/DLR success), and latency. If a primary route degrades or fails, traffic moves to the next-best route for that network."
     },
     {
       category: "SMS Routing & SS7",
@@ -85,25 +85,25 @@ export const FAQ = () => {
     },
     {
       category: "SMS Routing & SS7",
-      question: "How does your SS7 Firewall protect against SMS fraud, AIT, and Grey Routes?",
-      answer: "Our core SS7 signaling firewall utilizes deep packet inspection and heuristic machine learning to identify and block Artificial Traffic Inflation (AIT), SIM farm bypass, grey route spoofing, and unauthorized Sender ID manipulation in real time, protecting enterprise clients and mobile operators from revenue leakage."
+      question: "How do you protect against SMS fraud, AIT and grey routes?",
+      answer: "We don't buy SIM-box or grey routes, we test every route on real handsets, and we monitor traffic for signs of Artificial Traffic Inflation (AIT) such as sudden bursts to high-risk number ranges. Destinations or ranges you don't serve can be blocked on your account."
     },
 
     // Category: Compliance & DLRs
     {
       category: "Compliance & DLRs",
       question: "What are the Sender ID registration requirements for India (DLT), UAE (TDRA), and international corridors?",
-      answer: "Regulated telecom jurisdictions require Sender ID header pre-registration: DLT (Distributed Ledger Technology) in India mandates business entity and template registration; TDRA in UAE mandates enterprise authorization letters; UK and EU corridors require authorized brand header verification. NAMX Telecom handles end-to-end whitelist registration within 24-48 hours."
+      answer: "Regulated telecom jurisdictions require Sender ID header pre-registration: DLT (Distributed Ledger Technology) in India mandates business entity and template registration; TDRA in UAE mandates enterprise authorization letters; UK and EU corridors require authorized brand header verification. We help with the registration paperwork; approval times depend on the regulator and operators."
     },
     {
       category: "Compliance & DLRs",
       question: "What standard Delivery Report (DLR) error codes are returned?",
-      answer: "DLR receipts return mapped GSM status codes: DELIVRD (handset delivery confirmed), UNDELIV (handset unreachable/powered off), EXPIRED (validity period lapsed before delivery), REJECTD (blocked by operator spam filter or unregistered Sender ID), and UNKNOWN (network route error). Itemized error codes are returned via HTTP webhook or SMPP deliver_sm PDUs."
+      answer: "DLR receipts return mapped GSM status codes: DELIVRD (handset delivery confirmed), UNDELIV (number invalid, inactive or blocked), EXPIRED (validity period ran out, usually because the phone was off), REJECTD (blocked by operator spam filter or unregistered Sender ID), and UNKNOWN (network route error). Itemized error codes are returned via HTTP webhook or SMPP deliver_sm PDUs."
     },
     {
       category: "Compliance & DLRs",
       question: "What SLA does NAMX Telecom provide?",
-      answer: "Availability and support terms are agreed per account and set out in your service agreement. Traffic runs on redundant switching with automatic failover to secondary carrier routes, monitored 24/7 by our NOC. Ask us for the SLA terms that apply to your routes."
+      answer: "Availability and support terms are agreed per account and set out in your service agreement. Traffic can fail over to secondary routes, and our NOC monitors route quality. Ask us for the SLA terms that apply to your routes."
     },
   ];
 

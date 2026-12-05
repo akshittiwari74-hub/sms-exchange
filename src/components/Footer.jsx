@@ -16,13 +16,15 @@ export const Footer = ({ navigate }) => {
         <div className="footer-column">
           <h3>NAMX Telecom</h3>
           <p>Global wholesale SMS connectivity, carrier-grade SMPP v3.4/v5.0 binds, Meta Cloud WhatsApp API, Google RCS messaging, and enterprise cloud engineering.</p>
-          <p className="footer-note">24/7 NOC support · SMPP v3.4/v5.0 · REST API</p>
+          <p className="footer-note">SMPP v3.4/v5.0 · REST API · Handset-tested routes</p>
         </div>
 
         <div className="footer-column">
           <h4>Messaging &amp; APIs</h4>
           <a href="/services" onClick={(e) => handleLinkClick(e, "/services")}>A2P SMS Gateway &amp; SMPP</a>
           <a href="/wholesale-sms-for-aggregators" onClick={(e) => handleLinkClick(e, "/wholesale-sms-for-aggregators")}>Wholesale SMS for Aggregators</a>
+          <a href="/smpp-provider" onClick={(e) => handleLinkClick(e, "/smpp-provider")}>SMPP Provider &amp; Accounts</a>
+          <a href="/a2p-sms" onClick={(e) => handleLinkClick(e, "/a2p-sms")}>A2P SMS for Enterprises</a>
           <a href="/sms-interconnection" onClick={(e) => handleLinkClick(e, "/sms-interconnection")}>SMS Interconnection &amp; Suppliers</a>
           <a href="/otp-sms" onClick={(e) => handleLinkClick(e, "/otp-sms")}>OTP SMS &amp; 2FA Verification API</a>
           <a href="/whatsapp-business" onClick={(e) => handleLinkClick(e, "/whatsapp-business")}>WhatsApp Business API</a>
@@ -48,6 +50,10 @@ export const Footer = ({ navigate }) => {
           <h4>Technical Telecom Guides</h4>
           <a href="/insights/what-is-smpp-v34-guide" onClick={(e) => handleLinkClick(e, "/insights/what-is-smpp-v34-guide")}>What is SMPP v3.4? Complete Guide</a>
           <a href="/insights/a2p-vs-p2p-sms-routing" onClick={(e) => handleLinkClick(e, "/insights/a2p-vs-p2p-sms-routing")}>A2P vs P2P Routing Explained</a>
+          <a href="/insights/what-is-an-sms-aggregator" onClick={(e) => handleLinkClick(e, "/insights/what-is-an-sms-aggregator")}>What Is an SMS Aggregator?</a>
+          <a href="/insights/what-is-sms-hubbing-p2p-sms-hub" onClick={(e) => handleLinkClick(e, "/insights/what-is-sms-hubbing-p2p-sms-hub")}>SMS Hubbing Explained</a>
+          <a href="/insights/sms-grey-routes-sim-farms" onClick={(e) => handleLinkClick(e, "/insights/sms-grey-routes-sim-farms")}>SMS Grey Routes &amp; SIM Farms</a>
+          <a href="/insights/wholesale-sms-pricing-termination-rates" onClick={(e) => handleLinkClick(e, "/insights/wholesale-sms-pricing-termination-rates")}>How Wholesale SMS Pricing Works</a>
           <a href="/insights/otp-sms-not-received-delivery-troubleshooting-guide" onClick={(e) => handleLinkClick(e, "/insights/otp-sms-not-received-delivery-troubleshooting-guide")}>OTP SMS Not Received? Fix Guide</a>
           <a href="/industries" onClick={(e) => handleLinkClick(e, "/industries")}>Industry Solutions &amp; Compliance</a>
           <a href="/faq" onClick={(e) => handleLinkClick(e, "/faq")}>Telecom Engineering FAQ</a>
@@ -73,7 +79,7 @@ export const Footer = ({ navigate }) => {
           <span className="footer-legal-separator">·</span>
           <a href="/privacy" onClick={(e) => handleLinkClick(e, "/privacy")}>Privacy Policy</a>
         </div>
-        <span className="footer-bottom-location">Tier-1 Direct Carrier Interconnects · GSMA Standard Architecture</span>
+        <span className="footer-bottom-location">Wholesale A2P &amp; OTP SMS · 195+ countries</span>
       </div>
     </footer>
   );

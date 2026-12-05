@@ -1,0 +1,26 @@
+[
+  {
+    "q": "What is an SMPP provider?",
+    "a": "An SMPP provider gives you an account on its SMSC or SMS gateway, so your platform can bind over the SMPP protocol and send SMS to mobile networks, receiving delivery reports on the same connection."
+  },
+  {
+    "q": "How do I get an SMPP account with NAMX Telecom?",
+    "a": "Send us your destinations, monthly volume, traffic type and server IPs. After a KYC check we issue a host, port, system_id and password, whitelist your IPs and open a test bind so you can test on your own handsets."
+  },
+  {
+    "q": "Which SMPP versions do you support?",
+    "a": "SMPP v3.4, which most of the industry uses, and SMPP v5.0 on request. Transceiver, transmitter and receiver binds are all available."
+  },
+  {
+    "q": "Is the SMPP connection encrypted?",
+    "a": "SMPP itself is unencrypted, so production binds run over TLS or a point-to-point IPsec VPN, and only whitelisted IP addresses can connect."
+  },
+  {
+    "q": "How much throughput do I get on an SMPP bind?",
+    "a": "Throughput (TPS) and window size are agreed per account and destination, based on your traffic. They are confirmed before go-live so your client can be configured to match."
+  },
+  {
+    "q": "Should I use SMPP or the REST API?",
+    "a": "Use SMPP if you run an SMS gateway or platform that connects to several suppliers, or send sustained high volume. Use the REST API if you are sending from an application and don't want to manage persistent sessions."
+  }
+]

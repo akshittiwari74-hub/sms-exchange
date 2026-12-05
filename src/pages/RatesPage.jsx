@@ -11,7 +11,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
   const rateFaqs = [
     {
       q: "What are wholesale Bulk SMS rates based on?",
-      a: "Rates are determined by monthly volume commitments, destination country corridors, and routing tier (Tier-1 Direct SS7 routes vs Wholesale Aggregator LCR). We offer volume-tiered rate cards starting with zero monthly commitments."
+      a: "Rates are determined by monthly volume commitments, destination country corridors, and route type (direct to the operator or through a partner). We offer volume-tiered rate cards starting with zero monthly commitments."
     },
     {
       q: "What settlement currencies and payment terms does NAMX Telecom accept?",
@@ -19,11 +19,11 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
     },
     {
       q: "Can I test SMPP v3.4 binds and delivery speed before committing?",
-      a: "Yes, we provide free test credits along with dedicated SMPP v3.4/v5.0 transceiver bind credentials so your engineering team can test latency, DLR delivery receipts, and throughput within 15 minutes."
+      a: "Yes, we provide free test credits along with dedicated SMPP v3.4/v5.0 transceiver bind credentials so your engineering team can test delivery speed, delivery reports and throughput on your own handsets."
     },
     {
-      q: "What is the difference between Direct SS7 and Wholesale LCR routes?",
-      a: "Tier-1 Direct SS7 routes feature zero-hop MNO interconnects with handset-level DLR receipts and priority handling for time-critical 2FA OTP codes. Wholesale LCR routes optimize cost efficiency for high-volume marketing campaigns."
+      q: "What is the difference between direct and partner routes?",
+      a: "A direct route hands traffic straight to the destination operator; a partner route passes through another carrier that holds the operator connection. Direct routes usually cost more and suit OTPs; partner routes can be more economical for marketing. We tell you which you are buying for each destination."
     },
     {
       q: "Are there any setup fees or hidden interconnect charges?",
@@ -41,9 +41,9 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
           <div className="info-grid-3">
             <div className="info-card">
               <span className="info-icon"><EmojiIcon char="💎" /></span>
-              <h3>Tier-1 Direct SS7 Bulk SMS Routes</h3>
+              <h3>OTP &amp; Transactional Routes</h3>
               <p>
-                Direct SS7 signaling links with Tier-1 mobile network operators (MNOs). Guarantees sub-2-second delivery for time-critical 2FA OTP codes with handset DLR receipts.
+                Routes chosen for time-critical 2FA codes and alerts, with a delivery report for every message. Test them on your own handsets before committing volume.
               </p>
             </div>
             <div className="info-card">

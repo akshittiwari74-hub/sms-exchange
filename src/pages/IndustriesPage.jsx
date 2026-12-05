@@ -10,7 +10,7 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
   const industryFaqs = [
     {
       q: "How does NAMX Telecom protect banking 2FA OTP delivery?",
-      a: "We utilize dedicated Tier-1 SS7 direct signaling links with priority queuing and dynamic failover to secondary routes, so OTPs are re-routed when a primary route degrades."
+      a: "We send OTPs on routes tested for OTP traffic, with failover to secondary routes, so OTPs are re-routed when a primary route degrades."
     },
     {
       q: "Can telecom aggregators exchange bilateral P2P traffic?",
@@ -26,13 +26,13 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
       sector: "Telecom Aggregators & Mobile Operators (MNO/MVNO)",
       icon: "🌐",
       useCases: "International P2P Traffic Clearing, SMPP v3.4/v5.0 Transceiver Binds, Bilateral Swap Hubbing",
-      compliance: "GSMA AA.19 Billing Standards, SS7 Anti-Fraud Firewall, Dynamic Least Cost Routing (LCR)",
+      compliance: "CDR Reconciliation, Anti-Fraud Checks, Dynamic Least Cost Routing (LCR)",
     },
     {
       sector: "Banking & Financial Services (BFSI)",
       icon: "🏦",
       useCases: "2FA Authentication, Transaction Alerts, Fraud Prevention, Account Balance Statements",
-      compliance: "Encrypted TLS Binds, Sub-2.0s Latency SLA, Zero Data Retention Options",
+      compliance: "Encrypted TLS Binds, OTP-Tested Routes, Data Retention Options",
     },
     {
       sector: "E-Commerce & Digital Retail",
@@ -44,7 +44,7 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
       sector: "Logistics & Supply Chain",
       icon: "📦",
       useCases: "Dispatch Notifications, Driver Route Updates, Delivery Proof Pin, Warehouse Alerts",
-      compliance: "Global 195+ Country Coverage, Dynamic Sender ID, High Delivery Rate Guarantee",
+      compliance: "Global 195+ Country Coverage, Dynamic Sender ID, Handset-Tested Routes",
     },
     {
       sector: "Healthcare & Telemedicine",

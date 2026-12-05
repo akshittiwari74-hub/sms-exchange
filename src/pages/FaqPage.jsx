@@ -18,9 +18,9 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
           <div className="info-grid-3">
             <div className="info-card">
               <span className="info-icon"><EmojiIcon char="🛡️" /></span>
-              <h3>SS7 Anti-Fraud Firewall</h3>
+              <h3>Anti-Fraud Checks</h3>
               <p>
-                Our core signaling network inspects all PDU payloads to prevent grey-route spoofing, SIM-farm bypass, and unauthorized Sender ID hijacking.
+                No SIM-box or grey routes, handset-tested routes, and monitoring for SMS pumping and sender ID misuse.
               </p>
             </div>
             <div className="info-card">
@@ -34,7 +34,7 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
               <span className="info-icon"><EmojiIcon char="⏱️" /></span>
               <h3>Redundant Infrastructure</h3>
               <p>
-                Redundant switching with automatic failover across secondary carrier interconnects, monitored 24/7 by our NOC.
+                Failover to secondary routes, with route quality monitored by our NOC.
               </p>
             </div>
           </div>

@@ -28,7 +28,7 @@ export const FloatingChatWidget = () => {
       color: "#229ED9",
       bgHover: "rgba(34, 158, 217, 0.15)",
       borderColor: "rgba(34, 158, 217, 0.4)",
-      badge: "24/7 Desk",
+      badge: "Fastest reply",
       iconSvg: (
         <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
           <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.197 1.006.128.832.941z" />
@@ -116,7 +116,7 @@ export const FloatingChatWidget = () => {
           </div>
 
           <div className="flyout-footer">
-            <span>24/7 Global Connectivity NOC</span>
+            <span>NAMX Telecom routing desk</span>
           </div>
         </div>
       )}

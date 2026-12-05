@@ -1,0 +1,26 @@
+[
+  {
+    "q": "What is an A2P SMS provider?",
+    "a": "An A2P SMS provider delivers messages sent by your applications, such as OTPs, alerts and notifications, to your customers' mobile operators, and reports back whether each message was delivered."
+  },
+  {
+    "q": "How do we send A2P SMS from our application?",
+    "a": "Most enterprises use the REST API: one HTTPS request per message or batch, with delivery reports sent to your webhook. If you already run an SMS gateway, you can connect over SMPP instead."
+  },
+  {
+    "q": "Do we need to register a sender ID?",
+    "a": "In many countries, yes. India (DLT), the UAE, Saudi Arabia and the USA (10DLC, toll-free or short codes) require registration before traffic is accepted, and we help with the process."
+  },
+  {
+    "q": "Can we test before signing up?",
+    "a": "Yes. We open a test account for your key destinations so you can send to your own handsets and check delivery, sender ID and speed before sending production traffic."
+  },
+  {
+    "q": "How is A2P SMS priced?",
+    "a": "Per message delivered to each destination, with rates that depend on the country, network and route type. Volume discounts are available, and you can pay in EUR, USD or USDT."
+  },
+  {
+    "q": "What's the difference between A2P and P2P SMS?",
+    "a": "A2P SMS is sent automatically by software, while P2P SMS is sent between two people's phones. Operators charge and filter them differently, so business messages should always go over A2P routes."
+  }
+]

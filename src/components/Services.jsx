@@ -9,10 +9,10 @@ export const Services = () => {
       icon: "BULK",
       title: "Wholesale Bulk SMS Gateway",
       tagline: "High-Volume Carrier Termination",
-      desc: "Enterprise Bulk SMS gateway engineered for mass messaging campaigns, transactional broadcasts, and global notification delivery with sub-second delivery reports.",
+      desc: "Enterprise Bulk SMS gateway engineered for mass messaging campaigns, transactional broadcasts, and global notification delivery with a delivery report for every message.",
       specs: {
-        throughput: "15,000+ TPS Global",
-        latency: "< 2.0s Global Delivery",
+        throughput: "Set per account",
+        latency: "Measured in your test",
         protocol: "HTTP REST / Web Portal",
         sla: "SLA agreed per account"
       },
@@ -24,34 +24,34 @@ export const Services = () => {
       tagline: "Carrier-Grade Protocol Binds",
       desc: "High-capacity SMPP protocol interconnects for telecom aggregators, MNOs, wholesale SMS brokers, and high-volume enterprise senders requiring dedicated transceiver sessions.",
       specs: {
-        throughput: "10,000+ TPS per Session",
-        latency: "< 1.5s Direct Hop",
+        throughput: "Agreed per bind",
+        latency: "Measured in your test",
         protocol: "SMPP v3.4 / v5.0 over TLS",
-        sla: "24/7 Global NOC Support"
+        sla: "NOC support"
       },
-      features: ["Transceiver / Transmitter Binds", "Dedicated Static IP Whitelisting", "Custom DLR Error Code Mapping", "Sub-second Windowed Acknowledgment", "Active Multi-Bind Load Balancing", "Real-Time Throughput Monitoring"],
+      features: ["Transceiver / Transmitter Binds", "Dedicated Static IP Whitelisting", "Custom DLR Error Code Mapping", "Windowed Acknowledgment", "Active Multi-Bind Load Balancing", "Real-Time Throughput Monitoring"],
     },
     {
       icon: "P2P",
       title: "International P2P Traffic Hubbing",
       tagline: "Bilateral Mobile Messaging Exchange",
-      desc: "Global peer-to-peer (P2P) SMS hubbing and bilateral settlement for mobile network operators, MVNOs, and international aggregators with zero-hop roaming interconnects.",
+      desc: "Global peer-to-peer (P2P) SMS hubbing and bilateral settlement for mobile network operators, MVNOs, and international aggregators.",
       specs: {
-        throughput: "Unlimited Bilateral Volume",
-        latency: "< 1.2s Operator Hop",
-        protocol: "SMPP / SIGTRAN / SS7",
-        sla: "Direct MNO Agreement"
+        throughput: "Agreed per partner",
+        latency: "Measured in your test",
+        protocol: "SMPP / HTTP API",
+        sla: "Bilateral agreement"
       },
-      features: ["Bilateral Clearing & Settlement", "Zero-Hop Roaming Hub Connections", "Real-Time HLR Number Portability", "AA.19 Billing Standard Compliant", "SS7 Anti-Fraud & Anti-Spam Shield", "Flexible Credit & Swap Terms"],
+      features: ["Bilateral Clearing & Settlement", "Hub & Direct Operator Connections", "Real-Time HLR Number Portability", "AA.19 Billing Standard Compliant", "Anti-Fraud & Anti-Spam Checks", "Flexible Credit & Swap Terms"],
     },
     {
       icon: "ROUTE",
       title: "Intelligent SMS Routing Engine",
       tagline: "Dynamic Least-Cost Routing (LCR)",
-      desc: "Adaptive SS7 & Diameter dynamic SMS routing engine that automatically optimizes route selection based on real-time delivery rates, latency benchmarks, and carrier pricing.",
+      desc: "Dynamic SMS routing engine that automatically optimizes route selection based on real-time delivery rates, latency benchmarks, and carrier pricing.",
       specs: {
-        throughput: "50,000+ QPS Route Engine",
-        latency: "< 15ms Route Calculation",
+        throughput: "Every message scored",
+        latency: "Scores updated continuously",
         protocol: "Adaptive LCR Algorithmic",
         sla: "Automatic Failover Routing"
       },
@@ -64,9 +64,9 @@ export const Services = () => {
       desc: "Developer-first Bulk SMS APIs with comprehensive SDKs, OpenAPI specs, Postman collections, and instant webhook callbacks for automated application integration.",
       specs: {
         throughput: "Auto-Scaling Endpoints",
-        latency: "< 150ms API Response",
+        latency: "Fast JSON responses",
         protocol: "REST / JSON / OpenAPI",
-        sla: "Monitored 24/7"
+        sla: "Monitored"
       },
       features: ["Node.js, Python, PHP & Java SDKs", "Sandbox Testing Environment", "Idempotency Key Verification", "Detailed Request/Response Logs", "Instant Webhook Retries", "Comprehensive API Docs"],
     },
@@ -74,10 +74,10 @@ export const Services = () => {
       icon: "A2P",
       title: "A2P Enterprise SMS Gateway",
       tagline: "High-Priority OTP & Mission-Critical Alerts",
-      desc: "Direct-to-operator Application-to-Person messaging built specifically for time-critical OTPs, two-factor authentication, banking alerts, and transactional notifications.",
+      desc: "Application-to-Person messaging built specifically for time-critical OTPs, two-factor authentication, banking alerts, and transactional notifications.",
       specs: {
-        throughput: "Up to 5,000 TPS Dedicated",
-        latency: "< 2.5s Global Avg",
+        throughput: "Agreed per account",
+        latency: "Measured in your test",
         protocol: "HTTP REST / JSON / SMPP",
         sla: "SLA agreed per account"
       },

@@ -295,7 +295,7 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Wholesale SMS Term
             <div>
               <strong>NAMX Telecom Operations</strong>
               <p>Global Telecom Network Hub · International Carrier Exchange</p>
-              <small className="address-sub">24/7/365 Global Network Operations Center (NOC)</small>
+              <small className="address-sub">Network Operations Center (NOC)</small>
             </div>
           </div>
 
@@ -544,7 +544,7 @@ export const CTA = ({ onOpenInquiriesModal, defaultProduct = "Wholesale SMS Term
                     <option value="SMS REST API">SMS REST API / Webhooks</option>
                     <option value="A2P SMS Gateway">A2P SMS Gateway (OTP/Alerts)</option>
                     <option value="P2P Messaging">P2P Traffic Hubbing</option>
-                    <option value="SS7 Shield">SS7 Anti-Fraud Firewall</option>
+                    <option value="SS7 Shield">Anti-Fraud &amp; SMS Pumping Protection</option>
                   </select>
                 </label>
 

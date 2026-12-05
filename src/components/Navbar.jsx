@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import {
   ChevronDown, KeyRound, Cable, MessageCircle, Smartphone, Laptop, Globe, BarChart3,
-  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, ArrowLeftRight, Menu, X,
+  Code2, BookOpen, Library, HelpCircle, Landmark, Building2, Network, ArrowLeftRight, Server, MessageSquareText, Menu, X,
 } from "lucide-react";
 import "../styles/components/Navbar.css";
 
@@ -15,6 +15,8 @@ const menus = [
       { Icon: KeyRound, label: "OTP SMS", desc: "2FA codes on direct routes", path: "/otp-sms" },
       { Icon: Cable, label: "SMS & SMPP gateway", desc: "Wholesale A2P, binds and LCR", path: "/services" },
       { Icon: Network, label: "For aggregators & CPaaS", desc: "Wholesale termination and test binds", path: "/wholesale-sms-for-aggregators" },
+      { Icon: Server, label: "SMPP provider", desc: "SMPP v3.4/v5.0 accounts over TLS or VPN", path: "/smpp-provider" },
+      { Icon: MessageSquareText, label: "A2P SMS for enterprises", desc: "OTPs, alerts and notifications by API", path: "/a2p-sms" },
       { Icon: ArrowLeftRight, label: "Sell us your routes", desc: "Interconnection for operators and carriers", path: "/sms-interconnection" },
       { Icon: MessageCircle, label: "WhatsApp Business", desc: "Meta Cloud API messaging", path: "/whatsapp-business" },
       { Icon: Smartphone, label: "RCS Messaging", desc: "Branded rich messages", path: "/rcs-messaging" },

@@ -67,11 +67,11 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
     },
     {
       q: "Do you offer WhatsApp Business API and RCS messaging with automated SMS fallback?",
-      a: "Yes! NAMX provides unified omnichannel failover routing: Google RCS messages automatically fail over to WhatsApp Business Platform (Cloud API), which in turn falls back to direct Tier-1 SS7 SMS if the recipient is offline, so each message has another channel if the first one fails."
+      a: "Yes! NAMX provides unified omnichannel failover routing: Google RCS messages automatically fail over to WhatsApp Business Platform (Cloud API), which in turn falls back to SMS if the recipient can't be reached, so each message has another channel if the first one fails."
     },
     {
       q: "How fast is SMPP bind provisioning?",
-      a: "Standard SMPP binds (System ID, Password, Port, IP Whitelisting) and developer API tokens are provisioned within 5 to 15 minutes by our 24/7 Global NOC team once bilateral KYC is verified."
+      a: "Standard SMPP binds (System ID, Password, Port, IP Whitelisting) and developer API tokens are set up by our NOC team once KYC is complete, usually the same working day."
     },
     {
       q: "What character encodings (DCS) and message concatenation standards are supported?",
@@ -79,13 +79,13 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
     },
     {
       q: "How do you protect enterprises against Artificial Traffic Inflation (AIT) and fraud?",
-      a: "Our SS7 carrier firewall actively inspects traffic patterns using machine-learning heuristics, blocking SIM farms, high-risk ranges, automated bot bursts, and unauthorized international revenue share fraud (IRSF) before transmission."
+      a: "We monitor traffic patterns for signs of SMS pumping (sudden bursts, high-risk number ranges, falling verification rates) and can block destinations or ranges you don't serve. The strongest protection sits in your own OTP flow: see our guide to preventing artificial traffic inflation."
     }
   ];
 
   return (
     <div className="page-services">
-      <PageHeader path="/services" eyebrow={<>360° Carrier-Grade Enterprise Telecom Infrastructure</>} title={<>Wholesale Bulk SMS Gateway, SMPP Binds &amp; Omnichannel Routing</>} intro={<>The global telecommunications backbone for high-concurrency enterprise applications, SMS aggregators, and CPaaS platforms. Direct SS7 MNO interconnects, SMPP v3.4/v5.0 high-TPS binds, Meta WhatsApp API, Google RCS, and 24/7 Global NOC operations.</>} />
+      <PageHeader path="/services" eyebrow={<>Wholesale SMS · SMPP · Omnichannel</>} title={<>Wholesale Bulk SMS Gateway, SMPP Binds &amp; Omnichannel Routing</>} intro={<>Wholesale SMS termination for aggregators, CPaaS platforms and enterprises: SMPP v3.4/v5.0 binds and a REST API, routes tested on real handsets, plus WhatsApp Business and RCS with SMS fallback.</>} />
 
       {/* 360 Architecture Interactive Domain Tabs */}
       <section className="subpage-info-section ui-section--alt">
@@ -120,12 +120,12 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
           <div className="info-grid-2" hidden={activeTab !== "smpp"}>
               <div className="info-card">
                 <h3>SMPP Protocol Engine Specifications</h3>
-                <p>Designed for tier-1 mobile operators and enterprise messaging aggregators needing high-throughput, low-latency persistent sockets.</p>
+                <p>Designed for operators, aggregators and high-volume senders that need persistent, high-throughput connections.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Protocol Versions:</strong> SMPP v3.4 (industry standard) and SMPP v5.0 (advanced session control).</li>
                   <li>✓ <strong>Throughput TPS:</strong> Set per account and destination, with configurable sliding window buffers.</li>
                   <li>✓ <strong>Connection Modes:</strong> Dedicated TRX (Transceiver), TX (Transmitter), and RX (Receiver) session configurations.</li>
-                  <li>✓ <strong>Transport Security:</strong> Bank-grade TLS 1.3 socket encryption or point-to-point IPsec VPN tunnels.</li>
+                  <li>✓ <strong>Transport Security:</strong> TLS encryption or point-to-point IPsec VPN tunnels.</li>
                   <li>✓ <strong>Keep-Alive Health Checks:</strong> Automated <code>enquire_link</code> polling every 30 seconds with automatic reconnection logic.</li>
                 </ul>
               </div>
@@ -145,21 +145,21 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
           <div className="info-grid-2" hidden={activeTab !== "a2p"}>
               <div className="info-card">
                 <h3>Wholesale A2P SMS Hubbing &amp; MNO Termination</h3>
-                <p>Direct zero-hop signaling links with 250+ Mobile Network Operators across Asia, Europe, Middle East, and the Americas.</p>
+                <p>Termination to 250+ mobile operators in 195+ countries, through direct and partner routes, with the route type stated for each destination.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Express OTP Priority Route:</strong> Priority queuing and failover for 2FA verification codes.</li>
                   <li>✓ <strong>Dynamic Least Cost Routing (LCR):</strong> Routes scored continuously on latency, delivery rate and cost.</li>
                   <li>✓ <strong>Sender ID Whitelist Engine:</strong> Dynamic alphanumeric (e.g., 'YOURBANK'), shortcode, and 10DLC registration support.</li>
-                  <li>✓ <strong>HLR / MNP Lookup:</strong> Real-time Home Location Register queries guarantee ported numbers route to the active carrier.</li>
+                  <li>✓ <strong>HLR / MNP Lookup:</strong> Number portability lookups route ported numbers to their current network.</li>
                 </ul>
               </div>
 
               <div className="info-card">
-                <h3>SS7 Anti-Fraud &amp; Firewall Protection</h3>
-                <p>Enterprise firewall heuristics protect your brand reputation and eliminate gray route interception.</p>
+                <h3>Anti-Fraud &amp; Route Quality</h3>
+                <p>Controls that protect your traffic, your brand and your bill.</p>
                 <ul className="spec-list">
-                  <li>✓ <strong>Anti-AIT (Artificial Traffic Inflation):</strong> Heuristic filters stop automated bot OTP generation and credit drainage.</li>
-                  <li>✓ <strong>Zero Gray Routes:</strong> 100% white-route legitimate termination with cryptographic end-to-end audit trails.</li>
+                  <li>✓ <strong>Anti-AIT (Artificial Traffic Inflation):</strong> Monitoring for SMS pumping bursts and high-risk number ranges.</li>
+                  <li>✓ <strong>No Grey Routes:</strong> we don't buy SIM-box or grey routes, and every route is tested on real handsets.</li>
                   <li>✓ <strong>DND &amp; Opt-Out Scrubbing:</strong> Automatic National Do Not Disturb (DND) checking across regulated corridors.</li>
                   <li>✓ <strong>GSMA AA.19 Compliance:</strong> Bilateral financial clearing and itemized CDR reconciliation for wholesale partners.</li>
                 </ul>
@@ -172,7 +172,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
                 <p>Enterprise-grade WhatsApp messaging integrated alongside your bulk SMS infrastructure for unified communications.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Official Green Tick Verification:</strong> End-to-end guidance to obtain Meta's verified business badge.</li>
-                  <li>✓ <strong>Authentication 2FA Templates:</strong> One-tap copy-code buttons with sub-second delivery for login security.</li>
+                  <li>✓ <strong>Authentication 2FA Templates:</strong> One-tap copy-code buttons for login security.</li>
                   <li>✓ <strong>Interactive Messages:</strong> Rich buttons, list pickers, multi-product catalogs, and carousel cards.</li>
                   <li>✓ <strong>24/7 AI Chatbot Integration:</strong> Webhook pipelines connecting to automated customer care and CRM platforms.</li>
                 </ul>
@@ -183,7 +183,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
                 <p>Never lose a high-value customer notification when a recipient is outside cellular data coverage or offline.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Automatic Delivery Detection:</strong> If a WhatsApp template remains undelivered after 60 seconds, failover triggers.</li>
-                  <li>✓ <strong>Direct SS7 SMS Conversion:</strong> Payload is instantly reformatted and delivered via priority SMS route.</li>
+                  <li>✓ <strong>SMS Conversion:</strong> The message is reformatted and sent as a standard SMS.</li>
                   <li>✓ <strong>Unified Webhooks:</strong> Single unified DLR webhook callback reporting message lifecycle regardless of channel.</li>
                   <li>✓ <strong>Cost Optimization:</strong> Pay premium channel rates only when delivered; fallback routes minimize waste.</li>
                 </ul>
@@ -204,11 +204,11 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
 
               <div className="info-card">
                 <h3>Cascading RCS-to-SMS Fallback</h3>
-                <p>Seamless coverage guarantee across devices without RCS or when carrier signaling is unavailable.</p>
+                <p>Reach phones that don't support RCS with a standard SMS.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Capability Discovery:</strong> Real-time query determines if the recipient handset supports RCS protocol.</li>
-                  <li>✓ <strong>Zero-Packet Loss:</strong> If RCS capability fails, our gateway immediately fires the plain text SMS payload.</li>
-                  <li>✓ <strong>Universal Reach:</strong> Guarantees 100% reachability across both smart and feature phones worldwide.</li>
+                  <li>✓ <strong>Automatic Fallback:</strong> If the handset can't receive RCS, the gateway sends the text as an SMS.</li>
+                  <li>✓ <strong>Wider Reach:</strong> SMS fallback covers feature phones and phones without RCS.</li>
                   <li>✓ <strong>Single API Endpoint:</strong> Dispatch once via REST or SMPP; gateway handles capability checking and routing.</li>
                 </ul>
               </div>
@@ -219,7 +219,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
                 <h3>Enterprise Telecom IT &amp; DevOps Engineering</h3>
                 <p>Custom engineering services for telecom operators, fintechs, and aggregators scaling messaging infrastructure.</p>
                 <ul className="spec-list">
-                  <li>✓ <strong>Custom SMPP Gateway Development:</strong> High-concurrency C++ / Go / Node.js gateways built for 50,000+ TPS.</li>
+                  <li>✓ <strong>Custom SMPP Gateway Development:</strong> High-concurrency C++ / Go / Node.js gateways sized to your traffic.</li>
                   <li>✓ <strong>Telecom Billing &amp; CDR Engines:</strong> Real-time rating engines calculating bilateral clearing and invoicing.</li>
                   <li>✓ <strong>Cloud Architecture &amp; Kubernetes:</strong> Multi-region active-active deployments on AWS, GCP, and bare-metal nodes.</li>
                   <li>✓ <strong>SS7 &amp; SIGTRAN Protocol Integration:</strong> SCTP, M3UA, SCCP, and MAP stack deployment for direct carrier interconnects.</li>
@@ -227,13 +227,13 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
               </div>
 
               <div className="info-card">
-                <h3>24/7/365 Global Network Operations Center (NOC)</h3>
-                <p>Round-the-clock pro-active monitoring and carrier escalation desk.</p>
+                <h3>Network Operations Center (NOC)</h3>
+                <p>Route monitoring and a carrier escalation desk.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Proactive Quality Monitoring:</strong> Real-time monitoring of route DLR ratios, ASR, and latency alerts.</li>
-                  <li>✓ <strong>Sub-15 Minute SLA:</strong> Direct engineer-to-engineer support via Telegram, WhatsApp, MS Teams, and ticketing.</li>
-                  <li>✓ <strong>Immediate Route Re-routing:</strong> Automated traffic shifting around carrier maintenance and undersea cable cuts.</li>
-                  <li>✓ <strong>Wholesale Sandbox Provisioning:</strong> Instant staging binds for load testing and protocol validation.</li>
+                  <li>✓ <strong>Engineer-to-Engineer Support:</strong> Direct contact via Telegram, WhatsApp, MS Teams and ticketing.</li>
+                  <li>✓ <strong>Immediate Route Re-routing:</strong> Traffic moved to alternative routes during carrier maintenance or outages.</li>
+                  <li>✓ <strong>Test Binds:</strong> Test binds for protocol validation and handset testing.</li>
                 </ul>
               </div>
             </div>

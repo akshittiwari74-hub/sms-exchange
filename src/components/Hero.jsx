@@ -5,7 +5,7 @@ const stats = [
   { value: "195+", label: "Countries" },
   { value: "250+", label: "Mobile operators" },
   { value: "v3.4 / v5.0", label: "SMPP binds" },
-  { value: "24/7", label: "NOC support" },
+  { value: "SMPP & API", label: "Connect your way" },
 ];
 
 export const Hero = ({ navigate }) => {

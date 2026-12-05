@@ -119,7 +119,7 @@ export const TermsPage = ({ onOpenInquiriesModal, navigate }) => {
                 Acceptable Messaging Policy &amp; Anti-Spam Prohibition
               </h2>
               <p>
-                NAMX Telecom maintains a zero-tolerance policy regarding illegal traffic, phishing (smishing), fraudulent financial solicitations, and unsolicited commercial broadcasts. All traffic passing through our core SS7 switches is continuously inspected by automated heuristic firewalls.
+                NAMX Telecom maintains a zero-tolerance policy regarding illegal traffic, phishing (smishing), fraudulent financial solicitations, and unsolicited commercial broadcasts. Traffic is monitored for abuse, and we may block or suspend traffic that breaches this policy.
               </p>
               
               <div className="legal-callout warning">
@@ -240,20 +240,19 @@ export const TermsPage = ({ onOpenInquiriesModal, navigate }) => {
                 Service Level Agreement (SLA) &amp; Network Availability
               </h2>
               <p>
-                NAMX Telecom commits to providing an enterprise carrier-grade service availability standard of <strong>99.99% network uptime</strong> for its core switching infrastructure and SMPP endpoints.
+                Service levels, including availability, delivery targets and support response times, are agreed per account and set out in the customer's service agreement or order form. Where no service levels have been agreed, the service is provided on a reasonable-efforts basis.
               </p>
               <ul>
-                <li><strong>OTP &amp; Transactional Latency:</strong> Messages routed through our Tier-1 Direct SS7 routes target a transit delivery time of under <strong>2.5 seconds</strong> globally.</li>
-                <li><strong>Network Redundancy:</strong> Our core nodes operate with dual active-active redundancy across Tier-4 data centers with automatic BGP failover across multiple international transit backbones.</li>
+                                <li><strong>Route Redundancy:</strong> Where alternative routes are available, traffic may be moved to them when a route degrades or fails.</li>
                 <li><strong>Scheduled Maintenance:</strong> Routine maintenance windows are announced with a minimum of 48 hours advance notice and executed during low-traffic periods with zero expected route disconnection.</li>
               </ul>
               
               <div className="legal-callout success">
                 <span className="callout-icon"><EmojiIcon char="⚡" /></span>
                 <div className="callout-body">
-                  <strong>24/7/365 Global NOC Monitoring</strong>
+                  <strong>NOC Support &amp; Escalation</strong>
                   <p>
-                    Our Global Network Operations Center operates around the clock. Urgent corridor alerts, route re-optimizations, and ticket escalations have an average initial response SLA of under 15 minutes.
+                    Our Network Operations Center handles route faults, maintenance notices and escalations. Response times are agreed per account.
                   </p>
                 </div>
               </div>

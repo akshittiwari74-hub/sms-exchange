@@ -41,7 +41,7 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-coverage">
-      <PageHeader path="/coverage" eyebrow={<>International SMS termination · 195+ countries</>} title={<>Global SMS Coverage &amp; International SMS Termination</>} intro={<>Zero-hop SS7 signaling links, direct operator interconnects, and intelligent LCR SMS routing across 195+ countries and 250+ mobile operators worldwide.</>} />
+      <PageHeader path="/coverage" eyebrow={<>International SMS termination · 195+ countries</>} title={<>Global SMS Coverage &amp; International SMS Termination</>} intro={<>A2P and OTP SMS termination to 195+ countries and 250+ mobile operators, through direct and partner routes tested on real handsets, with quality-based routing for every destination.</>} />
 
       {/* Regional Continent Deep Dive */}
       <section className="subpage-info-section">

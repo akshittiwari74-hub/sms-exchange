@@ -22,6 +22,8 @@ const OtpSmsPage = lazyPage(() => import("./pages/OtpSmsPage"));
 const ServicesPage = lazyPage(() => import("./pages/ServicesPage"));
 const AggregatorsPage = lazyPage(() => import("./pages/AggregatorsPage"));
 const InterconnectPage = lazyPage(() => import("./pages/InterconnectPage"));
+const SmppProviderPage = lazyPage(() => import("./pages/SmppProviderPage"));
+const A2pSmsPage = lazyPage(() => import("./pages/A2pSmsPage"));
 const WhatsAppPage = lazyPage(() => import("./pages/WhatsAppPage"));
 const RcsPage = lazyPage(() => import("./pages/RcsPage"));
 const ItServicesPage = lazyPage(() => import("./pages/ItServicesPage"));
@@ -46,6 +48,8 @@ const routeTable = [
   ["/services", ServicesPage],
   ["/wholesale-sms-for-aggregators", AggregatorsPage],
   ["/sms-interconnection", InterconnectPage],
+  ["/smpp-provider", SmppProviderPage],
+  ["/a2p-sms", A2pSmsPage],
   ["/whatsapp-business", WhatsAppPage],
   ["/rcs-messaging", RcsPage],
   ["/it-services", ItServicesPage],

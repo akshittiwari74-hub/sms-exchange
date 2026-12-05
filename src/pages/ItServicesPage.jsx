@@ -25,8 +25,8 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
       a: "Yes. We specialize in carrier-grade SMPP v3.4 and v5.0 gateway engineering, dynamic Least Cost Routing (LCR) algorithms, SS7/SIGTRAN protocol integrations, SMS firewall security, and automated HLR lookup systems capable of handling tens of thousands of requests per second."
     },
     {
-      q: "Do you offer Cloud Architecture, DevOps, and 24/7 SRE NOC management?",
-      a: "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and round-the-clock NOC monitoring."
+      q: "Do you offer Cloud Architecture, DevOps, and NOC management?",
+      a: "Yes, our DevOps & Cloud infrastructure team manages mission-critical AWS, Google Cloud, and bare-metal Kubernetes clusters with automated CI/CD pipelines, zero-downtime deployment strategies, DDoS mitigation, and NOC monitoring."
     },
     {
       q: "Can NAMX build custom AI conversational agents for WhatsApp and RCS?",
@@ -71,9 +71,9 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
     },
     {
       num: "WING 06",
-      title: "Cybersecurity, Audits & 24/7 Managed NOC",
-      desc: "Penetration testing, vulnerability mitigation, DDoS defense, infrastructure hardening, and 24/7/365 network operations center monitoring and incident triage.",
-      chips: ["Penetration Testing", "OWASP Audits", "DDoS Mitigation", "24/7 NOC Monitoring", "SIEM Alerting", "Prometheus & Grafana"]
+      title: "Cybersecurity, Audits & Managed NOC",
+      desc: "Penetration testing, vulnerability mitigation, DDoS defense, infrastructure hardening, and network operations center monitoring and incident triage.",
+      chips: ["Penetration Testing", "OWASP Audits", "DDoS Mitigation", "NOC Monitoring", "SIEM Alerting", "Prometheus & Grafana"]
     }
   ];
 
@@ -94,7 +94,7 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
       { name: "Kubernetes & Docker", role: "Containerized microservice cluster orchestration" },
       { name: "AWS & Google Cloud", role: "Global enterprise cloud infrastructure" },
       { name: "Terraform & Ansible", role: "Infrastructure-as-Code & automated server provisioning" },
-      { name: "Prometheus & Grafana", role: "24/7 telemetry, latency tracking & anomaly alerts" }
+      { name: "Prometheus & Grafana", role: "Telemetry, latency tracking & anomaly alerts" }
     ],
     database: [
       { name: "PostgreSQL & MySQL", role: "ACID compliant relational transaction storage" },
@@ -109,13 +109,13 @@ export const ItServicesPage = ({ onOpenInquiriesModal, navigate }) => {
     { step: "02", title: "Architectural Design", desc: "Database schemas, API contracts, security blueprints, and high-availability design." },
     { step: "03", title: "Agile Development", desc: "Bi-weekly sprint deliverables, transparent Git commits, and staging environment demos." },
     { step: "04", title: "QA & Load Testing", desc: "Automated regression testing, rigorous security scanning, and high-volume stress tests." },
-    { step: "05", title: "Production Deployment", desc: "Zero-downtime deployment, DNS configuration, monitoring hooks, and 24/7 SLA handover." }
+    { step: "05", title: "Production Deployment", desc: "Zero-downtime deployment, DNS configuration, monitoring hooks, and SLA handover." }
   ];
 
   return (
     <div className="page-it-services">
       {/* Hero Banner */}
-      <PageHeader path="/it-services" eyebrow={<>NAMX Enterprise Technology Wing</>} title={<>Full-Suite IT Services, Telecom Engineering &amp; Cloud Solutions</>} intro={<>Beyond wholesale messaging: Partner with our seasoned engineering team for custom software development, carrier-grade SMPP gateway engineering, cloud DevOps, AI automation, and 24/7 managed NOC services.</>}>
+      <PageHeader path="/it-services" eyebrow={<>NAMX Enterprise Technology Wing</>} title={<>Full-Suite IT Services, Telecom Engineering &amp; Cloud Solutions</>} intro={<>Beyond wholesale messaging: Partner with our seasoned engineering team for custom software development, carrier-grade SMPP gateway engineering, cloud DevOps, AI automation, and managed NOC services.</>}>
         <Button
           href="/contact"
           onClick={(e) => handleNavClick(e, "/contact")}

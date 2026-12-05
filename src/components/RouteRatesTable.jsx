@@ -4,61 +4,61 @@ import EmojiIcon from "./EmojiIcon";
 
 const routesList = [
   // Top Featured Wholesale Corridors (Negotiable on Volume)
-  { country: "Spain 🇪🇸", code: "ES", region: "Europe", type: "Tier-1 Direct SS7 MNO", latency: "1.2s", rateEUR: 0.029, tps: "5,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Italy 🇮🇹", code: "IT", region: "Europe", type: "Direct Operator Link", latency: "1.3s", rateEUR: 0.033, tps: "4,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Austria 🇦🇹", code: "AT", region: "Europe", type: "Direct MNO Network", latency: "1.1s", rateEUR: 0.022, tps: "3,500 TPS", status: "Direct Live", topRoute: true },
-  { country: "China 🇨🇳", code: "CN", region: "APAC", type: "Premium Direct Gateway", latency: "1.8s", rateEUR: 0.092, tps: "8,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Denmark 🇩🇰", code: "DK", region: "Europe", type: "Direct Nordic Interconnect", latency: "1.2s", rateEUR: 0.042, tps: "3,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Mexico 🇲🇽", code: "MX", region: "Americas", type: "Ultra-High Volume Route", latency: "1.5s", rateEUR: 0.0025, tps: "10,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Slovakia 🇸🇰", code: "SK", region: "Europe", type: "Direct MNO Interconnect", latency: "1.3s", rateEUR: 0.025, tps: "3,000 TPS", status: "Direct Live", topRoute: true },
-  { country: "Brazil 🇧🇷", code: "BR", region: "Americas", type: "Anatel Direct Carrier", latency: "1.7s", rateEUR: 0.0085, tps: "8,000 TPS", status: "Direct Live", topRoute: true },
+  { country: "Spain 🇪🇸", code: "ES", region: "Europe", type: "A2P & OTP", rateEUR: 0.029, status: "Available", topRoute: true },
+  { country: "Italy 🇮🇹", code: "IT", region: "Europe", type: "A2P & OTP", rateEUR: 0.033, status: "Available", topRoute: true },
+  { country: "Austria 🇦🇹", code: "AT", region: "Europe", type: "A2P & OTP", rateEUR: 0.022, status: "Available", topRoute: true },
+  { country: "China 🇨🇳", code: "CN", region: "APAC", type: "A2P & OTP", rateEUR: 0.092, status: "Available", topRoute: true },
+  { country: "Denmark 🇩🇰", code: "DK", region: "Europe", type: "A2P & OTP", rateEUR: 0.042, status: "Available", topRoute: true },
+  { country: "Mexico 🇲🇽", code: "MX", region: "Americas", type: "A2P & OTP", rateEUR: 0.0025, status: "Available", topRoute: true },
+  { country: "Slovakia 🇸🇰", code: "SK", region: "Europe", type: "A2P & OTP", rateEUR: 0.025, status: "Available", topRoute: true },
+  { country: "Brazil 🇧🇷", code: "BR", region: "Americas", type: "A2P & OTP", rateEUR: 0.0085, status: "Available", topRoute: true },
 
   // Additional Europe Corridors
-  { country: "United Kingdom 🇬🇧", code: "GB", region: "Europe", type: "Direct MNO Interconnect", latency: "1.2s", rateEUR: 0.022, tps: "4,000 TPS", status: "Direct Live" },
-  { country: "Germany 🇩🇪", code: "DE", region: "Europe", type: "Direct Telecom Network", latency: "1.3s", rateEUR: 0.058, tps: "2,500 TPS", status: "Direct Live" },
-  { country: "France 🇫🇷", code: "FR", region: "Europe", type: "MNO Interconnect", latency: "1.3s", rateEUR: 0.045, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Netherlands 🇳🇱", code: "NL", region: "Europe", type: "Direct Telecom Network", latency: "1.2s", rateEUR: 0.048, tps: "3,500 TPS", status: "Direct Live" },
-  { country: "Switzerland 🇨🇭", code: "CH", region: "Europe", type: "Direct Premium MNO", latency: "1.1s", rateEUR: 0.062, tps: "2,000 TPS", status: "Direct Live" },
-  { country: "Sweden 🇸🇪", code: "SE", region: "Europe", type: "Direct Operator Link", latency: "1.2s", rateEUR: 0.044, tps: "2,500 TPS", status: "Direct Live" },
-  { country: "Poland 🇵🇱", code: "PL", region: "Europe", type: "Direct MNO Interconnect", latency: "1.5s", rateEUR: 0.028, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Portugal 🇵🇹", code: "PT", region: "Europe", type: "Direct Carrier Link", latency: "1.4s", rateEUR: 0.036, tps: "2,200 TPS", status: "Direct Live" },
-  { country: "Ireland 🇮🇪", code: "IE", region: "Europe", type: "Direct Operator Link", latency: "1.2s", rateEUR: 0.041, tps: "2,800 TPS", status: "Direct Live" },
+  { country: "United Kingdom 🇬🇧", code: "GB", region: "Europe", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
+  { country: "Germany 🇩🇪", code: "DE", region: "Europe", type: "A2P & OTP", rateEUR: 0.058, status: "Available" },
+  { country: "France 🇫🇷", code: "FR", region: "Europe", type: "A2P & OTP", rateEUR: 0.045, status: "Available" },
+  { country: "Netherlands 🇳🇱", code: "NL", region: "Europe", type: "A2P & OTP", rateEUR: 0.048, status: "Available" },
+  { country: "Switzerland 🇨🇭", code: "CH", region: "Europe", type: "A2P & OTP", rateEUR: 0.062, status: "Available" },
+  { country: "Sweden 🇸🇪", code: "SE", region: "Europe", type: "A2P & OTP", rateEUR: 0.044, status: "Available" },
+  { country: "Poland 🇵🇱", code: "PL", region: "Europe", type: "A2P & OTP", rateEUR: 0.028, status: "Available" },
+  { country: "Portugal 🇵🇹", code: "PT", region: "Europe", type: "A2P & OTP", rateEUR: 0.036, status: "Available" },
+  { country: "Ireland 🇮🇪", code: "IE", region: "Europe", type: "A2P & OTP", rateEUR: 0.041, status: "Available" },
 
   // APAC
-  { country: "India 🇮🇳", code: "IN", region: "APAC", type: "DLT Approved Direct Route", latency: "1.8s", rateEUR: 0.0032, tps: "10,000 TPS", status: "Direct Live" },
-  { country: "Japan 🇯🇵", code: "JP", region: "APAC", type: "Direct Operator Interconnect", latency: "1.3s", rateEUR: 0.054, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "South Korea 🇰🇷", code: "KR", region: "APAC", type: "Direct Carrier Link", latency: "1.2s", rateEUR: 0.032, tps: "4,000 TPS", status: "Direct Live" },
-  { country: "Australia 🇦🇺", code: "AU", region: "APAC", type: "Direct Mobile Network", latency: "1.6s", rateEUR: 0.035, tps: "2,500 TPS", status: "Direct Live" },
-  { country: "Indonesia 🇮🇩", code: "ID", region: "APAC", type: "Direct Operator Link", latency: "1.9s", rateEUR: 0.021, tps: "5,000 TPS", status: "Direct Live" },
-  { country: "Malaysia 🇲🇾", code: "MY", region: "APAC", type: "Direct Carrier Link", latency: "1.6s", rateEUR: 0.027, tps: "3,200 TPS", status: "Direct Live" },
-  { country: "Thailand 🇹🇭", code: "TH", region: "APAC", type: "Direct MNO Interconnect", latency: "1.7s", rateEUR: 0.023, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Vietnam 🇻🇳", code: "VN", region: "APAC", type: "Direct Operator Link", latency: "2.0s", rateEUR: 0.019, tps: "4,000 TPS", status: "Direct Live" },
-  { country: "Philippines 🇵🇭", code: "PH", region: "APAC", type: "Direct Operator Interconnect", latency: "1.8s", rateEUR: 0.025, tps: "3,500 TPS", status: "Direct Live" },
-  { country: "Hong Kong 🇭🇰", code: "HK", region: "APAC", type: "Direct Telecom Network", latency: "1.3s", rateEUR: 0.031, tps: "4,000 TPS", status: "Direct Live" },
-  { country: "Taiwan 🇹🇼", code: "TW", region: "APAC", type: "Direct MNO Interconnect", latency: "1.4s", rateEUR: 0.029, tps: "3,000 TPS", status: "Direct Live" },
+  { country: "India 🇮🇳", code: "IN", region: "APAC", type: "DLT-registered A2P", rateEUR: 0.0032, status: "Available" },
+  { country: "Japan 🇯🇵", code: "JP", region: "APAC", type: "A2P & OTP", rateEUR: 0.054, status: "Available" },
+  { country: "South Korea 🇰🇷", code: "KR", region: "APAC", type: "A2P & OTP", rateEUR: 0.032, status: "Available" },
+  { country: "Australia 🇦🇺", code: "AU", region: "APAC", type: "A2P & OTP", rateEUR: 0.035, status: "Available" },
+  { country: "Indonesia 🇮🇩", code: "ID", region: "APAC", type: "A2P & OTP", rateEUR: 0.021, status: "Available" },
+  { country: "Malaysia 🇲🇾", code: "MY", region: "APAC", type: "A2P & OTP", rateEUR: 0.027, status: "Available" },
+  { country: "Thailand 🇹🇭", code: "TH", region: "APAC", type: "A2P & OTP", rateEUR: 0.023, status: "Available" },
+  { country: "Vietnam 🇻🇳", code: "VN", region: "APAC", type: "A2P & OTP", rateEUR: 0.019, status: "Available" },
+  { country: "Philippines 🇵🇭", code: "PH", region: "APAC", type: "A2P & OTP", rateEUR: 0.025, status: "Available" },
+  { country: "Hong Kong 🇭🇰", code: "HK", region: "APAC", type: "A2P & OTP", rateEUR: 0.031, status: "Available" },
+  { country: "Taiwan 🇹🇼", code: "TW", region: "APAC", type: "A2P & OTP", rateEUR: 0.029, status: "Available" },
 
   // Americas & LATAM
-  { country: "United States 🇺🇸", code: "US", region: "Americas", type: "10DLC & Toll-Free Direct", latency: "1.1s", rateEUR: 0.0075, tps: "8,000 TPS", status: "Direct Live" },
-  { country: "Canada 🇨🇦", code: "CA", region: "Americas", type: "Verified Shortcode / 10DLC", latency: "1.2s", rateEUR: 0.0082, tps: "6,000 TPS", status: "Direct Live" },
-  { country: "Argentina 🇦🇷", code: "AR", region: "Americas", type: "Direct MNO Network", latency: "2.0s", rateEUR: 0.022, tps: "2,500 TPS", status: "Direct Live" },
-  { country: "Colombia 🇨🇴", code: "CO", region: "Americas", type: "Direct Operator Link", latency: "1.8s", rateEUR: 0.018, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Chile 🇨🇱", code: "CL", region: "Americas", type: "Direct Carrier Link", latency: "1.7s", rateEUR: 0.024, tps: "2,200 TPS", status: "Direct Live" },
-  { country: "Peru 🇵🇪", code: "PE", region: "Americas", type: "Direct Operator Interconnect", latency: "1.9s", rateEUR: 0.021, tps: "2,000 TPS", status: "Direct Live" },
+  { country: "United States 🇺🇸", code: "US", region: "Americas", type: "10DLC & toll-free", rateEUR: 0.0075, status: "Available" },
+  { country: "Canada 🇨🇦", code: "CA", region: "Americas", type: "Short code & long code", rateEUR: 0.0082, status: "Available" },
+  { country: "Argentina 🇦🇷", code: "AR", region: "Americas", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
+  { country: "Colombia 🇨🇴", code: "CO", region: "Americas", type: "A2P & OTP", rateEUR: 0.018, status: "Available" },
+  { country: "Chile 🇨🇱", code: "CL", region: "Americas", type: "A2P & OTP", rateEUR: 0.024, status: "Available" },
+  { country: "Peru 🇵🇪", code: "PE", region: "Americas", type: "A2P & OTP", rateEUR: 0.021, status: "Available" },
 
   // Middle East
-  { country: "United Arab Emirates 🇦🇪", code: "AE", region: "Middle East", type: "TRA Compliant Direct", latency: "1.3s", rateEUR: 0.042, tps: "2,500 TPS", status: "Direct Live" },
-  { country: "Saudi Arabia 🇸🇦", code: "SA", region: "Middle East", type: "CITC Sender ID Registered", latency: "1.4s", rateEUR: 0.048, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Qatar 🇶🇦", code: "QA", region: "Middle East", type: "Direct Operator Link", latency: "1.3s", rateEUR: 0.051, tps: "2,000 TPS", status: "Direct Live" },
-  { country: "Kuwait 🇰🇼", code: "KW", region: "Middle East", type: "Direct Carrier Link", latency: "1.4s", rateEUR: 0.046, tps: "2,200 TPS", status: "Direct Live" },
-  { country: "Bahrain 🇧🇭", code: "BH", region: "Middle East", type: "Direct MNO Interconnect", latency: "1.3s", rateEUR: 0.043, tps: "1,800 TPS", status: "Direct Live" },
-  { country: "Oman 🇴🇲", code: "OM", region: "Middle East", type: "Direct Operator Link", latency: "1.5s", rateEUR: 0.047, tps: "2,000 TPS", status: "Direct Live" },
-  { country: "Egypt 🇪🇬", code: "EG", region: "Middle East", type: "Direct Carrier Route", latency: "1.8s", rateEUR: 0.017, tps: "4,000 TPS", status: "Direct Live" },
+  { country: "United Arab Emirates 🇦🇪", code: "AE", region: "Middle East", type: "Registered sender ID", rateEUR: 0.042, status: "Available" },
+  { country: "Saudi Arabia 🇸🇦", code: "SA", region: "Middle East", type: "Registered sender ID", rateEUR: 0.048, status: "Available" },
+  { country: "Qatar 🇶🇦", code: "QA", region: "Middle East", type: "A2P & OTP", rateEUR: 0.051, status: "Available" },
+  { country: "Kuwait 🇰🇼", code: "KW", region: "Middle East", type: "A2P & OTP", rateEUR: 0.046, status: "Available" },
+  { country: "Bahrain 🇧🇭", code: "BH", region: "Middle East", type: "A2P & OTP", rateEUR: 0.043, status: "Available" },
+  { country: "Oman 🇴🇲", code: "OM", region: "Middle East", type: "A2P & OTP", rateEUR: 0.047, status: "Available" },
+  { country: "Egypt 🇪🇬", code: "EG", region: "Middle East", type: "A2P & OTP", rateEUR: 0.017, status: "Available" },
 
   // Africa & Global
-  { country: "South Africa 🇿🇦", code: "ZA", region: "Africa", type: "WASPA Compliant Direct", latency: "1.6s", rateEUR: 0.029, tps: "3,500 TPS", status: "Direct Live" },
-  { country: "Nigeria 🇳🇬", code: "NG", region: "Africa", type: "NCC Registered Direct Hop", latency: "2.1s", rateEUR: 0.018, tps: "5,000 TPS", status: "Direct Live" },
-  { country: "Kenya 🇰🇪", code: "KE", region: "Africa", type: "Direct MNO Interconnect", latency: "1.7s", rateEUR: 0.022, tps: "3,000 TPS", status: "Direct Live" },
-  { country: "Global Direct Corridor 🌐", code: "GLOBAL", region: "All", type: "Worldwide Tier-1 Aggregation", latency: "1.5s", rateEUR: 0.015, tps: "10,000+ TPS", status: "Direct Live" },
+  { country: "South Africa 🇿🇦", code: "ZA", region: "Africa", type: "A2P & OTP", rateEUR: 0.029, status: "Available" },
+  { country: "Nigeria 🇳🇬", code: "NG", region: "Africa", type: "Registered sender ID", rateEUR: 0.018, status: "Available" },
+  { country: "Kenya 🇰🇪", code: "KE", region: "Africa", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
+  { country: "Other destinations 🌐", code: "GLOBAL", region: "All", type: "Quoted per country", rateEUR: 0.015, status: "Available" },
 ];
 
 const preparedRoutesList = routesList.map((r) => ({
@@ -125,8 +125,8 @@ export const RouteRatesTable = () => {
       <div className="container">
         <div className="section-heading">
           <p className="stats-eyebrow">Wholesale Rate Card</p>
-          <h2>Live Route Rates &amp; Delivery SLA Matrix</h2>
-          <p>Inspect standard wholesale base rates and latency specifications across 40+ active carrier corridors.</p>
+          <h2>Wholesale SMS Rates by Destination</h2>
+          <p>Indicative wholesale base rates for 40+ destinations. Route type and throughput are confirmed per destination, and you can test any route on your own handsets before sending live traffic.</p>
         </div>
 
         <div className="routes-table-card">
@@ -192,14 +192,12 @@ export const RouteRatesTable = () => {
               <button
                 type="button"
                 onClick={() => {
-                  const headers = ["Country", "ISO Code", "Region", "Route Type", "Latency SLA", "Throughput (TPS)", `Base Rate (${currency})`, `Per 1k Rate (${currency})`];
+                  const headers = ["Country", "ISO Code", "Region", "Traffic", `Base Rate (${currency})`, `Per 1k Rate (${currency})`];
                   const rows = filteredRoutes.map((r) => [
                     `"${r.country.replace(/[^\w\s-]/g, '').trim()}"`,
                     `"${r.code}"`,
                     `"${r.region}"`,
                     `"${r.type}"`,
-                    `"${r.latency}"`,
-                    `"${r.tps}"`,
                     `"${formatRate(r.rateEUR)}"`,
                     `"${formatPerThousand(r.rateEUR)}"`
                   ]);
@@ -244,11 +242,10 @@ export const RouteRatesTable = () => {
               <thead>
                 <tr>
                   <th>Destination Route ({filteredRoutes.length} Available)</th>
-                  <th>Interconnect Type</th>
-                  <th>Latency SLA</th>
+                  <th>Traffic</th>
                   <th>Base Rate ({currency})</th>
                   <th>Per 1,000 SMS</th>
-                  <th>Route Status</th>
+                  <th>Status</th>
                   <th>Action</th>
                 </tr>
               </thead>
@@ -269,9 +266,6 @@ export const RouteRatesTable = () => {
                       </td>
                       <td>
                         <span className="interconnect-type-badge">{route.type}</span>
-                      </td>
-                      <td>
-                        <span className="latency-val">{route.latency}</span>
                       </td>
                       <td>
                         <strong className="rate-primary-val">{formatRate(route.rateEUR)}</strong>
@@ -296,7 +290,7 @@ export const RouteRatesTable = () => {
                   ))
                 ) : (
                   <tr>
-                    <td colSpan="7" className="no-routes-found">
+                    <td colSpan="6" className="no-routes-found">
                       No destination routes matching &quot;{searchQuery}&quot;. <a href="#contact">Contact sales for custom route lookup</a>.
                     </td>
                   </tr>
@@ -322,7 +316,7 @@ export const RouteRatesTable = () => {
 
           {/* Table Footer */}
           <div className="table-footer-note">
-            <span>Indicative wholesale rates. Contact sales for custom high-volume route cards and SLAs.</span>
+            <span>Indicative wholesale rates. Contact sales for a full rate card per network (MCC-MNC) and volume pricing.</span>
           </div>
         </div>
       </div>

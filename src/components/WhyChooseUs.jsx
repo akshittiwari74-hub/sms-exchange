@@ -6,8 +6,8 @@ export const WhyChooseUs = () => {
   const reasons = [
     { 
       icon: "🌐",
-      title: "Direct Tier-1 MNO Connectivity", 
-      description: "Bypass intermediary aggregators with zero-hop direct signaling interconnects for lower latency and higher delivery rates." 
+      title: "Tested Operator Routes", 
+      description: "Direct and partner routes, with the route type stated for each destination and every route tested on real handsets before it carries traffic." 
     },
     { 
       icon: "⚡",
@@ -16,8 +16,8 @@ export const WhyChooseUs = () => {
     },
     { 
       icon: "🖥️",
-      title: "24/7/365 Global NOC Monitoring", 
-      description: "Our Global Operations Center actively monitors traffic routes, latency spikes, and delivery rates around the clock." 
+      title: "Route Quality Monitoring", 
+      description: "Our NOC monitors delivery rates and latency per route and moves traffic when quality drops." 
     },
     { 
       icon: "💻",
@@ -27,7 +27,7 @@ export const WhyChooseUs = () => {
     { 
       icon: "🔁",
       title: "Multi-Region Redundancy & Failover", 
-      description: "Geographically distributed datacenter hubs ensure automatic traffic rerouting if any local MNO link experiences degradation." 
+      description: "Traffic is rerouted to an alternative route when a supplier link degrades." 
     },
     { 
       icon: "📊",

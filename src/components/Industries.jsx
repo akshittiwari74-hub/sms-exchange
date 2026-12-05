@@ -14,7 +14,7 @@ export const Industries = () => {
       icon: "📶", 
       title: "Telecom Operators & Aggregators", 
       badge: "SMPP v3.4 / v5.0",
-      description: "Wholesale SMS traffic exchange, bilateral hub clearing, zero-hop terminations, and capacity offloading." 
+      description: "Wholesale SMS traffic exchange, bilateral exchange, termination and capacity offloading." 
     },
     { 
       icon: "🛒", 
@@ -47,7 +47,7 @@ export const Industries = () => {
       <div className="section-heading">
         <p className="stats-eyebrow">Industry Solutions</p>
         <h2>Engineered for Regulated &amp; High-Volume Sectors</h2>
-        <p className="industries-sub">Trusted by financial institutions, global telecom carriers, and digital enterprises requiring guaranteed delivery SLAs.</p>
+        <p className="industries-sub">Built for financial services, telecom carriers and digital businesses that depend on reliable delivery.</p>
       </div>
 
       <div className="industries-grid">

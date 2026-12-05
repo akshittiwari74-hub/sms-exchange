@@ -30,6 +30,8 @@ const otpFaqs = readJson("src/data/otpFaqs.json");
 const glossary = readJson("src/data/glossary.json");
 const aggregatorFaqs = readJson("src/data/aggregatorFaqs.json");
 const supplierFaqs = readJson("src/data/supplierFaqs.json");
+const smppFaqs = readJson("src/data/smppFaqs.json");
+const a2pFaqs = readJson("src/data/a2pFaqs.json");
 
 // ---------------------------------------------------------------------------
 // Per-page JavaScript preloads. Pages are code-split (src/lazyPage.jsx); each
@@ -131,6 +133,46 @@ const agg = routes.find((r) => r.path === "/wholesale-sms-for-aggregators");
 if (agg) agg.schema = aggregatorSchema(agg);
 const ic = routes.find((r) => r.path === "/sms-interconnection");
 if (ic) ic.schema = interconnectSchema(ic);
+const smppRoute = routes.find((r) => r.path === "/smpp-provider");
+if (smppRoute) smppRoute.schema = landingSchema(smppRoute, {
+  crumb: "SMPP Provider", name: "SMPP accounts for A2P SMS", serviceType: "SMPP SMS connectivity",
+  audience: "SMS aggregators, CPaaS platforms, enterprises and operators", faqs: smppFaqs,
+});
+const a2pRoute = routes.find((r) => r.path === "/a2p-sms");
+if (a2pRoute) a2pRoute.schema = landingSchema(a2pRoute, {
+  crumb: "A2P SMS", name: "A2P SMS for enterprises", serviceType: "A2P SMS messaging",
+  audience: "Enterprises sending OTPs, alerts and notifications", faqs: a2pFaqs,
+});
+
+// Generic commercial landing page: BreadcrumbList + Service + FAQPage.
+function landingSchema(route, o) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
+          { "@type": "ListItem", position: 2, name: o.crumb, item: route.canonical },
+        ],
+      },
+      {
+        "@type": "Service",
+        name: o.name,
+        serviceType: o.serviceType,
+        description: route.description,
+        provider: { "@id": SITE + "/#organization" },
+        areaServed: "Worldwide",
+        audience: { "@type": "BusinessAudience", audienceType: o.audience },
+        url: route.canonical,
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: o.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+    ],
+  };
+}
 
 // Supplier landing page: BreadcrumbList + FAQPage from the data the page renders.
 function interconnectSchema(route) {
@@ -337,6 +379,8 @@ const pageSources = {
   "/about": ["src/pages/AboutPage.jsx"],
   "/wholesale-sms-for-aggregators": ["src/pages/AggregatorsPage.jsx", "src/data/aggregatorFaqs.json"],
   "/sms-interconnection": ["src/pages/InterconnectPage.jsx", "src/data/supplierFaqs.json"],
+  "/smpp-provider": ["src/pages/SmppProviderPage.jsx", "src/data/smppFaqs.json"],
+  "/a2p-sms": ["src/pages/A2pSmsPage.jsx", "src/data/a2pFaqs.json"],
   "/glossary": ["src/pages/GlossaryPage.jsx", "src/components/TelecomDictionary.jsx", "src/data/glossary.json"],
   "/insights": ["src/pages/BlogPage.jsx", "src/data/posts.json"],
   "/terms": ["src/pages/TermsPage.jsx"],

@@ -5,12 +5,12 @@
     "iso": "US",
     "dialCode": "+1",
     "title": "Wholesale Bulk SMS Provider & SMPP Gateway in USA",
-    "subtitle": "Direct 10DLC, Toll-Free, and Short Code SS7 SMS termination across AT&T, Verizon, and T-Mobile networks with sub-second delivery SLAs.",
+    "subtitle": "A2P SMS termination to AT&T, Verizon and T-Mobile over registered 10DLC, toll-free and short code routes. Test the routes on your own US handsets before you commit volume.",
     "regulatoryBody": "FCC & CTIA / The Campaign Registry (TCR)",
     "senderIdType": "10DLC Standard, Verified Toll-Free, or Dedicated Short Code (Alphanumeric prohibited)",
-    "avgLatency": "1.1 seconds",
-    "dlrRate": "99.94%",
-    "supportedProtocols": "SMPP v3.4 / v5.0 (TLS 1.3), REST JSON API, HTTP Webhook",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
+    "supportedProtocols": "SMPP v3.4 / v5.0 over TLS, REST JSON API, HTTP Webhook",
     "defaultEncoding": "GSM 7-bit (160 chars) & UCS-2 Unicode (70 chars)",
     "complianceNotes": "Strict CTIA guidelines require opt-in verification and opt-out processing (STOP keywords). A2P 10DLC registration via The Campaign Registry (TCR) is mandatory to bypass carrier spam firewalls and avoid per-message penalty surcharges.",
     "networks": [
@@ -19,36 +19,36 @@
         "mcc": "310",
         "mnc": "410",
         "marketShare": "44%",
-        "routeType": "Direct Tier-1 10DLC Interconnect",
-        "tps": "10,000 TPS",
-        "latency": "1.0s"
+        "routeType": "10DLC A2P",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Verizon Wireless",
         "mcc": "310",
         "mnc": "012",
         "marketShare": "36%",
-        "routeType": "Direct Tier-1 Carrier Peering",
-        "tps": "8,000 TPS",
-        "latency": "1.1s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "T-Mobile USA",
         "mcc": "310",
         "mnc": "260",
         "marketShare": "19%",
-        "routeType": "Direct Tier-1 SMPP Interconnect",
-        "tps": "8,000 TPS",
-        "latency": "1.2s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "US Cellular",
         "mcc": "311",
         "mnc": "580",
         "marketShare": "1%",
-        "routeType": "Regional Direct Route",
-        "tps": "2,500 TPS",
-        "latency": "1.4s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       }
     ],
     "faqs": [
@@ -121,12 +121,12 @@
     "iso": "GB",
     "dialCode": "+44",
     "title": "Wholesale Bulk SMS Provider & SMPP Gateway in the UK",
-    "subtitle": "Direct zero-hop SS7 termination across EE, Vodafone, O2, and Three UK with dynamic alphanumeric sender ID support and full GDPR compliance.",
+    "subtitle": "A2P and OTP SMS termination to EE, Vodafone, O2 and Three UK, with alphanumeric sender ID support. Test the routes on your own UK handsets before you commit volume.",
     "regulatoryBody": "Ofcom & Mobile Ecosystem Forum (MEF)",
     "senderIdType": "Dynamic Alphanumeric (up to 11 chars) & UK Virtual Mobile Numbers (Long Codes)",
-    "avgLatency": "1.2 seconds",
-    "dlrRate": "99.91%",
-    "supportedProtocols": "SMPP v3.4 / v5.0 (TLS 1.3), REST API, HTTP Callback",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
+    "supportedProtocols": "SMPP v3.4 / v5.0 over TLS, REST API, HTTP Callback",
     "defaultEncoding": "GSM 7-bit & UCS-2 Unicode",
     "complianceNotes": "Governed by Ofcom regulations and UK GDPR / Data Protection Act 2018. Sender IDs must accurately reflect the sending brand. Marketing messages require explicit prior consent and must include an opt-out mechanism (e.g., 'Reply STOP').",
     "networks": [
@@ -135,36 +135,36 @@
         "mcc": "234",
         "mnc": "30",
         "marketShare": "31%",
-        "routeType": "Direct SS7 MNO Interconnect",
-        "tps": "6,000 TPS",
-        "latency": "1.1s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "O2 UK (Virgin Media O2)",
         "mcc": "234",
         "mnc": "10",
         "marketShare": "28%",
-        "routeType": "Direct SS7 Signaling Interconnect",
-        "tps": "5,500 TPS",
-        "latency": "1.2s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Vodafone UK",
         "mcc": "234",
         "mnc": "15",
         "marketShare": "23%",
-        "routeType": "Direct MNO Interconnect",
-        "tps": "5,000 TPS",
-        "latency": "1.2s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Three UK (Hutchison 3G)",
         "mcc": "234",
         "mnc": "20",
         "marketShare": "18%",
-        "routeType": "Direct Carrier Link",
-        "tps": "4,000 TPS",
-        "latency": "1.3s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       }
     ],
     "faqs": [
@@ -228,11 +228,11 @@
     "iso": "AE",
     "dialCode": "+971",
     "title": "Wholesale Bulk SMS Provider & SMPP Gateway in UAE",
-    "subtitle": "TDRA-compliant Tier-1 direct signaling links with e& (Etisalat) and du. High-speed 2FA OTP delivery with Arabic Unicode and English SMS routes.",
+    "subtitle": "A2P and OTP SMS termination to e& (Etisalat) and du for TDRA-registered sender IDs, in Arabic (UCS-2) and English. Test the routes on your own UAE handsets before you commit volume.",
     "regulatoryBody": "TDRA (Telecommunications and Digital Government Regulatory Authority)",
     "senderIdType": "Pre-registered Alphanumeric Sender ID (Mandatory TDRA Whitelisting)",
-    "avgLatency": "1.3 seconds",
-    "dlrRate": "99.88%",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
     "supportedProtocols": "SMPP v3.4 / v5.0 over TLS, REST JSON API",
     "defaultEncoding": "GSM 7-bit (English) & UCS-2 Unicode (Arabic up to 70 chars)",
     "complianceNotes": "All commercial and transactional SMS messages must be sent through pre-registered Sender IDs approved by TDRA. Commercial marketing messages can only be delivered between 7:00 AM and 9:00 PM local UAE time (GST) and must provide an opt-out mechanism.",
@@ -242,18 +242,18 @@
         "mcc": "424",
         "mnc": "02",
         "marketShare": "58%",
-        "routeType": "Direct Tier-1 SS7 MNO Interconnect",
-        "tps": "5,000 TPS",
-        "latency": "1.2s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "du (Emirates Integrated Telecom)",
         "mcc": "424",
         "mnc": "03",
         "marketShare": "42%",
-        "routeType": "Direct Tier-1 Carrier Route",
-        "tps": "4,500 TPS",
-        "latency": "1.3s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       }
     ],
     "faqs": [
@@ -317,11 +317,11 @@
     "iso": "IN",
     "dialCode": "+91",
     "title": "Wholesale Bulk SMS Provider & DLT Compliant Gateway in India",
-    "subtitle": "TRAI DLT compliant Tier-1 interconnects across Jio, Airtel, Vodafone Idea (Vi), and BSNL. High-TPS transactional 2FA OTP and promotional routes.",
+    "subtitle": "DLT-compliant A2P SMS termination to Jio, Airtel, Vodafone Idea (Vi) and BSNL for OTP, service and promotional traffic. Test the routes on your own Indian handsets before you commit volume.",
     "regulatoryBody": "TRAI (Telecom Regulatory Authority of India) - TCCCPR 2018",
     "senderIdType": "Registered 6-Character Alphanumeric Header (PE ID + Header ID + Content Template ID)",
-    "avgLatency": "1.5 seconds",
-    "dlrRate": "99.85%",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
     "supportedProtocols": "SMPP v3.4 over TLS, REST API, DLR Webhooks",
     "defaultEncoding": "GSM 7-bit & Unicode (Hindi, Tamil, Telugu, etc.)",
     "complianceNotes": "Under TRAI TCCCPR regulations, all enterprise SMS traffic terminating in India requires Principal Entity (PE) registration, registered Alphanumeric Sender IDs (Headers), and pre-approved Content Templates linked to a registered Telemarketer ID.",
@@ -331,36 +331,36 @@
         "mcc": "405",
         "mnc": "840",
         "marketShare": "41%",
-        "routeType": "Direct Tier-1 DLT Interconnect",
-        "tps": "10,000 TPS",
-        "latency": "1.3s"
+        "routeType": "DLT-registered A2P",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Bharti Airtel",
         "mcc": "404",
         "mnc": "45",
         "marketShare": "33%",
-        "routeType": "Direct Tier-1 MNO Interconnect",
-        "tps": "10,000 TPS",
-        "latency": "1.4s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Vodafone Idea (Vi)",
         "mcc": "404",
         "mnc": "20",
         "marketShare": "19%",
-        "routeType": "Direct DLT Route",
-        "tps": "6,000 TPS",
-        "latency": "1.6s"
+        "routeType": "DLT-registered A2P",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "BSNL / MTNL",
         "mcc": "404",
         "mnc": "51",
         "marketShare": "7%",
-        "routeType": "Direct Government Route",
-        "tps": "3,000 TPS",
-        "latency": "2.0s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       }
     ],
     "faqs": [
@@ -425,11 +425,11 @@
     "iso": "MY",
     "dialCode": "+60",
     "title": "Wholesale Bulk SMS Provider & SMPP Gateway in Malaysia",
-    "subtitle": "Direct carrier interconnects across CelcomDigi, Maxis, and U Mobile. High deliverability for 2FA OTP codes and enterprise broadcasts.",
+    "subtitle": "A2P and OTP SMS termination to CelcomDigi, Maxis and U Mobile. Test the routes on your own Malaysian handsets before you commit volume.",
     "regulatoryBody": "MCMC (Malaysian Communications and Multimedia Commission)",
     "senderIdType": "Pre-registered Alphanumeric Header (RM0.00 format for commercial broadcasts)",
-    "avgLatency": "1.4 seconds",
-    "dlrRate": "99.89%",
+    "avgLatency": "Measured on your own test traffic",
+    "dlrRate": "Verified per network in your handset test",
     "supportedProtocols": "SMPP v3.4 over TLS, REST JSON API",
     "defaultEncoding": "GSM 7-bit & UCS-2 Unicode (Bahasa Melayu & Chinese)",
     "complianceNotes": "Regulated by MCMC. Under local telecom anti-scam regulations, URL links and phone numbers within SMS bodies require verified sender registration to prevent gray-route phishing.",
@@ -439,27 +439,27 @@
         "mcc": "502",
         "mnc": "19",
         "marketShare": "45%",
-        "routeType": "Direct Tier-1 MNO Interconnect",
-        "tps": "6,000 TPS",
-        "latency": "1.3s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "Maxis",
         "mcc": "502",
         "mnc": "12",
         "marketShare": "35%",
-        "routeType": "Direct SS7 Carrier Link",
-        "tps": "5,000 TPS",
-        "latency": "1.4s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       },
       {
         "name": "U Mobile",
         "mcc": "502",
         "mnc": "18",
         "marketShare": "20%",
-        "routeType": "Direct Operator Link",
-        "tps": "3,500 TPS",
-        "latency": "1.5s"
+        "routeType": "A2P termination",
+        "tps": "Agreed per bind",
+        "latency": "Shown in your test"
       }
     ],
     "faqs": [

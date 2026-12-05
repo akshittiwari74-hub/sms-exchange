@@ -17,22 +17,22 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     iso: rawKey.toUpperCase(),
     dialCode: "",
     title: `Global Wholesale Bulk SMS & SMPP Gateway Provider in ${rawKey.toUpperCase()}`,
-    subtitle: `Carrier-grade zero-hop SS7 direct interconnects, SMPP v3.4 binds, and high-throughput OTP delivery for ${rawKey.toUpperCase()}.`,
+    subtitle: `A2P and OTP SMS termination over SMPP v3.4 binds or REST API for ${rawKey.toUpperCase()}.`,
     regulatoryBody: "National Telecommunications Regulatory Authority",
     senderIdType: "Alphanumeric / Short Code compliant with local telecom regulations",
-    avgLatency: "1.5 seconds",
-    dlrRate: "99.9%",
-    supportedProtocols: "SMPP v3.4 / v5.0 (TLS 1.3), REST JSON API",
+    avgLatency: "Measured on your own test traffic",
+    dlrRate: "Verified per network in your handset test",
+    supportedProtocols: "SMPP v3.4 / v5.0 over TLS, REST JSON API",
     defaultEncoding: "GSM 7-bit & UCS-2 Unicode",
     complianceNotes: "Full compliance with national telecommunications anti-spam legislation and consumer protection frameworks.",
     networks: [
-      { name: "Tier-1 Direct Carrier Interconnect", mcc: "---", mnc: "--", marketShare: "Primary", routeType: "Direct SS7 MNO Link", tps: "5,000 TPS", latency: "1.4s" },
-      { name: "Secondary Redundant Route", mcc: "---", mnc: "--", marketShare: "Secondary", routeType: "Wholesale Carrier Peering", tps: "4,000 TPS", latency: "1.6s" }
+      { name: "Primary route", mcc: "---", mnc: "--", marketShare: "Primary", routeType: "A2P termination", tps: "Agreed per bind", latency: "Shown in your test" },
+      { name: "Secondary route", mcc: "---", mnc: "--", marketShare: "Secondary", routeType: "A2P termination", tps: "Agreed per bind", latency: "Shown in your test" }
     ],
     faqs: [
       {
         q: `How quickly can I provision an SMPP bind for ${rawKey.toUpperCase()}?`,
-        a: "Standard SMPP v3.4/v5.0 transceiver binds with IP whitelisting are provisioned within 5 to 15 minutes by our 24/7 Global NOC team."
+        a: "Standard SMPP v3.4/v5.0 transceiver binds with IP whitelisting are set up by our NOC team once KYC is complete, usually the same working day."
       }
     ]
   };
