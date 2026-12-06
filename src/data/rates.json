@@ -483,8 +483,8 @@
       "flag": "🇳🇬",
       "code": "NG",
       "region": "Africa",
-      "type": "Registered sender ID",
-      "rateEUR": 0.018,
+      "type": "OTP",
+      "rateEUR": 0.2,
       "status": "Available",
       "featured": false
     },
