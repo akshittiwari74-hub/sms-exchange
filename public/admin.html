@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Rate Card Admin</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <style>
+    :root {
+      --bg: #0b0d12; --panel: #141821; --panel2: #1b2030; --line: #2a3142; --text: #e9edf5; --muted: #9aa4b8;
+      --accent: #5fd4e0; --accent-ink: #062a2e; --danger: #ff6b6b; --ok: #4ade80; --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 120px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+    input, select, textarea { width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; font: inherit; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
+    textarea { resize: vertical; min-height: 70px; }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; font-weight: 600; letter-spacing: .02em; }
+    button { font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); padding: 9px 14px; }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+    button.danger { color: var(--danger); }
+    button:disabled { opacity: .5; cursor: default; }
+    .box { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    .login { max-width: 380px; margin: 12vh auto 0; }
+    .login button { width: 100%; margin-top: 12px; }
+    .msg { margin-top: 12px; font-size: 14px; }
+    .msg.err { color: var(--danger); } .msg.ok { color: var(--ok); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 16px; }
+    .toolbar .grow { flex: 1 1 220px; }
+    .toolbar .small { flex: 0 0 140px; }
+    .count { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+    .cards { display: grid; gap: 12px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+    .card.featured { border-color: #2f6f78; }
+    .card.changed { box-shadow: inset 3px 0 0 var(--warn); }
+    .card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+    .card-head strong { font-size: 16px; }
+    .pill { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: #123b40; color: var(--accent); font-weight: 700; }
+    .card-head .spacer { flex: 1; }
+    .card-head button { padding: 5px 10px; font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .grid .wide { grid-column: span 2; }
+    .check { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text); margin: 12px 0 0; font-weight: 500; }
+    .check input { width: 18px; height: 18px; }
+    .feat-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); }
+    .feat-fields .full { grid-column: 1 / -1; }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .savebar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(11, 13, 18, .96); border-top: 1px solid var(--line); padding: 12px 16px; }
+    .savebar .inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    .savebar .status { flex: 1 1 260px; font-size: 14px; color: var(--muted); }
+    .hidden { display: none !important; }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feat-fields { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Login -->
+    <section id="login" class="box login">
+      <h1>Rate card admin</h1>
+      <p class="sub">Sign in to edit the SMS rates shown on the website.</p>
+      <form id="login-form">
+        <label for="pw">Password</label>
+        <input id="pw" type="password" autocomplete="current-password" required />
+        <button class="primary" type="submit">Sign in</button>
+        <div id="login-msg" class="msg"></div>
+      </form>
+    </section>
+
+    <!-- Editor -->
+    <section id="editor" class="hidden">
+      <h1>Rate card</h1>
+      <p class="sub">Edit, add or remove routes, then press <strong>Save &amp; publish</strong>. The website updates about 1–2 minutes after saving. Routes with “Show as top card” appear as the big cards at the top of the Rates page.</p>
+
+      <div class="toolbar">
+        <div class="grow">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Country or code…" />
+        </div>
+        <div class="small">
+          <label for="usd">USD / USDT per €1</label>
+          <input id="usd" type="number" step="0.0001" min="0.5" max="2" />
+        </div>
+        <button id="add" type="button" class="primary">+ Add route</button>
+        <button id="logout" type="button">Sign out</button>
+      </div>
+      <p class="count" id="count"></p>
+      <div class="cards" id="cards"></div>
+    </section>
+  </div>
+
+  <div class="savebar hidden" id="savebar">
+    <div class="inner">
+      <div class="status" id="status">No unsaved changes.</div>
+      <button id="discard" type="button">Discard changes</button>
+      <button id="save" type="button" class="primary">Save &amp; publish</button>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    const API = "/api/admin-rates";
+    const REGIONS = ["Europe", "Americas", "APAC", "Middle East", "Africa", "All"];
+    const $ = (id) => document.getElementById(id);
+    let password = "";
+    let sha = "";
+    let original = null; // last saved data (JSON string)
+    let data = null;     // working copy
+    let uid = 0;
+    const flagFor = (code) => {
+      const c = String(code || "").trim().toUpperCase();
+      if (c === "GLOBAL") return "🌐";
+      return /^[A-Z]{2}$/.test(c) ? String.fromCodePoint(...[...c].map((x) => 0x1f1e6 + x.charCodeAt(0) - 65)) : "";
+    };
+
+    const store = {
+      get() { try { return sessionStorage.getItem("rates-admin") || ""; } catch { return ""; } },
+      set(v) { try { v ? sessionStorage.setItem("rates-admin", v) : sessionStorage.removeItem("rates-admin"); } catch { /* ignore */ } },
+    };
+
+    async function call(method, body) {
+      const res = await fetch(API, {
+        method,
+        headers: { Authorization: "Bearer " + password, ...(body ? { "Content-Type": "application/json" } : {}) },
+        body: body ? JSON.stringify(body) : undefined,
+      });
+      let json = {};
+      try { json = await res.json(); } catch { /* empty */ }
+      if (!res.ok || !json.ok) throw Object.assign(new Error(json.error || "Request failed (" + res.status + ")"), { status: res.status });
+      return json;
+    }
+
+    function load(json) {
+      sha = json.sha;
+      data = json.data;
+      data.routes.forEach((r) => { r._id = ++uid; });
+      original = snapshot();
+      $("usd").value = data.usdPerEur;
+      render();
+      updateStatus();
+    }
+
+    function snapshot() {
+      return JSON.stringify({ usdPerEur: Number(data.usdPerEur), routes: data.routes.map(({ _id, ...r }) => r) });
+    }
+
+    async function signIn(pw, quiet) {
+      password = pw;
+      const msg = $("login-msg");
+      msg.className = "msg"; msg.textContent = quiet ? "" : "Signing in…";
+      try {
+        const json = await call("GET");
+        store.set(pw);
+        $("login").classList.add("hidden");
+        $("editor").classList.remove("hidden");
+        $("savebar").classList.remove("hidden");
+        load(json);
+      } catch (e) {
+        store.set("");
+        msg.className = "msg err"; msg.textContent = quiet ? "" : e.message;
+      }
+    }
+
+    // ---------- rendering ----------
+    function field(labelText, input, cls) {
+      const wrap = document.createElement("div");
+      if (cls) wrap.className = cls;
+      const l = document.createElement("label");
+      l.textContent = labelText;
+      const idv = "f" + (++uid);
+      input.id = idv; l.htmlFor = idv;
+      wrap.append(l, input);
+      return wrap;
+    }
+    function textInput(route, key, opts = {}) {
+      const i = document.createElement("input");
+      i.type = opts.type || "text";
+      if (opts.step) i.step = opts.step;
+      if (opts.placeholder) i.placeholder = opts.placeholder;
+      if (opts.maxLength) i.maxLength = opts.maxLength;
+      i.value = route[key] ?? "";
+      i.addEventListener("input", () => {
+        route[key] = opts.type === "number" ? i.value : i.value;
+        if (opts.onChange) opts.onChange();
+        updateStatus();
+      });
+      return i;
+    }
+
+    function card(route, index) {
+      const c = document.createElement("div");
+      c.className = "card" + (route.featured ? " featured" : "");
+
+      const head = document.createElement("div");
+      head.className = "card-head";
+      const title = document.createElement("strong");
+      const setTitle = () => { title.textContent = `${flagFor(route.code)} ${route.country || "New route"} · ${route.code || "??"}`; };
+      setTitle();
+      head.append(title);
+      if (route.featured) { const p = document.createElement("span"); p.className = "pill"; p.textContent = "TOP CARD"; head.append(p); }
+      const spacer = document.createElement("span"); spacer.className = "spacer"; head.append(spacer);
+      const up = document.createElement("button"); up.type = "button"; up.textContent = "↑"; up.title = "Move up"; up.disabled = index === 0;
+      up.onclick = () => move(index, -1);
+      const down = document.createElement("button"); down.type = "button"; down.textContent = "↓"; down.title = "Move down"; down.disabled = index === data.routes.length - 1;
+      down.onclick = () => move(index, 1);
+      const del = document.createElement("button"); del.type = "button"; del.className = "danger"; del.textContent = "Delete";
+      del.onclick = () => {
+        if (!confirm(`Delete ${route.country || "this route"}?`)) return;
+        data.routes.splice(index, 1); render(); updateStatus();
+      };
+      head.append(up, down, del);
+
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      grid.append(
+        field("Country", textInput(route, "country", { maxLength: 60, onChange: setTitle }), "wide"),
+        field("Country code (e.g. GB)", textInput(route, "code", { maxLength: 6, placeholder: "GB, or GLOBAL", onChange: setTitle }), "wide"),
+      );
+      const region = document.createElement("select");
+      REGIONS.forEach((r) => { const o = document.createElement("option"); o.value = r; o.textContent = r; region.append(o); });
+      region.value = route.region || "Europe";
+      region.onchange = () => { route.region = region.value; updateStatus(); };
+      const rate = textInput(route, "rateEUR", { type: "number", step: "0.0001" });
+      const per1k = document.createElement("div"); per1k.className = "hint";
+      const setPer1k = () => { const v = Number(rate.value); per1k.textContent = v > 0 ? `= €${(v * 1000).toFixed(2)} per 1,000 SMS` : ""; };
+      rate.addEventListener("input", setPer1k); setPer1k();
+      const rateWrap = field("Rate (€ per SMS)", rate); rateWrap.append(per1k);
+      grid.append(
+        field("Region", region),
+        rateWrap,
+        field("Traffic type", textInput(route, "type", { maxLength: 40, placeholder: "A2P & OTP" })),
+        field("Status", textInput(route, "status", { maxLength: 30, placeholder: "Available" })),
+      );
+
+      const chk = document.createElement("label"); chk.className = "check";
+      const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = !!route.featured;
+      cb.onchange = () => { route.featured = cb.checked; render(); updateStatus(); };
+      chk.append(cb, document.createTextNode("Show as top card on the Rates page"));
+
+      c.append(head, grid, chk);
+
+      if (route.featured) {
+        const f = document.createElement("div"); f.className = "feat-fields";
+        const feats = document.createElement("textarea");
+        feats.value = (route.features || []).join("\n");
+        feats.placeholder = "One per line, up to 6";
+        feats.oninput = () => { route.features = feats.value.split("\n").map((s) => s.trim()).filter(Boolean); updateStatus(); };
+        f.append(
+          field("Networks", textInput(route, "network", { maxLength: 120, placeholder: "Vodafone / EE / O2 / Three" })),
+          field("Badge (optional)", textInput(route, "badge", { maxLength: 40, placeholder: "High Demand 🔥" })),
+          field("Card bullet points", feats, "full"),
+        );
+        c.append(f);
+      }
+      return c;
+    }
+
+    function render() {
+      const q = $("search").value.trim().toLowerCase();
+      const box = $("cards");
+      box.replaceChildren();
+      let shown = 0;
+      data.routes.forEach((r, i) => {
+        if (q && !`${r.country} ${r.code}`.toLowerCase().includes(q)) return;
+        box.append(card(r, i)); shown++;
+      });
+      const featured = data.routes.filter((r) => r.featured).length;
+      $("count").textContent = `${data.routes.length} routes · ${featured} shown as top cards` + (q ? ` · ${shown} match your search` : "");
+    }
+
+    function move(i, dir) {
+      const j = i + dir;
+      if (j < 0 || j >= data.routes.length) return;
+      [data.routes[i], data.routes[j]] = [data.routes[j], data.routes[i]];
+      render(); updateStatus();
+    }
+
+    function dirty() { return data && snapshot() !== original; }
+    function updateStatus(text, cls) {
+      const s = $("status");
+      if (text) { s.textContent = text; s.style.color = cls === "err" ? "var(--danger)" : cls === "ok" ? "var(--ok)" : ""; return; }
+      s.style.color = "";
+      s.textContent = dirty() ? "You have unsaved changes." : "No unsaved changes.";
+      $("save").disabled = !dirty();
+      $("discard").disabled = !dirty();
+    }
+
+    // ---------- events ----------
+    $("login-form").addEventListener("submit", (e) => { e.preventDefault(); signIn($("pw").value); });
+    $("search").addEventListener("input", render);
+    $("usd").addEventListener("input", () => { data.usdPerEur = $("usd").value; updateStatus(); });
+    $("add").addEventListener("click", () => {
+      data.routes.unshift({ _id: ++uid, country: "", flag: "", code: "", region: "Europe", type: "A2P & OTP", rateEUR: "", status: "Available", featured: false });
+      $("search").value = "";
+      render(); updateStatus();
+      window.scrollTo({ top: $("cards").offsetTop - 20, behavior: "smooth" });
+      $("cards").querySelector("input")?.focus();
+    });
+    $("discard").addEventListener("click", () => {
+      if (!confirm("Discard all unsaved changes?")) return;
+      const parsed = JSON.parse(original);
+      data.usdPerEur = parsed.usdPerEur;
+      data.routes = parsed.routes.map((r) => ({ ...r, _id: ++uid }));
+      $("usd").value = data.usdPerEur;
+      render(); updateStatus();
+    });
+    $("logout").addEventListener("click", () => {
+      if (dirty() && !confirm("You have unsaved changes. Sign out anyway?")) return;
+      store.set(""); location.reload();
+    });
+    $("save").addEventListener("click", async () => {
+      const btn = $("save");
+      btn.disabled = true;
+      updateStatus("Saving…");
+      try {
+        const payload = { usdPerEur: Number(data.usdPerEur), routes: data.routes.map(({ _id, ...r }) => ({ ...r, rateEUR: Number(r.rateEUR) })) };
+        const json = await call("POST", { data: payload, sha });
+        load(json);
+        updateStatus("Saved ✓  The website will show the new rates in about 1–2 minutes.", "ok");
+      } catch (e) {
+        if (e.status === 401) { store.set(""); alert("Your session expired. Please sign in again."); location.reload(); return; }
+        updateStatus(e.message, "err");
+        btn.disabled = false;
+      }
+    });
+    window.addEventListener("beforeunload", (e) => { if (dirty()) { e.preventDefault(); e.returnValue = ""; } });
+
+    const saved = store.get();
+    if (saved) signIn(saved, true);
+  })();
+  </script>
+</body>
+</html>

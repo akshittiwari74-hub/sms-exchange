@@ -2,10 +2,13 @@ import { useState } from "react";
 import Button from "./Button";
 import "../styles/components/RouteInspector.css";
 import EmojiIcon from "./EmojiIcon";
+import ratesData from "../data/rates.json";
+
+const DEFAULT_RATE = (ratesData.routes.find((r) => r.featured) || ratesData.routes[0] || { rateEUR: 0.029 }).rateEUR;
 
 export const RouteInspector = () => {
   const [quantity, setQuantity] = useState(100000);
-  const [rate, setRate] = useState(0.029);
+  const [rate, setRate] = useState(DEFAULT_RATE);
   const [currency, setCurrency] = useState("EUR"); // "EUR" | "USDT" | "USD"
 
   const totalCost = quantity * rate;
@@ -33,15 +36,9 @@ export const RouteInspector = () => {
     return `${sym}${r.toFixed(4)}`;
   };
 
-  const presetRates = [
-    { label: `Mexico (${formatRate(0.0025)})`, value: 0.0025 },
-    { label: `Brazil (${formatRate(0.0085)})`, value: 0.0085 },
-    { label: `Austria (${formatRate(0.022)})`, value: 0.022 },
-    { label: `Spain (${formatRate(0.029)})`, value: 0.029 },
-    { label: `Italy (${formatRate(0.033)})`, value: 0.033 },
-    { label: `Denmark (${formatRate(0.042)})`, value: 0.042 },
-    { label: `China (${formatRate(0.092)})`, value: 0.092 },
-  ];
+  const presetRates = [...ratesData.routes.filter((r) => r.featured)]
+    .sort((x, y) => x.rateEUR - y.rateEUR)
+    .map((r) => ({ label: `${r.country} (${formatRate(r.rateEUR)})`, value: r.rateEUR }));
 
   return (
     <section id="route-inspector" className="route-inspector-section">

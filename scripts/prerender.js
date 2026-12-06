@@ -140,6 +140,23 @@ if (smppRoute) smppRoute.schema = landingSchema(smppRoute, {
   audience: "SMS aggregators, CPaaS platforms, enterprises and operators", faqs: smppFaqs,
 });
 for (const t of routes.filter((r) => r.path.startsWith("/tools/"))) t.schema = toolSchema(t);
+// /rates offers come from the same file as the rate table (edited at /admin).
+{
+  const rates = JSON.parse(fs.readFileSync(path.join(repoRoot, "src/data/rates.json"), "utf-8"));
+  const ratesRoute = routes.find((r) => r.path === "/rates");
+  const catalog = ratesRoute?.schema?.["@graph"]?.find((n) => n["@type"] === "OfferCatalog");
+  if (catalog) {
+    catalog.name = "Wholesale SMS rates by country";
+    catalog.itemListElement = rates.routes
+      .filter((r) => r.code !== "GLOBAL")
+      .map((r) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: `${r.country} A2P SMS termination (${r.type})` },
+        price: String(r.rateEUR),
+        priceCurrency: "EUR",
+      }));
+  }
+}
 const a2pRoute = routes.find((r) => r.path === "/a2p-sms");
 if (a2pRoute) a2pRoute.schema = landingSchema(a2pRoute, {
   crumb: "A2P SMS", name: "A2P SMS for enterprises", serviceType: "A2P SMS messaging",
@@ -453,7 +470,7 @@ if (missing.length) {
 const pageSources = {
   "/": ["src/pages/HomePage.jsx", "src/components/HomeKnowledge.jsx", "src/components/Hero.jsx", "src/data/posts.json"],
   "/otp-sms": ["src/pages/OtpSmsPage.jsx", "src/data/otpFaqs.json"],
-  "/rates": ["src/pages/RatesPage.jsx", "src/components/RouteRatesTable.jsx", "src/components/TopRoutesSpotlight.jsx"],
+  "/rates": ["src/pages/RatesPage.jsx", "src/components/RouteRatesTable.jsx", "src/components/TopRoutesSpotlight.jsx", "src/data/rates.json"],
   "/coverage": ["src/pages/CoveragePage.jsx", "src/components/Coverage.jsx"],
   "/services": ["src/pages/ServicesPage.jsx"],
   "/whatsapp-business": ["src/pages/WhatsAppPage.jsx"],

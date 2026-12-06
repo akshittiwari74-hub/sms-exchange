@@ -1,87 +1,10 @@
 import "../styles/components/TopRoutesSpotlight.css";
+import ratesData from "../data/rates.json";
 
-export const TOP_WHOLESALE_ROUTES = [
-  {
-    country: "Spain",
-    flag: "🇪🇸",
-    code: "ES",
-    rateEUR: 0.029,
-    per1kEUR: "€29.00",
-    network: "Movistar / Vodafone / Orange",
-    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
-    badge: "High Demand 🔥",
-  },
-  {
-    country: "Italy",
-    flag: "🇮🇹",
-    code: "IT",
-    rateEUR: 0.033,
-    per1kEUR: "€33.00",
-    network: "TIM / Vodafone / WindTre / Iliad",
-    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
-    badge: "Europe",
-  },
-  {
-    country: "Austria",
-    flag: "🇦🇹",
-    code: "AT",
-    rateEUR: 0.022,
-    per1kEUR: "€22.00",
-    network: "A1 Telekom / Magenta / Drei",
-    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
-    badge: "Europe",
-  },
-  {
-    country: "China",
-    flag: "🇨🇳",
-    code: "CN",
-    rateEUR: 0.092,
-    per1kEUR: "€92.00",
-    network: "China Mobile / Unicom / Telecom",
-    features: ["Signature & template registration required", "OTP & notification traffic", "Delivery report per message"],
-    badge: "Asia",
-  },
-  {
-    country: "Denmark",
-    flag: "🇩🇰",
-    code: "DK",
-    rateEUR: 0.042,
-    per1kEUR: "€42.00",
-    network: "TDC Net / Telenor / Telia / 3",
-    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
-    badge: "Nordics",
-  },
-  {
-    country: "Mexico",
-    flag: "🇲🇽",
-    code: "MX",
-    rateEUR: 0.0025,
-    per1kEUR: "€2.50",
-    network: "Telcel / Movistar / AT&T Mexico",
-    features: ["Low wholesale rate", "Marketing & OTP traffic", "High volumes welcome"],
-    badge: "Best Wholesale Rate ⚡",
-  },
-  {
-    country: "Slovakia",
-    flag: "🇸🇰",
-    code: "SK",
-    rateEUR: 0.025,
-    per1kEUR: "€25.00",
-    network: "Orange / Slovak Telekom / O2",
-    features: ["OTP & transactional traffic", "Delivery report per message", "Alphanumeric sender ID"],
-    badge: "Europe",
-  },
-  {
-    country: "Brazil",
-    flag: "🇧🇷",
-    code: "BR",
-    rateEUR: 0.0085,
-    per1kEUR: "€8.50",
-    network: "Vivo / Claro / TIM Brasil",
-    features: ["Short code & long code", "Marketing & OTP traffic", "High volumes welcome"],
-    badge: "LATAM Top Volume 🔥",
-  },
-];
+// Featured routes from src/data/rates.json (edited in the admin panel at /admin).
+export const TOP_WHOLESALE_ROUTES = ratesData.routes
+  .filter((r) => r.featured)
+  .map((r) => ({ ...r, features: r.features || [], per1kEUR: `€${(r.rateEUR * 1000).toFixed(2)}` }));
 
 export const TopRoutesSpotlight = () => {
   return (
@@ -135,7 +58,7 @@ export const TopRoutesSpotlight = () => {
                     <span className="country-code-pill">{route.code} Corridor</span>
                   </div>
                 </div>
-                <span className="route-badge-pill">{route.badge}</span>
+                {route.badge && <span className="route-badge-pill">{route.badge}</span>}
               </div>
 
               {/* Rate Box */}
@@ -155,12 +78,14 @@ export const TopRoutesSpotlight = () => {
               </div>
 
               {/* Route Specs */}
-              <div className="top-route-specs">
-                <div className="spec-row">
-                  <span className="spec-label">Networks:</span>
-                  <span className="spec-val">{route.network}</span>
+              {route.network && (
+                <div className="top-route-specs">
+                  <div className="spec-row">
+                    <span className="spec-label">Networks:</span>
+                    <span className="spec-val">{route.network}</span>
+                  </div>
                 </div>
-              </div>
+              )}
 
               {/* Features List */}
               <ul className="top-route-features">

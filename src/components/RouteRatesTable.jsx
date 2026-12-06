@@ -1,68 +1,17 @@
 import { useState, useMemo } from "react";
 import "../styles/components/RouteRatesTable.css";
 import EmojiIcon from "./EmojiIcon";
+import ratesData from "../data/rates.json";
 
-const routesList = [
-  // Top Featured Wholesale Corridors (Negotiable on Volume)
-  { country: "Spain 🇪🇸", code: "ES", region: "Europe", type: "A2P & OTP", rateEUR: 0.029, status: "Available", topRoute: true },
-  { country: "Italy 🇮🇹", code: "IT", region: "Europe", type: "A2P & OTP", rateEUR: 0.033, status: "Available", topRoute: true },
-  { country: "Austria 🇦🇹", code: "AT", region: "Europe", type: "A2P & OTP", rateEUR: 0.022, status: "Available", topRoute: true },
-  { country: "China 🇨🇳", code: "CN", region: "APAC", type: "A2P & OTP", rateEUR: 0.092, status: "Available", topRoute: true },
-  { country: "Denmark 🇩🇰", code: "DK", region: "Europe", type: "A2P & OTP", rateEUR: 0.042, status: "Available", topRoute: true },
-  { country: "Mexico 🇲🇽", code: "MX", region: "Americas", type: "A2P & OTP", rateEUR: 0.0025, status: "Available", topRoute: true },
-  { country: "Slovakia 🇸🇰", code: "SK", region: "Europe", type: "A2P & OTP", rateEUR: 0.025, status: "Available", topRoute: true },
-  { country: "Brazil 🇧🇷", code: "BR", region: "Americas", type: "A2P & OTP", rateEUR: 0.0085, status: "Available", topRoute: true },
-
-  // Additional Europe Corridors
-  { country: "United Kingdom 🇬🇧", code: "GB", region: "Europe", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
-  { country: "Germany 🇩🇪", code: "DE", region: "Europe", type: "A2P & OTP", rateEUR: 0.058, status: "Available" },
-  { country: "France 🇫🇷", code: "FR", region: "Europe", type: "A2P & OTP", rateEUR: 0.045, status: "Available" },
-  { country: "Netherlands 🇳🇱", code: "NL", region: "Europe", type: "A2P & OTP", rateEUR: 0.048, status: "Available" },
-  { country: "Switzerland 🇨🇭", code: "CH", region: "Europe", type: "A2P & OTP", rateEUR: 0.062, status: "Available" },
-  { country: "Sweden 🇸🇪", code: "SE", region: "Europe", type: "A2P & OTP", rateEUR: 0.044, status: "Available" },
-  { country: "Poland 🇵🇱", code: "PL", region: "Europe", type: "A2P & OTP", rateEUR: 0.028, status: "Available" },
-  { country: "Portugal 🇵🇹", code: "PT", region: "Europe", type: "A2P & OTP", rateEUR: 0.036, status: "Available" },
-  { country: "Ireland 🇮🇪", code: "IE", region: "Europe", type: "A2P & OTP", rateEUR: 0.041, status: "Available" },
-
-  // APAC
-  { country: "India 🇮🇳", code: "IN", region: "APAC", type: "DLT-registered A2P", rateEUR: 0.0032, status: "Available" },
-  { country: "Japan 🇯🇵", code: "JP", region: "APAC", type: "A2P & OTP", rateEUR: 0.054, status: "Available" },
-  { country: "South Korea 🇰🇷", code: "KR", region: "APAC", type: "A2P & OTP", rateEUR: 0.032, status: "Available" },
-  { country: "Australia 🇦🇺", code: "AU", region: "APAC", type: "A2P & OTP", rateEUR: 0.035, status: "Available" },
-  { country: "Indonesia 🇮🇩", code: "ID", region: "APAC", type: "A2P & OTP", rateEUR: 0.021, status: "Available" },
-  { country: "Malaysia 🇲🇾", code: "MY", region: "APAC", type: "A2P & OTP", rateEUR: 0.027, status: "Available" },
-  { country: "Thailand 🇹🇭", code: "TH", region: "APAC", type: "A2P & OTP", rateEUR: 0.023, status: "Available" },
-  { country: "Vietnam 🇻🇳", code: "VN", region: "APAC", type: "A2P & OTP", rateEUR: 0.019, status: "Available" },
-  { country: "Philippines 🇵🇭", code: "PH", region: "APAC", type: "A2P & OTP", rateEUR: 0.025, status: "Available" },
-  { country: "Hong Kong 🇭🇰", code: "HK", region: "APAC", type: "A2P & OTP", rateEUR: 0.031, status: "Available" },
-  { country: "Taiwan 🇹🇼", code: "TW", region: "APAC", type: "A2P & OTP", rateEUR: 0.029, status: "Available" },
-
-  // Americas & LATAM
-  { country: "United States 🇺🇸", code: "US", region: "Americas", type: "10DLC & toll-free", rateEUR: 0.0075, status: "Available" },
-  { country: "Canada 🇨🇦", code: "CA", region: "Americas", type: "Short code & long code", rateEUR: 0.0082, status: "Available" },
-  { country: "Argentina 🇦🇷", code: "AR", region: "Americas", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
-  { country: "Colombia 🇨🇴", code: "CO", region: "Americas", type: "A2P & OTP", rateEUR: 0.018, status: "Available" },
-  { country: "Chile 🇨🇱", code: "CL", region: "Americas", type: "A2P & OTP", rateEUR: 0.024, status: "Available" },
-  { country: "Peru 🇵🇪", code: "PE", region: "Americas", type: "A2P & OTP", rateEUR: 0.021, status: "Available" },
-
-  // Middle East
-  { country: "United Arab Emirates 🇦🇪", code: "AE", region: "Middle East", type: "Registered sender ID", rateEUR: 0.042, status: "Available" },
-  { country: "Saudi Arabia 🇸🇦", code: "SA", region: "Middle East", type: "Registered sender ID", rateEUR: 0.048, status: "Available" },
-  { country: "Qatar 🇶🇦", code: "QA", region: "Middle East", type: "A2P & OTP", rateEUR: 0.051, status: "Available" },
-  { country: "Kuwait 🇰🇼", code: "KW", region: "Middle East", type: "A2P & OTP", rateEUR: 0.046, status: "Available" },
-  { country: "Bahrain 🇧🇭", code: "BH", region: "Middle East", type: "A2P & OTP", rateEUR: 0.043, status: "Available" },
-  { country: "Oman 🇴🇲", code: "OM", region: "Middle East", type: "A2P & OTP", rateEUR: 0.047, status: "Available" },
-  { country: "Egypt 🇪🇬", code: "EG", region: "Middle East", type: "A2P & OTP", rateEUR: 0.017, status: "Available" },
-
-  // Africa & Global
-  { country: "South Africa 🇿🇦", code: "ZA", region: "Africa", type: "A2P & OTP", rateEUR: 0.029, status: "Available" },
-  { country: "Nigeria 🇳🇬", code: "NG", region: "Africa", type: "Registered sender ID", rateEUR: 0.018, status: "Available" },
-  { country: "Kenya 🇰🇪", code: "KE", region: "Africa", type: "A2P & OTP", rateEUR: 0.022, status: "Available" },
-  { country: "Other destinations 🌐", code: "GLOBAL", region: "All", type: "Quoted per country", rateEUR: 0.015, status: "Available" },
-];
+// Rates are edited in the admin panel (/admin), which saves src/data/rates.json.
+const { routes: routesList, usdPerEur, updated } = ratesData;
+const destinationCount = `${Math.floor(routesList.length / 10) * 10}+`;
+const updatedLabel = new Date(updated + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 const preparedRoutesList = routesList.map((r) => ({
   ...r,
+  country: `${r.country} ${r.flag}`,
+  topRoute: r.featured,
   searchKey: `${r.country} ${r.code} ${r.type}`.toLowerCase(),
 }));
 
@@ -76,8 +25,8 @@ export const RouteRatesTable = () => {
 
   // Currency multiplier conversion rates
   const getConvertedRate = (baseEUR) => {
-    if (currency === "USD") return baseEUR * 1.08;
-    if (currency === "USDT") return baseEUR * 1.08;
+    if (currency === "USD") return baseEUR * usdPerEur;
+    if (currency === "USDT") return baseEUR * usdPerEur;
     return baseEUR; // EUR
   };
 
@@ -126,7 +75,7 @@ export const RouteRatesTable = () => {
         <div className="section-heading">
           <p className="stats-eyebrow">Wholesale Rate Card</p>
           <h2>Wholesale SMS Rates by Destination</h2>
-          <p>Indicative wholesale base rates for 40+ destinations. Route type and throughput are confirmed per destination, and you can test any route on your own handsets before sending live traffic.</p>
+          <p>Indicative wholesale base rates for {destinationCount} destinations. Route type and throughput are confirmed per destination, and you can test any route on your own handsets before sending live traffic.</p>
         </div>
 
         <div className="routes-table-card">
@@ -137,7 +86,7 @@ export const RouteRatesTable = () => {
               <span className="search-icon"><EmojiIcon char="🔍" /></span>
               <input
                 type="text"
-                placeholder="Search 40+ countries or codes (e.g. UK, SG, France, DE)..."
+                placeholder={`Search ${destinationCount} countries or codes (e.g. UK, France, DE)...`}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="table-search-input"
@@ -316,7 +265,7 @@ export const RouteRatesTable = () => {
 
           {/* Table Footer */}
           <div className="table-footer-note">
-            <span>Indicative wholesale rates. Contact sales for a full rate card per network (MCC-MNC) and volume pricing.</span>
+            <span>Rates updated {updatedLabel}. Indicative wholesale rates. Contact sales for a full rate card per network (MCC-MNC) and volume pricing.</span>
           </div>
         </div>
       </div>

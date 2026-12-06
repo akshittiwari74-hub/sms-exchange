@@ -1,0 +1,512 @@
+{
+  "updated": "2026-12-06",
+  "usdPerEur": 1.08,
+  "routes": [
+    {
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "code": "ES",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.029,
+      "status": "Available",
+      "featured": true,
+      "network": "Movistar / Vodafone / Orange",
+      "features": [
+        "OTP & transactional traffic",
+        "Delivery report per message",
+        "Alphanumeric sender ID"
+      ],
+      "badge": "High Demand 🔥"
+    },
+    {
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "code": "IT",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.033,
+      "status": "Available",
+      "featured": true,
+      "network": "TIM / Vodafone / WindTre / Iliad",
+      "features": [
+        "OTP & transactional traffic",
+        "Delivery report per message",
+        "Alphanumeric sender ID"
+      ],
+      "badge": "Europe"
+    },
+    {
+      "country": "Austria",
+      "flag": "🇦🇹",
+      "code": "AT",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.022,
+      "status": "Available",
+      "featured": true,
+      "network": "A1 Telekom / Magenta / Drei",
+      "features": [
+        "OTP & transactional traffic",
+        "Delivery report per message",
+        "Alphanumeric sender ID"
+      ],
+      "badge": "Europe"
+    },
+    {
+      "country": "China",
+      "flag": "🇨🇳",
+      "code": "CN",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.092,
+      "status": "Available",
+      "featured": true,
+      "network": "China Mobile / Unicom / Telecom",
+      "features": [
+        "Signature & template registration required",
+        "OTP & notification traffic",
+        "Delivery report per message"
+      ],
+      "badge": "Asia"
+    },
+    {
+      "country": "Denmark",
+      "flag": "🇩🇰",
+      "code": "DK",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.042,
+      "status": "Available",
+      "featured": true,
+      "network": "TDC Net / Telenor / Telia / 3",
+      "features": [
+        "OTP & transactional traffic",
+        "Delivery report per message",
+        "Alphanumeric sender ID"
+      ],
+      "badge": "Nordics"
+    },
+    {
+      "country": "Mexico",
+      "flag": "🇲🇽",
+      "code": "MX",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.0025,
+      "status": "Available",
+      "featured": true,
+      "network": "Telcel / Movistar / AT&T Mexico",
+      "features": [
+        "Low wholesale rate",
+        "Marketing & OTP traffic",
+        "High volumes welcome"
+      ],
+      "badge": "Best Wholesale Rate ⚡"
+    },
+    {
+      "country": "Slovakia",
+      "flag": "🇸🇰",
+      "code": "SK",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.025,
+      "status": "Available",
+      "featured": true,
+      "network": "Orange / Slovak Telekom / O2",
+      "features": [
+        "OTP & transactional traffic",
+        "Delivery report per message",
+        "Alphanumeric sender ID"
+      ],
+      "badge": "Europe"
+    },
+    {
+      "country": "Brazil",
+      "flag": "🇧🇷",
+      "code": "BR",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.0085,
+      "status": "Available",
+      "featured": true,
+      "network": "Vivo / Claro / TIM Brasil",
+      "features": [
+        "Short code & long code",
+        "Marketing & OTP traffic",
+        "High volumes welcome"
+      ],
+      "badge": "LATAM Top Volume 🔥"
+    },
+    {
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "code": "GB",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.022,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "code": "DE",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.058,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "France",
+      "flag": "🇫🇷",
+      "code": "FR",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.045,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Netherlands",
+      "flag": "🇳🇱",
+      "code": "NL",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.048,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Switzerland",
+      "flag": "🇨🇭",
+      "code": "CH",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.062,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Sweden",
+      "flag": "🇸🇪",
+      "code": "SE",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.044,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Poland",
+      "flag": "🇵🇱",
+      "code": "PL",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.028,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "code": "PT",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.036,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Ireland",
+      "flag": "🇮🇪",
+      "code": "IE",
+      "region": "Europe",
+      "type": "A2P & OTP",
+      "rateEUR": 0.041,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "India",
+      "flag": "🇮🇳",
+      "code": "IN",
+      "region": "APAC",
+      "type": "DLT-registered A2P",
+      "rateEUR": 0.0032,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "code": "JP",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.054,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "South Korea",
+      "flag": "🇰🇷",
+      "code": "KR",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.032,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Australia",
+      "flag": "🇦🇺",
+      "code": "AU",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.035,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Indonesia",
+      "flag": "🇮🇩",
+      "code": "ID",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.021,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Malaysia",
+      "flag": "🇲🇾",
+      "code": "MY",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.027,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "code": "TH",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.023,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Vietnam",
+      "flag": "🇻🇳",
+      "code": "VN",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.019,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Philippines",
+      "flag": "🇵🇭",
+      "code": "PH",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.025,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Hong Kong",
+      "flag": "🇭🇰",
+      "code": "HK",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.031,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Taiwan",
+      "flag": "🇹🇼",
+      "code": "TW",
+      "region": "APAC",
+      "type": "A2P & OTP",
+      "rateEUR": 0.029,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "United States",
+      "flag": "🇺🇸",
+      "code": "US",
+      "region": "Americas",
+      "type": "10DLC & toll-free",
+      "rateEUR": 0.0075,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Canada",
+      "flag": "🇨🇦",
+      "code": "CA",
+      "region": "Americas",
+      "type": "Short code & long code",
+      "rateEUR": 0.0082,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Argentina",
+      "flag": "🇦🇷",
+      "code": "AR",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.022,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Colombia",
+      "flag": "🇨🇴",
+      "code": "CO",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.018,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Chile",
+      "flag": "🇨🇱",
+      "code": "CL",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.024,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Peru",
+      "flag": "🇵🇪",
+      "code": "PE",
+      "region": "Americas",
+      "type": "A2P & OTP",
+      "rateEUR": 0.021,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "code": "AE",
+      "region": "Middle East",
+      "type": "Registered sender ID",
+      "rateEUR": 0.042,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "code": "SA",
+      "region": "Middle East",
+      "type": "Registered sender ID",
+      "rateEUR": 0.048,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Qatar",
+      "flag": "🇶🇦",
+      "code": "QA",
+      "region": "Middle East",
+      "type": "A2P & OTP",
+      "rateEUR": 0.051,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Kuwait",
+      "flag": "🇰🇼",
+      "code": "KW",
+      "region": "Middle East",
+      "type": "A2P & OTP",
+      "rateEUR": 0.046,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Bahrain",
+      "flag": "🇧🇭",
+      "code": "BH",
+      "region": "Middle East",
+      "type": "A2P & OTP",
+      "rateEUR": 0.043,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Oman",
+      "flag": "🇴🇲",
+      "code": "OM",
+      "region": "Middle East",
+      "type": "A2P & OTP",
+      "rateEUR": 0.047,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Egypt",
+      "flag": "🇪🇬",
+      "code": "EG",
+      "region": "Middle East",
+      "type": "A2P & OTP",
+      "rateEUR": 0.017,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "South Africa",
+      "flag": "🇿🇦",
+      "code": "ZA",
+      "region": "Africa",
+      "type": "A2P & OTP",
+      "rateEUR": 0.029,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Nigeria",
+      "flag": "🇳🇬",
+      "code": "NG",
+      "region": "Africa",
+      "type": "Registered sender ID",
+      "rateEUR": 0.018,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Kenya",
+      "flag": "🇰🇪",
+      "code": "KE",
+      "region": "Africa",
+      "type": "A2P & OTP",
+      "rateEUR": 0.022,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "country": "Other destinations",
+      "flag": "🌐",
+      "code": "GLOBAL",
+      "region": "All",
+      "type": "Quoted per country",
+      "rateEUR": 0.015,
+      "status": "Available",
+      "featured": false
+    }
+  ]
+}
