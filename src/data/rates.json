@@ -486,7 +486,14 @@
       "type": "OTP",
       "rateEUR": 0.2,
       "status": "Available",
-      "featured": false
+      "featured": true,
+      "network": "MTN / Airtel / Glo / T2",
+      "features": [
+        "OTP traffic",
+        "Delivery report per message",
+        "Registered sender ID"
+      ],
+      "badge": "Africa"
     },
     {
       "country": "Kenya",
