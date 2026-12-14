@@ -553,3 +553,7 @@ console.log(`Sitemap: ${routes.length} URLs`);
 
 // The build manifest is only needed above; don't publish it.
 fs.rmSync(path.join(distDir, ".vite"), { recursive: true, force: true });
+
+// The SSR bundle (and its copy of /public) is only needed to render the pages
+// above; without this it would be served publicly under /server/.
+fs.rmSync(path.join(distDir, "server"), { recursive: true, force: true });
