@@ -7,7 +7,7 @@ export const ApiSnippet = () => {
   const [copied, setCopied] = useState(false);
 
   const codeSnippets = {
-    curl: `curl -X POST "https://api.namxtelecom.com/v1/sms/send" \\
+    curl: `curl -X POST "https://api.namxtelecom.site/v1/sms/send" \\
   -H "Authorization: Bearer namx_live_sk_94810293481" \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -23,7 +23,7 @@ export const ApiSnippet = () => {
 async function sendSMS() {
   try {
     const response = await axios.post(
-      'https://api.namxtelecom.com/v1/sms/send',
+      'https://api.namxtelecom.site/v1/sms/send',
       {
         to: '+447700900077',
         sender_id: 'NAMX-AUTH',
@@ -48,7 +48,7 @@ sendSMS();`,
 
     python: `import requests
 
-url = "https://api.namxtelecom.com/v1/sms/send"
+url = "https://api.namxtelecom.site/v1/sms/send"
 headers = {
     "Authorization": "Bearer namx_live_sk_94810293481",
     "Content-Type": "application/json"

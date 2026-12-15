@@ -103,6 +103,8 @@ export const A2pSmsPage = ({ onOpenInquiriesModal }) => (
         <p>
           Sending mainly login codes? See our <Link to="/otp-sms">OTP SMS service</Link>. If OTPs aren't arriving today, start with
           the <Link to="/insights/otp-sms-not-received-delivery-troubleshooting-guide">OTP troubleshooting guide</Link>.
+          Already running your own SMS gateway? Connect through an <Link to="/smpp-provider">SMPP account</Link> instead of the API.
+          To estimate message parts and monthly cost, use the free <Link to="/tools">SMS tools</Link>.
         </p>
       </div>
     </Section>

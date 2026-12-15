@@ -124,7 +124,7 @@ export const HomeKnowledge = ({ navigate }) => {
             <p className="stats-eyebrow">How wholesale SMS works</p>
             <h2 id="how-sms-works">How an A2P SMS travels from your application to a handset</h2>
             <p>
-              Wholesale bulk SMS is the business of carrying application-to-person (A2P) messages — OTP codes,
+              Wholesale bulk SMS is the business of carrying <a href="/a2p-sms" onClick={(e) => go(e, "/a2p-sms")}>application-to-person (A2P) messages</a> — OTP codes,
               alerts and notifications — from businesses and CPaaS platforms to mobile operators worldwide.
               Every message passes through the same six stages.
             </p>
@@ -144,6 +144,9 @@ export const HomeKnowledge = ({ navigate }) => {
             ))}
           </ol>
           <p className="kb-footnote">
+            Connect: <a href="/smpp-provider" onClick={(e) => go(e, "/smpp-provider")}>SMPP provider &amp; test binds</a> ·{" "}
+            <a href="/api" onClick={(e) => go(e, "/api")}>REST SMS API</a>
+            <br />
             Protocol details: <a href="/insights/what-is-smpp-v34-guide" onClick={(e) => go(e, "/insights/what-is-smpp-v34-guide")}>SMPP v3.4 guide</a> ·{" "}
             <a href="/insights/telecom-lcr-least-cost-routing-algorithms-explained" onClick={(e) => go(e, "/insights/telecom-lcr-least-cost-routing-algorithms-explained")}>how least-cost routing works</a> ·{" "}
             <a href="/insights/smpp-error-codes-dlr-troubleshooting-guide" onClick={(e) => go(e, "/insights/smpp-error-codes-dlr-troubleshooting-guide")}>DLR &amp; error code reference</a>

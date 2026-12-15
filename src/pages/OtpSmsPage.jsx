@@ -66,7 +66,7 @@ const countryRules = [
   { country: "🇳🇬 Nigeria", path: "/bulk-sms-nigeria", rule: "Use a registered sender ID on a transactional route so OTPs are not filtered as promotional traffic." },
 ];
 
-const curlExample = `curl -X POST "https://api.namxtelecom.com/v1/sms/send" \\
+const curlExample = `curl -X POST "https://api.namxtelecom.site/v1/sms/send" \\
   -H "Authorization: Bearer YOUR_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -160,7 +160,8 @@ export const OtpSmsPage = ({ onOpenInquiriesModal, navigate }) => {
       >
         <pre className="ui-code"><code>{curlExample}</code></pre>
         <p className="ui-note">
-          High-volume senders can use a dedicated SMPP v3.4 transceiver bind instead. See the{" "}
+          High-volume senders can use a dedicated{" "}
+          <a href="/smpp-provider" onClick={(e) => go(e, "/smpp-provider")}>SMPP v3.4 transceiver bind</a> instead. See the{" "}
           <a href="/api" onClick={(e) => go(e, "/api")}>API documentation</a> and the{" "}
           <a href="/insights/how-to-configure-smpp-v34-bind-guide" onClick={(e) => go(e, "/insights/how-to-configure-smpp-v34-bind-guide")}>SMPP bind configuration guide</a>.
         </p>

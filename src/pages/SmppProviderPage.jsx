@@ -111,6 +111,7 @@ export const SmppProviderPage = ({ onOpenInquiriesModal }) => (
         <p>
           Error responses are explained in the <Link to="/insights/smpp-error-codes-dlr-troubleshooting-guide">SMPP error code reference</Link>,
           and optional parameters in <Link to="/insights/smpp-tlv-optional-parameters-guide">SMPP TLV parameters explained</Link>.
+          To read a raw PDU from your logs, paste the hex into our free <Link to="/tools/smpp-pdu-decoder">SMPP PDU decoder</Link>.
         </p>
       </div>
     </Section>

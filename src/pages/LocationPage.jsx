@@ -57,6 +57,8 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     { path: "/bulk-sms-malaysia", name: "🇲🇾 Malaysia & APAC" },
     { path: "/bulk-sms-nigeria", name: "🇳🇬 Nigeria & West Africa" },
     { path: "/otp-sms", name: "OTP SMS & 2FA delivery" },
+    { path: "/a2p-sms", name: "A2P SMS for enterprises" },
+    { path: "/smpp-provider", name: "SMPP connection & test binds" },
     { path: "/coverage", name: "Global coverage" },
   ].filter((l) => l.path !== `/bulk-sms-${rawKey}`);
 
