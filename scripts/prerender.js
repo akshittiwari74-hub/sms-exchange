@@ -163,6 +163,25 @@ if (a2pRoute) a2pRoute.schema = landingSchema(a2pRoute, {
   audience: "Enterprises sending OTPs, alerts and notifications", faqs: a2pFaqs,
 });
 
+// Pages without their own BreadcrumbList get one from the routes.js parent
+// chain, matching the visible <Breadcrumbs> trail (e.g. /bulk-sms-uk, /api).
+{
+  const byPath = Object.fromEntries(pages.map((p) => [p.path, p]));
+  for (const r of routes) {
+    if (r.path === "/" || !r.path.startsWith("/") || r.path.startsWith("/insights/")) continue;
+    if (r.schema && JSON.stringify(r.schema).includes('"BreadcrumbList"')) continue;
+    const chain = [];
+    for (let p = byPath[r.path]; p; p = p.parent ? byPath[p.parent] : null) chain.unshift(p);
+    if (!chain.length) continue;
+    const items = [{ name: "Home", item: SITE + "/" }, ...chain.map((p) => ({ name: p.label || p.title, item: canonicalFor(p.path) }))]
+      .map((it, i) => ({ "@type": "ListItem", position: i + 1, ...it }));
+    const crumbs = { "@type": "BreadcrumbList", itemListElement: items };
+    if (!r.schema) r.schema = { "@context": "https://schema.org", "@graph": [crumbs] };
+    else if (r.schema["@graph"]) r.schema["@graph"].unshift(crumbs);
+    else { const { "@context": _c, ...node } = r.schema; r.schema = { "@context": "https://schema.org", "@graph": [crumbs, node] }; }
+  }
+}
+
 // Free browser tools: BreadcrumbList + WebApplication (FAQ added from the rendered page).
 function toolSchema(route) {
   return {
