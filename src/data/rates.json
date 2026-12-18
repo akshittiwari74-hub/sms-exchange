@@ -229,36 +229,6 @@
       "featured": false
     },
     {
-      "country": "India",
-      "flag": "🇮🇳",
-      "code": "IN",
-      "region": "APAC",
-      "type": "DLT-registered A2P",
-      "rateEUR": 0.0032,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Japan",
-      "flag": "🇯🇵",
-      "code": "JP",
-      "region": "APAC",
-      "type": "A2P & OTP",
-      "rateEUR": 0.054,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "South Korea",
-      "flag": "🇰🇷",
-      "code": "KR",
-      "region": "APAC",
-      "type": "A2P & OTP",
-      "rateEUR": 0.032,
-      "status": "Available",
-      "featured": false
-    },
-    {
       "country": "Australia",
       "flag": "🇦🇺",
       "code": "AU",
@@ -275,16 +245,6 @@
       "region": "APAC",
       "type": "A2P & OTP",
       "rateEUR": 0.021,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Malaysia",
-      "flag": "🇲🇾",
-      "code": "MY",
-      "region": "APAC",
-      "type": "A2P & OTP",
-      "rateEUR": 0.027,
       "status": "Available",
       "featured": false
     },
@@ -325,16 +285,6 @@
       "region": "APAC",
       "type": "A2P & OTP",
       "rateEUR": 0.031,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Taiwan",
-      "flag": "🇹🇼",
-      "code": "TW",
-      "region": "APAC",
-      "type": "A2P & OTP",
-      "rateEUR": 0.029,
       "status": "Available",
       "featured": false
     },
@@ -389,46 +339,6 @@
       "featured": false
     },
     {
-      "country": "Peru",
-      "flag": "🇵🇪",
-      "code": "PE",
-      "region": "Americas",
-      "type": "A2P & OTP",
-      "rateEUR": 0.021,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "United Arab Emirates",
-      "flag": "🇦🇪",
-      "code": "AE",
-      "region": "Middle East",
-      "type": "Registered sender ID",
-      "rateEUR": 0.042,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Saudi Arabia",
-      "flag": "🇸🇦",
-      "code": "SA",
-      "region": "Middle East",
-      "type": "Registered sender ID",
-      "rateEUR": 0.048,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Qatar",
-      "flag": "🇶🇦",
-      "code": "QA",
-      "region": "Middle East",
-      "type": "A2P & OTP",
-      "rateEUR": 0.051,
-      "status": "Available",
-      "featured": false
-    },
-    {
       "country": "Kuwait",
       "flag": "🇰🇼",
       "code": "KW",
@@ -445,16 +355,6 @@
       "region": "Middle East",
       "type": "A2P & OTP",
       "rateEUR": 0.043,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "country": "Oman",
-      "flag": "🇴🇲",
-      "code": "OM",
-      "region": "Middle East",
-      "type": "A2P & OTP",
-      "rateEUR": 0.047,
       "status": "Available",
       "featured": false
     },
@@ -494,16 +394,6 @@
         "Registered sender ID"
       ],
       "badge": "Africa"
-    },
-    {
-      "country": "Kenya",
-      "flag": "🇰🇪",
-      "code": "KE",
-      "region": "Africa",
-      "type": "A2P & OTP",
-      "rateEUR": 0.022,
-      "status": "Available",
-      "featured": false
     },
     {
       "country": "Other destinations",
