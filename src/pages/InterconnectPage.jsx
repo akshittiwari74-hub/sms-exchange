@@ -94,7 +94,7 @@ export const InterconnectPage = ({ onOpenInquiriesModal }) => (
           {specs.map(([k, v]) => <li key={k}><strong>{k}:</strong> {v}</li>)}
         </ul>
         <p>
-          Need termination as well? We sell routes to 195+ countries: see{" "}
+          Need termination as well? We sell routes to 60+ countries: see{" "}
           <Link to="/wholesale-sms-for-aggregators">wholesale SMS for aggregators and carriers</Link>.
         </p>
       </div>

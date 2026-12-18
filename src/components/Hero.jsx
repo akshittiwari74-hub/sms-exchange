@@ -2,8 +2,8 @@ import Button from "./Button";
 import "../styles/components/Hero.css";
 
 const stats = [
-  { value: "195+", label: "Countries" },
-  { value: "250+", label: "Mobile operators" },
+  { value: "60+", label: "Countries" },
+  { value: "Free", label: "Test credits" },
   { value: "v3.4 / v5.0", label: "SMPP binds" },
   { value: "SMPP & API", label: "Connect your way" },
 ];
@@ -25,7 +25,7 @@ export const Hero = ({ navigate }) => {
           </h1>
 
           <p className="hero-subtitle">
-            Send A2P traffic to 195+ countries through dedicated SMPP v3.4/v5.0 binds or a REST API —
+            Send A2P traffic to 60+ countries through dedicated SMPP v3.4/v5.0 binds or a REST API —
             with live number-portability lookups, quality-weighted least-cost routing and real handset
             delivery receipts.
           </p>

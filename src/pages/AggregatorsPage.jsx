@@ -10,10 +10,10 @@ import { PageHeader, Section, FaqSection, RelatedLinks } from "../components/ui"
 // is already offered elsewhere on the site; no new performance figures.
 
 const offer = [
-  { Icon: Globe, title: "A2P and OTP termination", text: "Wholesale termination to 195+ countries and 250+ mobile operators, quoted per destination and volume." },
+  { Icon: Globe, title: "A2P and OTP termination", text: "Wholesale termination to 60+ countries, quoted per destination and volume." },
   { Icon: Cable, title: "SMPP and REST API", text: "SMPP v3.4/v5.0 transceiver, transmitter or receiver binds over TLS or IPsec VPN, or a REST API with webhooks." },
   { Icon: FileCheck2, title: "Delivery reports you can use", text: "DLRs with operator error codes, as SMPP deliver_sm (with TLVs where available) or webhook callbacks." },
-  { Icon: BadgeCheck, title: "Sender ID registration", text: "Help registering sender IDs and templates where a country requires it, such as India DLT, UAE TDRA and US 10DLC." },
+  { Icon: BadgeCheck, title: "Sender ID registration", text: "Help registering sender IDs and templates where a country requires it, such as US 10DLC and Nigeria." },
   { Icon: ArrowLeftRight, title: "P2P exchange and supplier routes", text: "Bilateral P2P traffic exchange with CDR reconciliation, and buying routes from carriers and aggregators." },
   { Icon: Wallet, title: "Flexible settlement", text: "Pay in EUR, USD or USDT. Prepaid to start, with post-paid terms for approved carriers and volume aggregators." },
 ];

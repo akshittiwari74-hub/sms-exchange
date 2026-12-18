@@ -19,7 +19,7 @@ const useCases = [
 const connect = [
   { Icon: Code2, title: "REST API", text: "Send from your application over HTTPS with JSON, and receive delivery reports by webhook. The quickest way to integrate." },
   { Icon: Cable, title: "SMPP", text: "SMPP v3.4/v5.0 binds for platforms that already run an SMS gateway or send sustained high volume." },
-  { Icon: BadgeCheck, title: "Sender ID registration", text: "Help with sender and template registration where it's required, such as India DLT, UAE TDRA and US 10DLC." },
+  { Icon: BadgeCheck, title: "Sender ID registration", text: "Help with sender and template registration where it's required, such as US 10DLC and Nigeria." },
   { Icon: FileCheck2, title: "Delivery reports", text: "A delivery report for every message, with operator error codes, so you can see exactly what happened." },
 ];
 
@@ -38,7 +38,7 @@ export const A2pSmsPage = ({ onOpenInquiriesModal }) => (
       path="/a2p-sms"
       eyebrow="A2P messaging for enterprises"
       title="A2P SMS Provider for Enterprises: OTP, Alerts & Notifications"
-      intro="Send application-to-person SMS from your platform to customers in 195+ countries over a REST API or SMPP. OTPs, alerts and notifications on routes you can test on your own handsets before going live."
+      intro="Send application-to-person SMS from your platform to customers in 60+ countries over a REST API or SMPP. OTPs, alerts and notifications on routes you can test on your own handsets before going live."
     >
       <Link to="/contact?topic=A2P%20SMS%20Gateway#contact" className="btn btn--primary btn--lg">Get a quote</Link>
       <Link to="/api" className="btn btn--secondary btn--lg">See the API</Link>
@@ -118,7 +118,7 @@ export const A2pSmsPage = ({ onOpenInquiriesModal }) => (
       links={[
         { to: "/otp-sms", title: "OTP SMS", desc: "2FA codes on routes tested for OTP" },
         { to: "/rates", title: "SMS rates by country", desc: "Indicative A2P rates in EUR, USD and USDT" },
-        { to: "/coverage", title: "Global coverage", desc: "195+ countries and 250+ operators" },
+        { to: "/coverage", title: "Global coverage", desc: "60+ countries" },
       ]}
     />
 

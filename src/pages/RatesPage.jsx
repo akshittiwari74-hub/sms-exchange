@@ -34,7 +34,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-rates">
-      <PageHeader path="/rates" eyebrow={<>A2P &amp; OTP rate card · EUR</>} title={<>Wholesale SMS Rates by Country</>} intro={<>Per-country wholesale SMS rates for A2P and OTP traffic across 195+ destinations. Compare direct operator and wholesale route tiers, check volume pricing, and request the full rate card for the destinations you send to.</>} />
+      <PageHeader path="/rates" eyebrow={<>A2P &amp; OTP rate card · EUR</>} title={<>Wholesale SMS Rates by Country</>} intro={<>Per-country wholesale SMS rates for A2P and OTP traffic across 60+ destinations. Compare direct operator and wholesale route tiers, check volume pricing, and request the full rate card for the destinations you send to.</>} />
 
       {/* Informative Guidance Section */}
       <section className="subpage-info-section">

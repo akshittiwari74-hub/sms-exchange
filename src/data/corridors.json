@@ -227,8 +227,8 @@
     "flag": "🇦🇪",
     "iso": "AE",
     "dialCode": "+971",
-    "title": "Wholesale Bulk SMS Provider & SMPP Gateway in UAE",
-    "subtitle": "A2P and OTP SMS termination to e& (Etisalat) and du for TDRA-registered sender IDs, in Arabic (UCS-2) and English. Test the routes on your own UAE handsets before you commit volume.",
+    "title": "UAE SMS Regulations: TDRA Sender ID Registration Guide",
+    "subtitle": "How business SMS works in the UAE: TDRA sender ID registration, the promotional time window, Arabic (UCS-2) encoding, and the e& (Etisalat) and du networks.",
     "regulatoryBody": "TDRA (Telecommunications and Digital Government Regulatory Authority)",
     "senderIdType": "Pre-registered Alphanumeric Sender ID (Mandatory TDRA Whitelisting)",
     "avgLatency": "Measured on your own test traffic",
@@ -259,11 +259,11 @@
     "faqs": [
       {
         "q": "How long does TDRA Sender ID registration take in the UAE?",
-        "a": "Standard TDRA registration takes 3 to 5 business days. Our regulatory desk assists enterprise clients with Trade License and authorization letter paperwork to expedite approval."
+        "a": "Registration usually takes a few business days. You need a trade licence and an authorisation letter from the brand, and each sender ID is approved by the operators before traffic is accepted."
       },
       {
-        "q": "Does NAMX support Arabic language SMS concatenation in the UAE?",
-        "a": "Yes. We support 16-bit UCS-2 Unicode encoding with UDH concatenation for multi-part Arabic messages up to 1,000 characters without corruption."
+        "q": "Can Arabic SMS be sent as multi-part messages in the UAE?",
+        "a": "Yes. Arabic uses UCS-2 encoding, and longer messages are split with a UDH header and rejoined on the handset. Keep OTPs to a single part where possible."
       },
       {
         "q": "Can I send promotional SMS in the UAE at night?",
@@ -309,15 +309,16 @@
       "a2p-vs-p2p-sms-routing",
       "preventing-artificial-traffic-inflation-ait-sms",
       "what-is-smpp-v34-guide"
-    ]
+    ],
+    "guideOnly": true
   },
   "india": {
     "country": "India",
     "flag": "🇮🇳",
     "iso": "IN",
     "dialCode": "+91",
-    "title": "Wholesale Bulk SMS Provider & DLT Compliant Gateway in India",
-    "subtitle": "DLT-compliant A2P SMS termination to Jio, Airtel, Vodafone Idea (Vi) and BSNL for OTP, service and promotional traffic. Test the routes on your own Indian handsets before you commit volume.",
+    "title": "India SMS Regulations: TRAI DLT Registration Guide",
+    "subtitle": "How business SMS works in India: DLT registration of your entity, header and templates, PE–TM chain binding, and the Jio, Airtel, Vi and BSNL networks.",
     "regulatoryBody": "TRAI (Telecom Regulatory Authority of India) - TCCCPR 2018",
     "senderIdType": "Registered 6-Character Alphanumeric Header (PE ID + Header ID + Content Template ID)",
     "avgLatency": "Measured on your own test traffic",
@@ -366,7 +367,7 @@
     "faqs": [
       {
         "q": "What DLT parameters must be submitted via SMPP in India?",
-        "a": "When binding via SMPP to NAMX Telecom for Indian termination, each submit_sm PDU must include TLV parameters for Principal Entity ID (PE_ID) and Content Template ID (Template_ID) to ensure seamless carrier DLT verification."
+        "a": "Each message must carry the Principal Entity ID and the Content Template ID so the operator can verify it against DLT records. Over SMPP these are usually passed as TLV parameters in submit_sm, using the tags your provider specifies."
       },
       {
         "q": "What is the difference between Service Implicit, Service Explicit, and Promotional routes?",
@@ -417,15 +418,16 @@
       "india-dlt-sms-compliance-registration-guide",
       "smpp-error-codes-dlr-troubleshooting-guide",
       "what-is-smpp-v34-guide"
-    ]
+    ],
+    "guideOnly": true
   },
   "malaysia": {
     "country": "Malaysia",
     "flag": "🇲🇾",
     "iso": "MY",
     "dialCode": "+60",
-    "title": "Wholesale Bulk SMS Provider & SMPP Gateway in Malaysia",
-    "subtitle": "A2P and OTP SMS termination to CelcomDigi, Maxis and U Mobile. Test the routes on your own Malaysian handsets before you commit volume.",
+    "title": "Malaysia SMS Regulations: MCMC Sender Rules Guide",
+    "subtitle": "How business SMS works in Malaysia: MCMC rules, the RM0.00 prefix, link filtering, and the CelcomDigi, Maxis and U Mobile networks.",
     "regulatoryBody": "MCMC (Malaysian Communications and Multimedia Commission)",
     "senderIdType": "Pre-registered Alphanumeric Header (RM0.00 format for commercial broadcasts)",
     "avgLatency": "Measured on your own test traffic",
@@ -511,7 +513,8 @@
       "preventing-artificial-traffic-inflation-ait-sms",
       "a2p-vs-p2p-sms-routing",
       "telecom-lcr-least-cost-routing-algorithms-explained"
-    ]
+    ],
+    "guideOnly": true
   },
   "nigeria": {
     "country": "Nigeria",

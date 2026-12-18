@@ -5,7 +5,7 @@ import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, FaqSection } from "../components/ui";
 
-export const IndustriesPage = ({ onOpenInquiriesModal }) => {
+export const IndustriesPage = ({ onOpenInquiriesModal }) => {
 
   const industryFaqs = [
     {
@@ -44,7 +44,7 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
       sector: "Logistics & Supply Chain",
       icon: "📦",
       useCases: "Dispatch Notifications, Driver Route Updates, Delivery Proof Pin, Warehouse Alerts",
-      compliance: "Global 195+ Country Coverage, Dynamic Sender ID, Handset-Tested Routes",
+      compliance: "60+ Country Coverage, Dynamic Sender ID, Handset-Tested Routes",
     },
     {
       sector: "Healthcare & Telemedicine",

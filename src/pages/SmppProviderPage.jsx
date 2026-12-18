@@ -14,7 +14,7 @@ const offer = [
   { Icon: ShieldCheck, title: "Secure connections", text: "IP whitelisting on every account, with TLS or a point-to-point IPsec VPN for production binds." },
   { Icon: FileCheck2, title: "Delivery reports you can parse", text: "deliver_sm receipts in the standard text format, plus receipted_message_id, message_state and network_error_code TLVs where available." },
   { Icon: Gauge, title: "Throughput and window size", text: "TPS and window size set per account and destination, so your client never has to guess its limits." },
-  { Icon: Globe, title: "195+ destinations", text: "A2P and OTP termination to 250+ operators, with the route type stated per destination and a rate card per MCC-MNC." },
+  { Icon: Globe, title: "60+ destinations", text: "A2P and OTP termination to 60+ countries, with the route type stated per destination and a rate card per MCC-MNC." },
   { Icon: Wrench, title: "Engineers who speak SMPP", text: "Help with TON/NPI, encodings, concatenation, vendor TLVs and DLR mapping during the test bind, not after go-live." },
 ];
 
@@ -42,7 +42,7 @@ const whoFor = [
   { title: "SMS aggregators and resellers", text: "Add destinations to your platform and route by quality and price, with an SMPP connection that is configuration, not development." },
   { title: "CPaaS and messaging platforms", text: "A wholesale supplier for OTP and transactional traffic, with DLRs your routing engine can trust." },
   { title: "Enterprises with an SMS gateway", text: "If you already run Kannel, Jasmin or a commercial SMSC, SMPP is the natural way to connect. Otherwise, our REST API is simpler." },
-  { title: "Operators", text: "Termination into 195+ countries over a single bind, alongside interconnection for your own routes." },
+  { title: "Operators", text: "Termination into 60+ countries over a single bind, alongside interconnection for your own routes." },
 ];
 
 export const SmppProviderPage = ({ onOpenInquiriesModal }) => (
@@ -51,7 +51,7 @@ export const SmppProviderPage = ({ onOpenInquiriesModal }) => (
       path="/smpp-provider"
       eyebrow="SMPP accounts for aggregators, platforms and enterprises"
       title="SMPP Provider: SMPP v3.4 & v5.0 Connections for A2P SMS"
-      intro="Get an SMPP account for wholesale A2P and OTP SMS to 195+ countries. Bind over TLS or VPN, test every destination on your own handsets, then go live with a rate card per network."
+      intro="Get an SMPP account for wholesale A2P and OTP SMS to 60+ countries. Bind over TLS or VPN, test every destination on your own handsets, then go live with a rate card per network."
     >
       <Link to="/contact?topic=Carrier%20SMPP%20Bind#contact" className="btn btn--primary btn--lg">Request an SMPP test bind</Link>
       <Link to="/rates" className="btn btn--secondary btn--lg">See SMS rates</Link>
@@ -123,7 +123,7 @@ export const SmppProviderPage = ({ onOpenInquiriesModal }) => (
           <li><strong>Test on real handsets:</strong> delivery reports come from the supplier's chain and can be generated. Compare them with what actually arrives.</li>
           <li><strong>Check the receipts:</strong> genuine DLRs carry varied operator error codes and realistic delivery times. See <Link to="/insights/fake-dlr-detection-sms-delivery-reports">how to detect fake DLRs</Link>.</li>
           <li><strong>Agree limits up front:</strong> TPS, window size, number of sessions and the vendor-specific error codes you may receive.</li>
-          <li><strong>Check registration support:</strong> countries such as India (DLT), the UAE and the USA (10DLC) need sender or template registration before traffic is accepted.</li>
+          <li><strong>Check registration support:</strong> countries such as the USA (10DLC) and Nigeria need sender or template registration before traffic is accepted.</li>
         </ul>
       </div>
     </Section>

@@ -145,7 +145,7 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
           <div className="info-grid-2" hidden={activeTab !== "a2p"}>
               <div className="info-card">
                 <h3>Wholesale A2P SMS Hubbing &amp; MNO Termination</h3>
-                <p>Termination to 250+ mobile operators in 195+ countries, through direct and partner routes, with the route type stated for each destination.</p>
+                <p>Termination to 60+ countries, through direct and partner routes, with the route type stated for each destination.</p>
                 <ul className="spec-list">
                   <li>✓ <strong>Express OTP Priority Route:</strong> Priority queuing and failover for 2FA verification codes.</li>
                   <li>✓ <strong>Dynamic Least Cost Routing (LCR):</strong> Routes scored continuously on latency, delivery rate and cost.</li>

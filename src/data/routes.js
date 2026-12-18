@@ -10,14 +10,14 @@ export const pages = [
     "path": "/",
     "label": "Home",
     "title": "Wholesale SMS Provider | A2P & OTP Routes, SMPP Gateway | NAMX Telecom",
-    "description": "Wholesale A2P and OTP SMS termination for aggregators, CPaaS platforms and operators: direct operator routes, SMPP v3.4/v5.0 binds and a REST API across 195+ countries. Request a test bind.",
+    "description": "Wholesale A2P and OTP SMS termination for aggregators, CPaaS platforms and operators: direct operator routes, SMPP v3.4/v5.0 binds and a REST API across 60+ countries. Request a test bind.",
     "keywords": "Wholesale Bulk SMS, SMPP v3.4 Gateway, A2P SMS Routes, SMS Traffic Exchange"
   },
   {
     "path": "/otp-sms",
     "label": "OTP SMS",
     "title": "OTP SMS Service & 2FA Verification API | NAMX Telecom",
-    "description": "Send OTP and 2FA verification SMS to 195+ countries over direct operator routes. Number-portability lookup, automatic failover, SMS pumping protection, and WhatsApp/RCS fallback via REST API or SMPP.",
+    "description": "Send OTP and 2FA verification SMS to 60+ countries over direct operator routes. Number-portability lookup, automatic failover, SMS pumping protection, and WhatsApp/RCS fallback via REST API or SMPP.",
     "keywords": "OTP SMS, OTP SMS API, 2FA SMS, SMS verification API, one-time password SMS, OTP SMS provider"
   },
   {
@@ -38,14 +38,14 @@ export const pages = [
     "path": "/smpp-provider",
     "label": "SMPP Provider",
     "title": "SMPP Provider: SMPP v3.4 & v5.0 Accounts for A2P SMS | NAMX",
-    "description": "Get an SMPP account for wholesale A2P and OTP SMS to 195+ countries: SMPP v3.4/v5.0 binds over TLS or VPN, test binds on your own handsets and a rate card per network.",
+    "description": "Get an SMPP account for wholesale A2P and OTP SMS to 60+ countries: SMPP v3.4/v5.0 binds over TLS or VPN, test binds on your own handsets and a rate card per network.",
     "keywords": "SMPP provider, SMPP account, SMPP connection, SMPP gateway provider, SMPP server, buy SMPP, SMPP v3.4 provider, wholesale SMPP"
   },
   {
     "path": "/a2p-sms",
     "label": "A2P SMS",
     "title": "A2P SMS Provider for Enterprises | OTP, Alerts & API | NAMX",
-    "description": "A2P SMS for enterprises: send OTPs, alerts and notifications to 195+ countries over a REST API or SMPP, with sender ID registration help and routes you can test first.",
+    "description": "A2P SMS for enterprises: send OTPs, alerts and notifications to 60+ countries over a REST API or SMPP, with sender ID registration help and routes you can test first.",
     "keywords": "A2P SMS provider, A2P SMS service, A2P messaging, enterprise SMS, A2P SMS API, business SMS provider, transactional SMS"
   },
   {
@@ -86,8 +86,8 @@ export const pages = [
   {
     "path": "/coverage",
     "label": "Coverage",
-    "title": "Global SMS Coverage: A2P Termination in 195+ Countries | NAMX",
-    "description": "International SMS termination across 195+ countries by region: operators reached, SMPP and API connectivity, and country guides for the USA, UK, UAE, India, Malaysia and Nigeria. Check coverage for your destinations.",
+    "title": "Global SMS Coverage: A2P Termination in 60+ Countries | NAMX",
+    "description": "International SMS termination across 60+ countries by region: operators reached, SMPP and API connectivity, and country pages for the USA, UK and Nigeria. Check coverage for your destinations.",
     "keywords": "Global Bulk SMS Coverage, International SMS Routes, SMS Routing Engine, SMS Termination, Wholesale SMS Reach"
   },
   {
@@ -109,25 +109,25 @@ export const pages = [
   {
     "path": "/bulk-sms-uae",
     "label": "UAE",
-    "title": "Wholesale SMS UAE | A2P Routes to e& and du | NAMX Telecom",
-    "description": "Wholesale Bulk SMS service provider & SMPP gateway in the UAE. A2P routes to e& (Etisalat) and du, TDRA sender ID registration, Arabic UCS-2 Unicode & OTP routes.",
-    "keywords": "Wholesale Bulk SMS UAE, SMPP Gateway UAE, TDRA SMS Whitelist, Etisalat Bulk SMS, du SMS Gateway, UAE OTP Delivery",
+    "title": "UAE SMS Regulations: TDRA Sender ID Rules | NAMX Telecom",
+    "description": "Guide to business SMS in the UAE: TDRA sender ID registration, the 7:00–21:00 promotional window, Arabic UCS-2 encoding and the e& (Etisalat) and du networks.",
+    "keywords": "UAE SMS regulations, TDRA sender ID registration, UAE sender ID, Arabic SMS UCS-2, e& Etisalat SMS, du SMS",
     "parent": "/coverage"
   },
   {
     "path": "/bulk-sms-india",
     "label": "India",
-    "title": "Wholesale SMS India | DLT-Compliant A2P & OTP Routes | NAMX",
-    "description": "Wholesale Bulk SMS provider in India. A2P and OTP routes to Jio, Airtel, Vi and BSNL, TRAI DLT compliance (PE & Template IDs) and wholesale pricing.",
-    "keywords": "Wholesale Bulk SMS India, DLT SMS Gateway, TRAI DLT Compliant SMS, Jio Direct Route, Airtel Bulk SMS, India OTP SMS",
+    "title": "India SMS Regulations: TRAI DLT Registration Guide | NAMX",
+    "description": "Guide to business SMS in India: TRAI DLT registration of entity, header and templates, PE–TM chain binding, and the Jio, Airtel, Vi and BSNL networks.",
+    "keywords": "India SMS regulations, TRAI DLT registration, DLT template, PE ID, header registration, India sender ID",
     "parent": "/coverage"
   },
   {
     "path": "/bulk-sms-malaysia",
     "label": "Malaysia",
-    "title": "Wholesale SMS Malaysia | Routes to CelcomDigi & Maxis | NAMX",
-    "description": "Wholesale Bulk SMS provider in Malaysia. Direct CelcomDigi, Maxis, U Mobile SMS gateway, MCMC anti-scam compliance, fast OTP delivery & custom quotes.",
-    "keywords": "Wholesale Bulk SMS Malaysia, CelcomDigi SMS Route, Maxis Wholesale SMS, MCMC Compliant SMS, Malaysia SMPP Gateway",
+    "title": "Malaysia SMS Regulations: MCMC Rules & RM0.00 Guide | NAMX",
+    "description": "Guide to business SMS in Malaysia: MCMC rules, the RM0.00 prefix for promotions, link filtering, and the CelcomDigi, Maxis and U Mobile networks.",
+    "keywords": "Malaysia SMS regulations, MCMC SMS rules, RM0.00 prefix, Malaysia sender ID, CelcomDigi, Maxis",
     "parent": "/coverage"
   },
   {

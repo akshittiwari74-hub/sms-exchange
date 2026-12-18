@@ -27,7 +27,7 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
               <span className="info-icon"><EmojiIcon char="📝" /></span>
               <h3>Sender ID Whitelisting</h3>
               <p>
-                Full support for Alphanumeric Sender IDs (up to 11 characters) and Numeric Shortcodes across regulatory bodies (DLT India, TDRA UAE, FCC US, Ofcom UK).
+                Full support for Alphanumeric Sender IDs (up to 11 characters) and Numeric Shortcodes across regulatory bodies (FCC US, Ofcom UK, NCC Nigeria).
               </p>
             </div>
             <div className="info-card">

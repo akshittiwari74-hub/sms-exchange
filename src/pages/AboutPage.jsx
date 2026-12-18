@@ -19,7 +19,7 @@ const steps = [
   { title: "Talk to the desk", text: "Tell us your destinations, monthly volume, traffic type (OTP, transactional or marketing) and how you want to connect." },
   { title: "Verification (KYC)", text: "We verify the business and its use case before any route is opened. Traffic that doesn't match the declared use case isn't accepted." },
   { title: "Test bind or API key", text: "Your server IPs are whitelisted and you get test credentials to check delivery, latency and delivery reports on your own numbers." },
-  { title: "Sender registration", text: "Where a country requires it (India DLT, UAE TDRA, US 10DLC and others) we help register sender IDs and templates before traffic goes live." },
+  { title: "Sender registration", text: "Where a country requires it (US 10DLC, Nigeria and others) we help register sender IDs and templates before traffic goes live." },
   { title: "Live traffic and monitoring", text: "Production routes are switched on and monitored. Delivery problems are reported to you with the operator error codes." },
 ];
 

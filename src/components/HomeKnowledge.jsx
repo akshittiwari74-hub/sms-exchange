@@ -96,7 +96,7 @@ const homeFaqs = [
   },
   {
     q: "How are Sender IDs (Alphanumeric Headers) provisioned and regulated?",
-    a: "Sender ID registration varies by destination market. For markets requiring registration (such as India DLT, UAE TDRA, and UK/EU regulations), our compliance team handles pre-registration within 24-48 hours. Dynamic Sender IDs are supported in open corridors.",
+    a: "Sender ID registration varies by destination market. For markets requiring registration (such as US 10DLC, Nigeria, and UK/EU rules), we help with the registration paperwork; approval times depend on the regulator and operators. Dynamic Sender IDs are supported in open corridors.",
   },
   {
     q: "What is your Service Level Agreement (SLA) for OTP and transactional delivery?",

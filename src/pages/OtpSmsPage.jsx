@@ -93,7 +93,7 @@ export const OtpSmsPage = ({ onOpenInquiriesModal, navigate }) => {
         path="/otp-sms"
         eyebrow="OTP SMS · 2FA verification · Global delivery"
         title="OTP SMS Service & 2FA Verification API"
-        intro="Deliver one-time passwords in seconds across 195+ countries over direct operator routes, with number-portability lookups, automatic failover, SMS pumping protection and WhatsApp or RCS fallback. Connect by REST API or SMPP v3.4."
+        intro="Deliver one-time passwords in seconds across 60+ countries over direct operator routes, with number-portability lookups, automatic failover, SMS pumping protection and WhatsApp or RCS fallback. Connect by REST API or SMPP v3.4."
       >
         <button type="button" className="btn btn--primary btn--lg" onClick={onOpenInquiriesModal}>
           Request OTP test credits

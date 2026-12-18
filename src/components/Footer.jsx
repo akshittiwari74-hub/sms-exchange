@@ -38,11 +38,11 @@ export const Footer = ({ navigate }) => {
           <h4>Global SMS Corridors</h4>
           <a href="/bulk-sms-usa" onClick={(e) => handleLinkClick(e, "/bulk-sms-usa")}>Bulk SMS USA &amp; 10DLC</a>
           <a href="/bulk-sms-uk" onClick={(e) => handleLinkClick(e, "/bulk-sms-uk")}>Bulk SMS UK &amp; Europe</a>
-          <a href="/bulk-sms-uae" onClick={(e) => handleLinkClick(e, "/bulk-sms-uae")}>Bulk SMS UAE &amp; Middle East</a>
-          <a href="/bulk-sms-india" onClick={(e) => handleLinkClick(e, "/bulk-sms-india")}>Bulk SMS India &amp; DLT Routes</a>
-          <a href="/bulk-sms-malaysia" onClick={(e) => handleLinkClick(e, "/bulk-sms-malaysia")}>Bulk SMS Malaysia &amp; APAC</a>
+          <a href="/bulk-sms-uae" onClick={(e) => handleLinkClick(e, "/bulk-sms-uae")}>UAE SMS rules (TDRA guide)</a>
+          <a href="/bulk-sms-india" onClick={(e) => handleLinkClick(e, "/bulk-sms-india")}>India SMS rules (DLT guide)</a>
+          <a href="/bulk-sms-malaysia" onClick={(e) => handleLinkClick(e, "/bulk-sms-malaysia")}>Malaysia SMS rules (MCMC guide)</a>
           <a href="/bulk-sms-nigeria" onClick={(e) => handleLinkClick(e, "/bulk-sms-nigeria")}>Bulk SMS Nigeria &amp; West Africa</a>
-          <a href="/coverage" onClick={(e) => handleLinkClick(e, "/coverage")}>195+ Countries Coverage</a>
+          <a href="/coverage" onClick={(e) => handleLinkClick(e, "/coverage")}>60+ Countries Coverage</a>
           <a href="/rates" onClick={(e) => handleLinkClick(e, "/rates")}>Wholesale SMS Rate Cards</a>
         </div>
 
@@ -82,7 +82,7 @@ export const Footer = ({ navigate }) => {
           <span className="footer-legal-separator">·</span>
           <a href="/privacy" onClick={(e) => handleLinkClick(e, "/privacy")}>Privacy Policy</a>
         </div>
-        <span className="footer-bottom-location">Wholesale A2P &amp; OTP SMS · 195+ countries</span>
+        <span className="footer-bottom-location">Wholesale A2P &amp; OTP SMS · 60+ countries</span>
       </div>
     </footer>
   );

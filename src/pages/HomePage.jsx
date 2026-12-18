@@ -49,7 +49,7 @@ const products = [
 
 const destinations = [
   { Icon: BookOpen, title: "Guides", desc: "SMPP, OTP delivery and compliance articles", path: "/insights" },
-  { Icon: Globe, title: "Coverage", desc: "195+ countries and 250+ mobile operators", path: "/coverage" },
+  { Icon: Globe, title: "Coverage", desc: "60+ countries", path: "/coverage" },
   { Icon: Code2, title: "API & SMPP docs", desc: "REST endpoints, SMPP specs and code samples", path: "/api" },
   { Icon: Landmark, title: "Industries", desc: "Banking, fintech, e-commerce and healthcare", path: "/industries" },
   { Icon: Laptop, title: "IT services", desc: "Gateway development, cloud and NOC services", path: "/it-services" },

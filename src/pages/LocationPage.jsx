@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import corridors from "../data/corridors.json";
 import posts from "virtual:posts-meta";
 import CTA from "../components/CTA";
@@ -49,12 +49,13 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     }
   };
 
+  // Guide-only pages (guideOnly in corridors.json) explain a country's SMS rules
+  // without selling routes there: NAMX has no live route to that country.
+  const guideOnly = Boolean(data.guideOnly);
+
   const corridorLinks = [
     { path: "/bulk-sms-usa", name: "🇺🇸 USA & 10DLC" },
     { path: "/bulk-sms-uk", name: "🇬🇧 United Kingdom" },
-    { path: "/bulk-sms-uae", name: "🇦🇪 UAE & Middle East" },
-    { path: "/bulk-sms-india", name: "🇮🇳 India & DLT" },
-    { path: "/bulk-sms-malaysia", name: "🇲🇾 Malaysia & APAC" },
     { path: "/bulk-sms-nigeria", name: "🇳🇬 Nigeria & West Africa" },
     { path: "/otp-sms", name: "OTP SMS & 2FA delivery" },
     { path: "/a2p-sms", name: "A2P SMS for enterprises" },
@@ -66,19 +67,32 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
     <div className="page-location">
       <PageHeader
         path={`/bulk-sms-${rawKey}`}
-        eyebrow={<>{data.flag} {data.country} · {data.eyebrow || <>Direct operator routes &amp; SMPP</>}</>}
+        eyebrow={<>{data.flag} {data.country} · {guideOnly ? "SMS regulations guide" : data.eyebrow || <>Direct operator routes &amp; SMPP</>}</>}
         title={data.title}
         intro={data.subtitle}
+        meta={guideOnly ? <>NAMX Telecom does not currently offer routes to this country. This page is a guide to its SMS rules; see the <Link to="/coverage#destinations">countries with active routes</Link>.</> : undefined}
       >
-        <button type="button" className="btn btn--primary btn--lg" onClick={onOpenInquiriesModal}>
-          Request a {data.country} quote
-        </button>
-        <a href="/coverage" onClick={(e) => handleNav(e, "/coverage")} className="btn btn--secondary btn--lg">
-          View global coverage
-        </a>
+        {guideOnly ? (
+          <a href="/coverage#destinations" onClick={(e) => handleNav(e, "/coverage")} className="btn btn--primary btn--lg">
+            See countries with live routes
+          </a>
+        ) : (
+          <>
+            <button type="button" className="btn btn--primary btn--lg" onClick={onOpenInquiriesModal}>
+              Request a {data.country} quote
+            </button>
+            <a href="/coverage" onClick={(e) => handleNav(e, "/coverage")} className="btn btn--secondary btn--lg">
+              View global coverage
+            </a>
+          </>
+        )}
       </PageHeader>
 
-      <Section id="specs" eyebrow="Regulation & protocol specs" title={`${data.country} telecom interconnect specifications`}>
+      <Section
+        id="specs"
+        eyebrow={guideOnly ? "Regulation" : "Regulation & protocol specs"}
+        title={guideOnly ? `${data.country} SMS regulations at a glance` : `${data.country} telecom interconnect specifications`}
+      >
         <div className="info-grid-3">
           <div className="info-card ui-kv">
             <span className="info-icon"><EmojiIcon char="🏛️" /></span>
@@ -92,13 +106,15 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
             <p><strong>Supported format:</strong> {data.senderIdType}</p>
             <p>Supported encodings include standard GSM 03.38 7-bit and UCS-2 16-bit Unicode.</p>
           </div>
-          <div className="info-card ui-kv">
-            <span className="info-icon"><EmojiIcon char="⚡" /></span>
-            <h3>Network benchmarks</h3>
-            <p><strong>Average delivery latency:</strong> {data.avgLatency}</p>
-            <p><strong>Handset DLR rate:</strong> {data.dlrRate}</p>
-            <p><strong>Protocols:</strong> {data.supportedProtocols}</p>
-          </div>
+          {!guideOnly && (
+            <div className="info-card ui-kv">
+              <span className="info-icon"><EmojiIcon char="⚡" /></span>
+              <h3>Network benchmarks</h3>
+              <p><strong>Average delivery latency:</strong> {data.avgLatency}</p>
+              <p><strong>Handset DLR rate:</strong> {data.dlrRate}</p>
+              <p><strong>Protocols:</strong> {data.supportedProtocols}</p>
+            </div>
+          )}
         </div>
       </Section>
 
@@ -139,16 +155,18 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
 
       <Section
         id="operators"
-        eyebrow="Operator routes"
-        title={`${data.country} mobile network operator routes`}
-        intro={data.operatorsIntro || "Direct mobile network operator routes with MCC-MNC mapping, throughput and latency benchmarks."}
+        eyebrow={guideOnly ? "Mobile networks" : "Operator routes"}
+        title={guideOnly ? `${data.country} mobile network operators` : `${data.country} mobile network operator routes`}
+        intro={guideOnly
+          ? `The main mobile networks in ${data.country}, with the MCC-MNC codes used for routing and delivery reports.`
+          : data.operatorsIntro || "Direct mobile network operator routes with MCC-MNC mapping, throughput and latency benchmarks."}
       >
         <div className="dlr-table-wrapper">
           <table className="dlr-table">
             <thead>
               <tr>
-                <th>Mobile operator</th><th>MCC / MNC</th><th>Market share</th><th>Route tier</th>
-                <th>Throughput</th><th>Latency</th>
+                <th>Mobile operator</th><th>MCC / MNC</th><th>Market share</th>
+                {!guideOnly && <><th>Route tier</th><th>Throughput</th><th>Latency</th></>}
               </tr>
             </thead>
             <tbody>
@@ -157,9 +175,13 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
                   <td><strong>{net.name}</strong></td>
                   <td><code>{net.mcc}-{net.mnc}</code></td>
                   <td>{net.marketShare}</td>
-                  <td>{net.routeType}</td>
-                  <td>{net.tps}</td>
-                  <td><span className="text-success">{net.latency}</span></td>
+                  {!guideOnly && (
+                    <>
+                      <td>{net.routeType}</td>
+                      <td>{net.tps}</td>
+                      <td><span className="text-success">{net.latency}</span></td>
+                    </>
+                  )}
                 </tr>
               ))}
             </tbody>
@@ -180,7 +202,7 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
         </Section>
       )}
 
-      <Section id="corridors" eyebrow="More destinations" title="Explore other SMS corridors" alt>
+      <Section id="corridors" eyebrow="More destinations" title={guideOnly ? "Countries with NAMX routes" : "Explore other SMS corridors"} alt>
         <div className="ui-chip-row">
           {corridorLinks.map((link) => (
             <a key={link.path} href={link.path} onClick={(e) => handleNav(e, link.path)} className="ui-chip">
@@ -192,14 +214,14 @@ export const LocationPage = ({ onOpenInquiriesModal, forcedLocation, navigate })
 
       <FaqSection
         eyebrow="Technical & regulatory guidance"
-        title={`Frequently asked questions: ${data.country} SMS routing`}
+        title={`Frequently asked questions: ${data.country} SMS ${guideOnly ? "rules" : "routing"}`}
         items={data.faqs}
         badge={data.country}
       />
 
-      <TestCreditsBanner source="location" />
+      {!guideOnly && <TestCreditsBanner source="location" />}
 
-      <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct={`Wholesale SMS Route - ${data.country}`} />
+      <CTA onOpenInquiriesModal={onOpenInquiriesModal} defaultProduct={guideOnly ? "International Coverage Enquiry" : `Wholesale SMS Route - ${data.country}`} />
     </div>
   );
 };

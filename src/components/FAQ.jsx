@@ -92,8 +92,8 @@ export const FAQ = () => {
     // Category: Compliance & DLRs
     {
       category: "Compliance & DLRs",
-      question: "What are the Sender ID registration requirements for India (DLT), UAE (TDRA), and international corridors?",
-      answer: "Regulated telecom jurisdictions require Sender ID header pre-registration: DLT (Distributed Ledger Technology) in India mandates business entity and template registration; TDRA in UAE mandates enterprise authorization letters; UK and EU corridors require authorized brand header verification. We help with the registration paperwork; approval times depend on the regulator and operators."
+      question: "What are the sender ID registration requirements for the USA (10DLC), the UK and other corridors?",
+      answer: "Many countries require sender IDs to be registered before traffic is accepted: US 10DLC needs brand and campaign registration, Nigeria needs a registered alphanumeric sender ID, and UK and EU corridors check that the sender name belongs to the brand. We help with the registration paperwork; approval times depend on the regulator and operators."
     },
     {
       category: "Compliance & DLRs",

@@ -381,15 +381,6 @@ export default {
       "name": "NAMX Telecom"
     }
   },
-  "/bulk-sms-uae": {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Wholesale Bulk SMS & SMPP Gateway",
-    "provider": {
-      "@id": "https://www.namxtelecom.site/#organization"
-    },
-    "areaServed": "United Arab Emirates"
-  },
   "/bulk-sms-uk": {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -407,24 +398,6 @@ export default {
       "@id": "https://www.namxtelecom.site/#organization"
     },
     "areaServed": "United States"
-  },
-  "/bulk-sms-india": {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Wholesale Bulk SMS & SMPP Gateway",
-    "provider": {
-      "@id": "https://www.namxtelecom.site/#organization"
-    },
-    "areaServed": "India"
-  },
-  "/bulk-sms-malaysia": {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Wholesale Bulk SMS & SMPP Gateway",
-    "provider": {
-      "@id": "https://www.namxtelecom.site/#organization"
-    },
-    "areaServed": "Malaysia"
   },
   "/bulk-sms-nigeria": {
     "@context": "https://schema.org",
@@ -651,7 +624,7 @@ export default {
             "name": "Which countries have direct Tier-1 SS7 interconnects?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We operate direct MNO interconnects across UAE, UK, USA, India, Malaysia, Germany, Saudi Arabia, and over 195+ countries worldwide."
+              "text": "NAMX Telecom has live routes to 60+ countries; the coverage page lists every destination."
             }
           },
           {
@@ -931,7 +904,7 @@ export default {
           },
           {
             "@type": "Question",
-            "name": "What are the Sender ID registration requirements for India (DLT), UAE (TDRA), and international corridors?",
+            "name": "What are the sender ID registration requirements for the USA (10DLC), the UK and other corridors?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Regulated telecom jurisdictions require Sender ID header pre-registration: DLT (Distributed Ledger Technology) in India mandates business entity and template registration; TDRA in UAE mandates enterprise authorization letters; UK and EU corridors require authorized brand header verification. NAMX Telecom handles end-to-end whitelist registration within 24-48 hours."

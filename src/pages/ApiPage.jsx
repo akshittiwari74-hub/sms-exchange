@@ -16,7 +16,7 @@ const chooseRows = [
 
 const checklist = [
   <>Send numbers in <strong>E.164 format</strong>: a plus sign, the country code and the number without its leading zero, for example +447700900077.</>,
-  <>Register your <strong>sender ID</strong> where the destination requires it, such as the UAE and US 10DLC.</>,
+  <>Register your <strong>sender ID</strong> where the destination requires it, such as Nigeria and US 10DLC.</>,
   <>Check the <strong>encoding</strong>: GSM-7 fits 160 characters per message (153 per part when split), Unicode (UCS-2) only 70 (67). Test texts in the <Link to="/tools/sms-character-counter">SMS character counter</Link>.</>,
   <>Set a <strong>dlr_url</strong> and store the message ID we return, so every delivery report can be matched to its message.</>,
   <>Mark one-time passwords with <code>type: otp</code> so they go on OTP-priority routes.</>,

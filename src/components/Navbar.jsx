@@ -27,12 +27,9 @@ const menus = [
     id: "coverage",
     label: "Coverage",
     items: [
-      { Icon: Globe, label: "Global coverage", desc: "195+ countries, 250+ operators", path: "/coverage" },
+      { Icon: Globe, label: "Global coverage", desc: "60+ countries with live routes", path: "/coverage" },
       { flag: "🇺🇸", label: "USA", desc: "10DLC, toll-free, short codes", path: "/bulk-sms-usa" },
       { flag: "🇬🇧", label: "United Kingdom", desc: "Alphanumeric sender IDs", path: "/bulk-sms-uk" },
-      { flag: "🇦🇪", label: "UAE", desc: "TDRA-registered senders", path: "/bulk-sms-uae" },
-      { flag: "🇮🇳", label: "India", desc: "DLT-compliant routes", path: "/bulk-sms-india" },
-      { flag: "🇲🇾", label: "Malaysia", desc: "MCMC rules and RM0.00", path: "/bulk-sms-malaysia" },
       { flag: "🇳🇬", label: "Nigeria", desc: "MTN, Airtel, Glo and T2", path: "/bulk-sms-nigeria" },
     ],
   },

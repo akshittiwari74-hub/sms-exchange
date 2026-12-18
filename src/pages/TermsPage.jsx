@@ -90,7 +90,7 @@ export const TermsPage = ({ onOpenInquiriesModal, navigate }) => {
                 <div className="callout-body">
                   <strong>Carrier-Grade Wholesale Interconnect</strong>
                   <p>
-                    These terms govern both Application-to-Person (A2P) enterprise messaging and Peer-to-Peer (P2P) international bilateral exchange traffic across 195+ sovereign telecommunication jurisdictions.
+                    These terms govern both Application-to-Person (A2P) enterprise messaging and Peer-to-Peer (P2P) international bilateral exchange traffic across every destination NAMX Telecom serves.
                   </p>
                 </div>
               </div>
