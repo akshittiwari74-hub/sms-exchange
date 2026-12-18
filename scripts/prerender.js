@@ -490,7 +490,7 @@ const pageSources = {
   "/": ["src/pages/HomePage.jsx", "src/components/HomeKnowledge.jsx", "src/components/Hero.jsx", "src/data/posts.json"],
   "/otp-sms": ["src/pages/OtpSmsPage.jsx", "src/data/otpFaqs.json"],
   "/rates": ["src/pages/RatesPage.jsx", "src/components/RouteRatesTable.jsx", "src/components/TopRoutesSpotlight.jsx", "src/data/rates.json"],
-  "/coverage": ["src/pages/CoveragePage.jsx", "src/components/Coverage.jsx"],
+  "/coverage": ["src/pages/CoveragePage.jsx", "src/components/Coverage.jsx", "src/data/destinations.json"],
   "/services": ["src/pages/ServicesPage.jsx"],
   "/whatsapp-business": ["src/pages/WhatsAppPage.jsx"],
   "/rcs-messaging": ["src/pages/RcsPage.jsx"],

@@ -278,3 +278,13 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* /coverage: countries with active routes */
+.destination-region + .destination-region { margin-top: 28px; }
+.destination-region h3 { font-size: 17px; margin: 0 0 12px; }
+.destination-region-count { color: var(--text-secondary); font-weight: 400; }
+.destination-list { list-style: none; margin: 0; padding: 0; }
+.destination-list a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.destination-dial { color: var(--text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
+.destination-list .ui-chip { white-space: nowrap; }
+.destination-list .ui-chip a { display: inline; min-height: 0; padding: 0; }

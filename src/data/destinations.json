@@ -1,0 +1,271 @@
+[
+  {
+    "region": "Europe",
+    "countries": [
+      {
+        "name": "Austria",
+        "dial": "+43"
+      },
+      {
+        "name": "Belgium",
+        "dial": "+32"
+      },
+      {
+        "name": "Croatia",
+        "dial": "+385"
+      },
+      {
+        "name": "Cyprus",
+        "dial": "+357"
+      },
+      {
+        "name": "Denmark",
+        "dial": "+45"
+      },
+      {
+        "name": "France",
+        "dial": "+33"
+      },
+      {
+        "name": "Germany",
+        "dial": "+49"
+      },
+      {
+        "name": "Greece",
+        "dial": "+30"
+      },
+      {
+        "name": "Ireland",
+        "dial": "+353"
+      },
+      {
+        "name": "Italy",
+        "dial": "+39"
+      },
+      {
+        "name": "Lithuania",
+        "dial": "+370"
+      },
+      {
+        "name": "Malta",
+        "dial": "+356"
+      },
+      {
+        "name": "Netherlands",
+        "dial": "+31"
+      },
+      {
+        "name": "Poland",
+        "dial": "+48"
+      },
+      {
+        "name": "Portugal",
+        "dial": "+351"
+      },
+      {
+        "name": "Romania",
+        "dial": "+40"
+      },
+      {
+        "name": "Slovakia",
+        "dial": "+421"
+      },
+      {
+        "name": "Spain",
+        "dial": "+34"
+      },
+      {
+        "name": "Sweden",
+        "dial": "+46"
+      },
+      {
+        "name": "Switzerland",
+        "dial": "+41"
+      },
+      {
+        "name": "Turkey",
+        "dial": "+90"
+      },
+      {
+        "name": "United Kingdom",
+        "dial": "+44"
+      }
+    ]
+  },
+  {
+    "region": "Asia Pacific",
+    "countries": [
+      {
+        "name": "Australia",
+        "dial": "+61"
+      },
+      {
+        "name": "Bangladesh",
+        "dial": "+880"
+      },
+      {
+        "name": "Cambodia",
+        "dial": "+855"
+      },
+      {
+        "name": "China",
+        "dial": "+86"
+      },
+      {
+        "name": "Hong Kong",
+        "dial": "+852"
+      },
+      {
+        "name": "Indonesia",
+        "dial": "+62"
+      },
+      {
+        "name": "Macau",
+        "dial": "+853"
+      },
+      {
+        "name": "Mongolia",
+        "dial": "+976"
+      },
+      {
+        "name": "Nepal",
+        "dial": "+977"
+      },
+      {
+        "name": "Pakistan",
+        "dial": "+92"
+      },
+      {
+        "name": "Philippines",
+        "dial": "+63"
+      },
+      {
+        "name": "Singapore",
+        "dial": "+65"
+      },
+      {
+        "name": "Thailand",
+        "dial": "+66"
+      },
+      {
+        "name": "Vietnam",
+        "dial": "+84"
+      }
+    ]
+  },
+  {
+    "region": "Central Asia & Caucasus",
+    "countries": [
+      {
+        "name": "Afghanistan",
+        "dial": "+93"
+      },
+      {
+        "name": "Armenia",
+        "dial": "+374"
+      },
+      {
+        "name": "Kazakhstan",
+        "dial": "+7"
+      },
+      {
+        "name": "Kyrgyzstan",
+        "dial": "+996"
+      },
+      {
+        "name": "Tajikistan",
+        "dial": "+992"
+      },
+      {
+        "name": "Uzbekistan",
+        "dial": "+998"
+      }
+    ]
+  },
+  {
+    "region": "Middle East & Africa",
+    "countries": [
+      {
+        "name": "Bahrain",
+        "dial": "+973"
+      },
+      {
+        "name": "Egypt",
+        "dial": "+20"
+      },
+      {
+        "name": "Equatorial Guinea",
+        "dial": "+240"
+      },
+      {
+        "name": "Ethiopia",
+        "dial": "+251"
+      },
+      {
+        "name": "Kuwait",
+        "dial": "+965"
+      },
+      {
+        "name": "Morocco",
+        "dial": "+212"
+      },
+      {
+        "name": "Nigeria",
+        "dial": "+234"
+      },
+      {
+        "name": "South Africa",
+        "dial": "+27"
+      },
+      {
+        "name": "Togo",
+        "dial": "+228"
+      },
+      {
+        "name": "Tunisia",
+        "dial": "+216"
+      }
+    ]
+  },
+  {
+    "region": "Americas",
+    "countries": [
+      {
+        "name": "Argentina",
+        "dial": "+54"
+      },
+      {
+        "name": "Bolivia",
+        "dial": "+591"
+      },
+      {
+        "name": "Brazil",
+        "dial": "+55"
+      },
+      {
+        "name": "Canada",
+        "dial": "+1"
+      },
+      {
+        "name": "Chile",
+        "dial": "+56"
+      },
+      {
+        "name": "Colombia",
+        "dial": "+57"
+      },
+      {
+        "name": "El Salvador",
+        "dial": "+503"
+      },
+      {
+        "name": "Mexico",
+        "dial": "+52"
+      },
+      {
+        "name": "United States",
+        "dial": "+1"
+      }
+    ]
+  }
+]

@@ -4,7 +4,13 @@ import CTA from "../components/CTA";
 import TestCreditsBanner from "../components/TestCreditsBanner";
 import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
-import { PageHeader, RelatedLinks } from "../components/ui";
+import { Link } from "react-router-dom";
+import { PageHeader, RelatedLinks, Section } from "../components/ui";
+import destinations from "../data/destinations.json";
+
+// Country landing pages, linked from the destination list.
+const countryPages = { "United Kingdom": "/bulk-sms-uk", "United States": "/bulk-sms-usa", Nigeria: "/bulk-sms-nigeria" };
+const destinationCount = destinations.reduce((n, r) => n + r.countries.length, 0);
 
 export const CoveragePage = ({ onOpenInquiriesModal }) => {
   const regionBreakdown = [
@@ -43,6 +49,27 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
   return (
     <div className="page-coverage">
       <PageHeader path="/coverage" eyebrow={<>International SMS termination · 195+ countries</>} title={<>Global SMS Coverage &amp; International SMS Termination</>} intro={<>A2P and OTP SMS termination to 195+ countries and 250+ mobile operators, through direct and partner routes tested on real handsets, with quality-based routing for every destination.</>} />
+
+      <Section
+        id="destinations"
+        eyebrow="Live routes"
+        title="Countries with active SMS routes"
+        intro={<>{destinationCount} destinations with live A2P and OTP SMS routes today, over SMPP or the REST SMS API. Need a country that is not listed? <Link to="/contact?topic=International%20Coverage%20Enquiry#contact">Ask about your destination</Link>.</>}
+      >
+        {destinations.map((r) => (
+          <div key={r.region} className="destination-region">
+            <h3>{r.region} <span className="destination-region-count">({r.countries.length})</span></h3>
+            <ul className="ui-chip-row ui-chip-row--sm destination-list">
+              {r.countries.map((c) => (
+                <li key={c.name} className="ui-chip">
+                  {countryPages[c.name] ? <Link to={countryPages[c.name]}>{c.name}</Link> : c.name}
+                  <span className="destination-dial">{c.dial}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </Section>
 
       {/* Regional Continent Deep Dive */}
       <section className="subpage-info-section">
