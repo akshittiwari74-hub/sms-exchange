@@ -1,4 +1,4 @@
-import { useState, useEffect, Suspense } from "react";
+import { useEffect, Suspense } from "react";
 import { BrowserRouter as Router, Routes, Route, useNavigate, useLocation, matchPath } from "react-router-dom";
 
 import "./styles/variables.css";
@@ -7,7 +7,6 @@ import "./App.css";
 import logo from "./assets/namx-mark.webp";
 
 import Navbar from "./components/Navbar";
-import InquiryModal from "./components/InquiryModal";
 import Footer from "./components/Footer";
 import FloatingChatWidget from "./components/FloatingChatWidget";
 
@@ -110,7 +109,6 @@ function metaFor(path) {
 }
 
 export function AppContent() {
-  const [isInquiryModalOpen, setIsInquiryModalOpen] = useState(false);
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
@@ -176,7 +174,14 @@ export function AppContent() {
 
   const commonProps = {
     navigate: (path) => navigate(path),
-    onOpenInquiriesModal: () => setIsInquiryModalOpen(true),
+    // "Request a quote" buttons: jump to the contact form on this page
+    // (every page renders one), or open /contact if a page has none.
+    onOpenInquiriesModal: () => {
+      const form = document.getElementById("contact");
+      if (!form) return navigate("/contact#contact");
+      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => document.getElementById("form-full-name")?.focus({ preventScroll: true }), 450);
+    },
   };
 
   return (
@@ -197,7 +202,6 @@ export function AppContent() {
 
       <Footer navigate={(path) => navigate(path)} />
       <FloatingChatWidget />
-      <InquiryModal isOpen={isInquiryModalOpen} onClose={() => setIsInquiryModalOpen(false)} />
     </main>
   );
 }

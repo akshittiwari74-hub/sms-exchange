@@ -22,15 +22,13 @@ export default async function handler(req, res) {
     email,
     phone,
     countryCode,
-    isWhatsapp,
-    isTelegram,
     country,
     product,
     volume,
     message
   } = req.body || {};
 
-  const fullPhone = `${countryCode || ''} ${phone || ''} [WA: ${isWhatsapp ? 'Yes' : 'No'} | TG: ${isTelegram ? 'Yes' : 'No'}]`.trim();
+  const fullPhone = phone ? `${countryCode || ''} ${phone}`.trim() : 'Not given';
 
   const transporter = nodemailer.createTransport({
     host: process.env.SMTP_HOST || 'smtpout.secureserver.net',

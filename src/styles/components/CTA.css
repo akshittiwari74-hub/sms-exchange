@@ -479,3 +479,17 @@
     padding: 24px;
   }
 }
+
+/* Compact contact section */
+.cta--compact { padding: 64px 7%; }
+.cta--compact .cta-card { padding: 28px; gap: 14px; }
+.cta--compact .form-grid { gap: 12px 14px; }
+.cta--compact .contact-method-card { padding: 12px 14px; }
+@media (max-width: 768px) {
+  .cta--compact { padding: 48px 20px; }
+  .cta--compact .contact-methods-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cta--compact .contact-method-value { overflow-wrap: anywhere; font-size: 13px; }
+  .cta--compact .cta-card { padding: 20px; }
+}
+.cta--compact { scroll-margin-top: 72px; }
+.cta--compact .cta-container > * { min-width: 0; }
