@@ -48,7 +48,7 @@
 
 .floating-chat-trigger.open {
   border-color: rgba(255, 255, 255, 0.25);
-  background: rgba(18, 24, 38, 0.96);
+  background: rgb(18, 24, 38);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
 }
 
@@ -115,7 +115,7 @@
   width: 270px;
   max-width: calc(100vw - 32px);
   margin-bottom: 10px;
-  background: rgba(10, 16, 32, 0.96);
+  background: rgb(10, 16, 32);
   border: 1px solid rgba(0, 240, 255, 0.22);
   border-radius: 14px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(0, 240, 255, 0.1);

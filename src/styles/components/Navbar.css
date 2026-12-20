@@ -4,13 +4,13 @@
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 1000;
-  background: rgba(11, 13, 18, 0.94);
+  background: rgb(11, 13, 18);
   border-bottom: 1px solid transparent;
   transition: background 0.25s ease, border-color 0.25s ease;
 }
 
 .navbar.is-scrolled {
-  background: rgba(11, 13, 18, 0.97);
+  background: rgb(11, 13, 18);
   border-bottom-color: var(--border);
 }
 
@@ -102,7 +102,7 @@
   padding: 8px;
   border: 1px solid var(--border-strong);
   border-radius: 14px;
-  background: rgba(18, 21, 28, 0.98);
+  background: rgb(18, 21, 28);
   box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.6);
   opacity: 0;
   visibility: hidden;

@@ -80,6 +80,10 @@ export const Navbar = ({ logo, currentPath = "/", navigate }) => {
     e.preventDefault();
     setMobileOpen(false);
     setOpenMenu(null);
+    // Drop focus from the clicked link: the dropdown stays open while anything
+    // inside it has focus (:focus-within, for keyboard users), so without this
+    // it would stay open after navigating.
+    e.currentTarget?.blur?.();
     if (navigate) navigate(path);
   };
 
