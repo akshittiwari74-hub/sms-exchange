@@ -69,7 +69,6 @@
   position: sticky;
   top: 100px;
   background: rgba(24, 24, 27, 0.6);
-  backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--border-radius-lg);
   padding: 24px;
