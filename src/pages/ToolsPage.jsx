@@ -29,6 +29,7 @@ export const ToolsPage = () => (
       eyebrow="Free tools"
       title="Free SMS & SMPP Tools"
       intro="Free tools for people who send and buy SMS: count characters and SMS parts, compare routes on real cost, and decode SMPP PDUs. Everything runs in your browser; nothing you paste is sent or stored."
+      meta={<>Buying SMS routes? <Link to="/contact?topic=Wholesale%20SMS%20Rates#contact">Get a rate card</Link> or <Link to="/contact?topic=Free%20Test%20Credits#contact">free test credits</Link>.</>}
     />
 
     <Section id="tools" eyebrow="Tools" title="Choose a tool">

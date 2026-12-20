@@ -33,7 +33,10 @@ export const ApiPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-api">
-      <PageHeader path="/api" eyebrow={<>Developer &amp; Carrier Portal</>} title={<>REST SMS API &amp; SMPP Specifications</>} intro={<>Integrate global SMS delivery in minutes with cURL, Node.js, Python SDKs, or establish high-volume SMPP binds with sub-second DLR webhooks.</>} />
+      <PageHeader path="/api" eyebrow={<>Developer &amp; Carrier Portal</>} title={<>REST SMS API &amp; SMPP Specifications</>} intro={<>Integrate global SMS delivery in minutes with cURL, Node.js, Python SDKs, or establish high-volume SMPP binds with sub-second DLR webhooks.</>}>
+        <Link to="/contact?topic=Free%20Test%20Credits#contact" className="btn btn--primary btn--lg">Get API access &amp; test credits</Link>
+        <Link to="/rates" className="btn btn--secondary btn--lg">See SMS rates</Link>
+      </PageHeader>
 
       <ApiSnippet />
 

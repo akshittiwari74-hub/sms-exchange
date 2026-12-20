@@ -280,10 +280,24 @@
 
 @media (max-width: 480px) {
   .nav-cta-btn {
-    display: none !important;
+    /* keep the sales button visible on phones, just smaller */
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px !important;
+    padding: 0 12px !important;
+    font-size: 13px !important;
+    line-height: 1 !important;
+    white-space: nowrap;
   }
 
   .navbar-container {
     padding: 0 16px;
   }
+}
+
+.nav-cta-short { display: none; }
+@media (max-width: 400px) {
+  .nav-cta-full { display: none; }
+  .nav-cta-short { display: inline; }
 }

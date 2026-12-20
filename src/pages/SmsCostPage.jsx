@@ -60,6 +60,7 @@ export const SmsCostPage = () => {
         eyebrow="Free SMS tool"
         title="SMS Cost Calculator: Cost per Delivered Message"
         intro="Compare two SMS routes on what really matters: the cost of each message that reaches a phone. Enter your volume, message length, rates and measured delivery."
+        meta={<>Want real numbers for your countries? <Link to="/contact?topic=Wholesale%20SMS%20Rates#contact">Get a NAMX rate card</Link> or <Link to="/rates">see SMS rates</Link>.</>}
       />
 
       <Section id="tool" eyebrow="Calculator" title="Compare two SMS routes" narrow>

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Industries from "../components/Industries";
 import WhyChooseUs from "../components/WhyChooseUs";
 import CTA from "../components/CTA";
@@ -56,7 +57,10 @@ export const IndustriesPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-industries">
-      <PageHeader path="/industries" eyebrow={<>Aggregators · CPaaS · Operators · Enterprises</>} title={<>SMS Solutions for Aggregators, CPaaS Platforms &amp; Enterprises</>} intro={<>Tailored delivery parameters, security protocols, and compliance configurations built for telecom aggregators, banking, e-commerce, and healthcare enterprise platforms.</>} />
+      <PageHeader path="/industries" eyebrow={<>Aggregators · CPaaS · Operators · Enterprises</>} title={<>SMS Solutions for Aggregators, CPaaS Platforms &amp; Enterprises</>} intro={<>Tailored delivery parameters, security protocols, and compliance configurations built for telecom aggregators, banking, e-commerce, and healthcare enterprise platforms.</>}>
+        <Link to="/contact?topic=Industry%20SMS%20Solutions#contact" className="btn btn--primary btn--lg">Talk to sales</Link>
+        <Link to="/rates" className="btn btn--secondary btn--lg">See SMS rates</Link>
+      </PageHeader>
 
       <section className="subpage-info-section">
         <div className="container">

@@ -29,8 +29,10 @@ export const AboutPage = ({ onOpenInquiriesModal }) => (
       path="/about"
       eyebrow="About us"
       title="About NAMX Telecom"
-      intro="NAMX Telecom is a messaging carrier and wholesale SMS provider. We connect businesses, aggregators and other carriers to mobile operators for OTP, transactional and marketing traffic over SMS, WhatsApp and RCS."
-    />
+      intro="NAMX Telecom is a messaging carrier and wholesale SMS provider. We connect businesses, aggregators and other carriers to mobile operators for OTP, transactional and marketing traffic over SMS, WhatsApp and RCS.">
+      <Link to="/contact?topic=Wholesale%20SMS%20Rates#contact" className="btn btn--primary btn--lg">Get a rate card</Link>
+      <Link to="/contact#contact" className="btn btn--secondary btn--lg">Contact sales</Link>
+    </PageHeader>
 
     <Section id="what-we-do" eyebrow="What we do" title="A messaging network built for time-critical traffic" narrow>
       <div className="prose">

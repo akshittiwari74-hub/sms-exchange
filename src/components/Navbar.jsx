@@ -145,7 +145,8 @@ export const Navbar = ({ logo, currentPath = "/", navigate }) => {
 
         <div className="nav-cta">
           <a href="/contact" onClick={(e) => go(e, "/contact")} className="btn btn--primary btn--md nav-cta-btn">
-            Contact sales
+            <span className="nav-cta-full">Contact sales</span>
+            <span className="nav-cta-short">Contact</span>
           </a>
           <button
             type="button"

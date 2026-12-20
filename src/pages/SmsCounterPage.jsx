@@ -38,6 +38,7 @@ export const SmsCounterPage = () => {
         eyebrow="Free SMS tool"
         title="SMS Character Counter & Segment Calculator"
         intro="Paste your message to see whether it uses GSM-7 or Unicode (UCS-2), how many characters it has and how many SMS parts you'll be billed for. Characters that force Unicode are highlighted."
+        meta={<>Ready to send? <Link to="/contact?topic=Free%20Test%20Credits#contact">Get free test credits</Link> on NAMX routes to 60+ countries.</>}
       />
 
       <Section id="tool" eyebrow="Counter" title="Count characters and SMS parts" narrow>

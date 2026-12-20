@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import FAQ from "../components/FAQ";
 import WhyChooseUs from "../components/WhyChooseUs";
 import CTA from "../components/CTA";
@@ -8,7 +9,10 @@ import { PageHeader, RelatedLinks } from "../components/ui";
 export const FaqPage = ({ onOpenInquiriesModal }) => {
   return (
     <div className="page-faq">
-      <PageHeader path="/faq" eyebrow={<>Wholesale SMS · SMPP · Routing</>} title={<>Wholesale SMS &amp; SMPP FAQ</>} intro={<>Answers for aggregators, CPaaS platforms and enterprises on wholesale SMS, SMPP binds, A2P and P2P traffic, routing, delivery reports, sender ID rules and onboarding.</>} />
+      <PageHeader path="/faq" eyebrow={<>Wholesale SMS · SMPP · Routing</>} title={<>Wholesale SMS &amp; SMPP FAQ</>} intro={<>Answers for aggregators, CPaaS platforms and enterprises on wholesale SMS, SMPP binds, A2P and P2P traffic, routing, delivery reports, sender ID rules and onboarding.</>}>
+        <Link to="/contact?topic=Wholesale%20SMS%20Rates#contact" className="btn btn--primary btn--lg">Get a rate card</Link>
+        <Link to="/contact#contact" className="btn btn--secondary btn--lg">Ask us a question</Link>
+      </PageHeader>
 
       <FAQ />
 

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import Services from "../components/Services";
 import WhyChooseUs from "../components/WhyChooseUs";
@@ -85,7 +86,10 @@ export const ServicesPage = ({ onOpenInquiriesModal }) => {
 
   return (
     <div className="page-services">
-      <PageHeader path="/services" eyebrow={<>Wholesale SMS · SMPP · Omnichannel</>} title={<>Wholesale Bulk SMS Gateway, SMPP Binds &amp; Omnichannel Routing</>} intro={<>Wholesale SMS termination for aggregators, CPaaS platforms and enterprises: SMPP v3.4/v5.0 binds and a REST API, routes tested on real handsets, plus WhatsApp Business and RCS with SMS fallback.</>} />
+      <PageHeader path="/services" eyebrow={<>Wholesale SMS · SMPP · Omnichannel</>} title={<>Wholesale Bulk SMS Gateway, SMPP Binds &amp; Omnichannel Routing</>} intro={<>Wholesale SMS termination for aggregators, CPaaS platforms and enterprises: SMPP v3.4/v5.0 binds and a REST API, routes tested on real handsets, plus WhatsApp Business and RCS with SMS fallback.</>}>
+        <Link to="/contact?topic=Wholesale%20SMS%20Rates#contact" className="btn btn--primary btn--lg">Get a rate card</Link>
+        <Link to="/contact?topic=Carrier%20SMPP%20Bind#contact" className="btn btn--secondary btn--lg">Request a test bind</Link>
+      </PageHeader>
 
       {/* 360 Architecture Interactive Domain Tabs */}
       <section className="subpage-info-section ui-section--alt">

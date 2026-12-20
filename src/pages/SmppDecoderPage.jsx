@@ -51,6 +51,7 @@ export const SmppDecoderPage = () => {
         eyebrow="Free SMPP tool"
         title="SMPP PDU Decoder: Decode submit_sm, deliver_sm & TLVs"
         intro="Paste an SMPP v3.4 PDU in hex to see every field: header, command, status code, addresses, data coding, message text, delivery receipt and TLV parameters. Runs in your browser."
+        meta={<>Need an SMPP connection to test against? <Link to="/contact?topic=Carrier%20SMPP%20Bind#contact">Request a free SMPP test bind</Link>.</>}
       />
 
       <Section id="tool" eyebrow="Decoder" title="Decode an SMPP PDU" narrow>

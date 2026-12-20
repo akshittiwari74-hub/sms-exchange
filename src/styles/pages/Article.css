@@ -290,3 +290,19 @@
     padding: 24px;
   }
 }
+
+/* Early call to action inside guides (inserted before the first section) */
+.blog-content .guide-cta {
+  margin: 28px 0 36px;
+  padding: 20px 22px;
+  border: 1px solid var(--accent-border, rgba(109, 211, 227, 0.35));
+  border-radius: 14px;
+  background: var(--accent-soft, rgba(109, 211, 227, 0.06));
+}
+.blog-content .guide-cta p { margin: 0; }
+.blog-content .guide-cta-title { font-weight: 700; font-size: 17px; color: var(--text-primary); }
+.blog-content .guide-cta-text { margin-top: 6px !important; font-size: 15px; }
+.blog-content .guide-cta-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px !important; }
+.blog-content .guide-cta-actions a { text-decoration: none; }
+.blog-content .guide-cta-actions .btn--primary { color: var(--on-accent); }
+.blog-content .guide-cta-actions .btn--secondary { color: var(--text-primary); }
