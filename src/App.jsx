@@ -1,4 +1,5 @@
 import { useEffect, Suspense } from "react";
+import { scrollToTop, scrollToElement } from "./smoothScroll.js";
 import { BrowserRouter as Router, Routes, Route, useNavigate, useLocation, matchPath } from "react-router-dom";
 
 import "./styles/variables.css";
@@ -113,7 +114,7 @@ export function AppContent() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "auto" });
+    scrollToTop();
   }, [pathname]);
 
   useEffect(() => {
@@ -179,7 +180,7 @@ export function AppContent() {
     onOpenInquiriesModal: () => {
       const form = document.getElementById("contact");
       if (!form) return navigate("/contact#contact");
-      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      scrollToElement(form);
       setTimeout(() => document.getElementById("form-full-name")?.focus({ preventScroll: true }), 450);
     },
   };

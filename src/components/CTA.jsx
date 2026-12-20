@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Button from "./Button";
 import { track } from "../analytics.js";
+import { scrollToElement } from "../smoothScroll.js";
 import "../styles/components/CTA.css";
 
 // Wholesale enquiry types. Pages preset one via defaultProduct, and links can
@@ -40,7 +41,7 @@ export const CTA = ({ defaultProduct = "Wholesale SMS Termination" }) => {
     const topic = new URLSearchParams(search).get("topic");
     if (!topic || !(PRODUCT_OPTIONS.includes(topic) || document.querySelector(`#form-product-select option[value="${CSS.escape(topic)}"]`))) return;
     setFormData((prev) => ({ ...prev, product: topic }));
-    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    scrollToElement(document.getElementById("contact"));
   }, [search]);
 
   const [submittedData, setSubmittedData] = useState(null);

@@ -34,6 +34,8 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
+          // lenis is loaded on demand (src/smoothScroll.js): keep it in its own lazy chunk
+          if (id.includes('node_modules/lenis')) return 'lenis';
           if (id.includes('node_modules')) {
             if (id.includes('react')) return 'vendor-react';
             return 'vendor';

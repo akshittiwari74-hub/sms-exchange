@@ -424,3 +424,11 @@ p {
     padding: 100px 16px 40px;
   }
 }
+
+/* Lenis smooth scrolling (desktop only, see src/smoothScroll.js) */
+html.lenis,
+html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto !important; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
