@@ -127,8 +127,7 @@ export const FloatingChatWidget = () => {
         className={`floating-chat-trigger ${isOpen ? "open" : ""}`}
         onClick={() => setIsOpen(!isOpen)}
         aria-expanded={isOpen}
-        aria-label="Open direct contact channels"
-        title="Chat Direct"
+        aria-label={isOpen ? "Close chat options" : "Chat with sales on WhatsApp, Telegram or email"}
       >
         <span className="floating-pulse-ring"></span>
         <div className="trigger-icon-inner">
@@ -143,6 +142,11 @@ export const FloatingChatWidget = () => {
             </div>
           )}
         </div>
+        {/* Visible label so the purpose is clear without tapping */}
+        <span className="trigger-label">
+          <strong>{isOpen ? "Close" : "Chat with sales"}</strong>
+          {!isOpen && <small>WhatsApp · Telegram · Email</small>}
+        </span>
       </button>
     </div>
   );

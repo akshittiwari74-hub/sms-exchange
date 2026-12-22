@@ -286,3 +286,49 @@
     max-width: 270px;
   }
 }
+
+/* ================= Labelled trigger (pill) ================= */
+/* The round icon alone did not say what it does; the pill shows it. */
+.floating-chat-trigger {
+  width: auto;
+  height: auto;
+  min-height: 52px;
+  padding: 6px 18px 6px 6px;
+  gap: 10px;
+  border-radius: 999px;
+  justify-content: flex-start;
+}
+.floating-chat-trigger:hover { transform: translateY(-2px); }
+.floating-chat-trigger:active { transform: scale(0.97); }
+.floating-chat-trigger .trigger-icon-inner {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 50%;
+  background: rgba(37, 211, 102, 0.14);
+}
+.floating-chat-trigger.open .trigger-icon-inner { background: rgba(255, 255, 255, 0.08); }
+.floating-pulse-ring { border-radius: 999px; }
+.trigger-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+  text-align: left;
+  white-space: nowrap;
+}
+.trigger-label strong { font-size: 14px; font-weight: 700; color: #fff; }
+.trigger-label small { font-size: 11.5px; color: rgba(255, 255, 255, 0.68); margin-top: 2px; }
+
+@media (max-width: 640px) {
+  .floating-chat-trigger {
+    width: auto;
+    height: auto;
+    min-height: 46px;
+    padding: 4px 14px 4px 4px;
+    gap: 8px;
+  }
+  .floating-chat-trigger .trigger-icon-inner { width: 36px; height: 36px; flex-basis: 36px; }
+  .trigger-label small { display: none; }
+  .trigger-label strong { font-size: 13.5px; }
+}
