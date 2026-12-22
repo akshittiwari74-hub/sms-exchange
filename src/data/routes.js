@@ -66,7 +66,7 @@ export const pages = [
     "path": "/rcs-messaging",
     "label": "RCS Messaging",
     "title": "RCS Gateway & RCS Business Messaging API with SMS Fallback | NAMX Telecom",
-    "description": "RCS gateway for brands and aggregators: verified sender, rich cards, carousels and action buttons on Android and iPhone (iOS 18+), with automatic SMS fallback for phones without RCS. Talk to our team.",
+    "description": "RCS gateway for brands and aggregators: verified sender, rich cards and buttons in the default messaging app, automatic SMS fallback, and an RCS agent setup checklist.",
     "keywords": "RCS Business Messaging, Google RBM, Rich Communication Services, RCS Gateway, Rich SMS, GSMA Universal Profile"
   },
   {

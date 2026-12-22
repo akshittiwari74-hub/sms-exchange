@@ -140,7 +140,7 @@ export default {
         "@type": "Service",
         "name": "RCS Business Messaging Gateway & Google RBM Interconnect",
         "serviceType": "RCS Business Messaging (Rich Communication Services)",
-        "description": "Upgrade traditional Bulk SMS into rich, verified, interactive experiences. Delivered natively inside Android Google Messages and iOS 18 native messaging with zero app installation required.",
+        "description": "RCS gateway for verified, branded rich messages (images, cards, carousels and buttons) in the phone's default messaging app, with automatic SMS fallback for phones without RCS.",
         "category": "Next-Gen Mobile Telecommunications",
         "provider": {
           "@type": "Organization",
