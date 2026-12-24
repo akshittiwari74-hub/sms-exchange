@@ -76,7 +76,7 @@ export const AggregatorsPage = ({ onOpenInquiriesModal }) => (
           ))}
         </ol>
         <p>
-          Before the test, read our guide on <Link to="/insights/international-sms-termination-wholesale-buyers-guide">how to test a wholesale SMS route</Link>. It
+          Before the test, read our guide on <Link to="/insights/international-sms-termination-wholesale-buyers-guide">international SMS termination: how to test a route</Link>. It
           explains what to measure and how to spot fake delivery reports, on our routes or anyone else's.
         </p>
       </div>
@@ -113,6 +113,7 @@ export const AggregatorsPage = ({ onOpenInquiriesModal }) => (
         { to: "/sms-interconnection", title: "Sell us your routes", desc: "Interconnection for operators and carriers" },
         { to: "/smpp-provider", title: "SMPP accounts", desc: "Bind settings, security and onboarding" },
         { to: "/insights/what-is-an-sms-aggregator", title: "Choosing an SMS aggregator", desc: "Route types, red flags and a checklist" },
+        { to: "/insights/what-is-sms-hubbing-p2p-sms-hub", title: "P2P SMS hubbing explained", desc: "How operators exchange P2P traffic through a hub" },
       ]}
     />
 

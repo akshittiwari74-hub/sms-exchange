@@ -61,7 +61,7 @@ export const CoveragePage = ({ onOpenInquiriesModal }) => {
       <RelatedLinks
         title="Planning a new destination?"
         links={[
-          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "Direct vs partner vs grey routes, and how to tell them apart" },
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "International SMS termination guide", desc: "Direct vs partner vs grey routes, and how to test a supplier" },
           { to: "/rates", title: "Wholesale SMS rates", desc: "Per-country rates for A2P and OTP traffic" },
           { to: "/contact?topic=International%20Coverage%20Enquiry#contact", title: "Check your destinations", desc: "Ask about specific countries and operators" },
         ]}

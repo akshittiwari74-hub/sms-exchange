@@ -54,7 +54,7 @@ export const FaqPage = ({ onOpenInquiriesModal }) => {
           { to: "/insights/smpp-tlv-optional-parameters-guide", title: "SMPP TLV parameters", desc: "Optional parameters, encoding and DLR fields" },
           { to: "/insights/how-to-configure-smpp-v34-bind-guide", title: "Configuring an SMPP bind", desc: "Bind types, windowing and enquire_link" },
           { to: "/insights/a2p-vs-p2p-sms-routing", title: "A2P vs P2P routing", desc: "How the two traffic types are routed and priced" },
-          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "A handset-based test plan for new suppliers" },
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "International SMS termination guide", desc: "A handset-based test plan for new suppliers" },
         ]}
       />
 

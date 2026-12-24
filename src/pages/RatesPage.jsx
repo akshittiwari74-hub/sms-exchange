@@ -7,7 +7,7 @@ import "../styles/pages/Subpages.css";
 import EmojiIcon from "../components/EmojiIcon";
 import { PageHeader, FaqSection, RelatedLinks } from "../components/ui";
 
-export const RatesPage = ({ onOpenInquiriesModal }) => {
+export const RatesPage = ({ onOpenInquiriesModal }) => {
 
   const rateFaqs = [
     {
@@ -78,7 +78,7 @@ export const RatesPage = ({ onOpenInquiriesModal }) => {
       <RelatedLinks
         title="Before you compare rates"
         links={[
-          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a wholesale route", desc: "How to test a supplier with real handsets before sending volume" },
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "International SMS termination guide", desc: "How to test a supplier with real handsets before sending volume" },
           { to: "/coverage", title: "Global SMS coverage", desc: "Regions, operators and country guides" },
           { to: "/insights/telecom-lcr-least-cost-routing-algorithms-explained", title: "Least-cost routing (LCR)", desc: "Why the cheapest route is rarely the best one" },
         ]}

@@ -141,7 +141,7 @@ export const SmsCostPage = () => {
         links={[
           { to: "/tools/sms-character-counter", title: "SMS character counter", desc: "GSM-7 vs Unicode and SMS parts" },
           { to: "/tools/smpp-pdu-decoder", title: "SMPP PDU decoder", desc: "Decode submit_sm, deliver_sm and bind PDUs" },
-          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "Testing a termination route", desc: "The handset test plan for new suppliers" },
+          { to: "/insights/international-sms-termination-wholesale-buyers-guide", title: "International SMS termination guide", desc: "The handset test plan for new suppliers" },
         ]}
       />
     </div>
